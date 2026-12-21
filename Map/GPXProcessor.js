@@ -70,7 +70,8 @@ class GPXProcessor {
         return this.#getOriginalCoords()[0]
     }
     getLastCoordinate() {
-        return this.#getOriginalCoords()[this.#getOriginalCoords()-1]
+        const coords = this.#getOriginalCoords();
+        return coords[coords.length - 1];
     }
 
     getBounds() {

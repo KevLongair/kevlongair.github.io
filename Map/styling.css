@@ -1,63 +1,291 @@
-html {
-  height: 100%;
+html,
+body.MapPage {
+  min-height: 100%;
 }
 
-body {
-  height: 100%;
-}
-
-/* main container set to flex (but see @media)  */
-.container {
+body.MapPage {
   display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.MapMain {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.75rem 1rem 1rem;
+}
+
+.MapWorkspaceTitle {
+  box-sizing: border-box;
+  width: min(100%, var(--page-width));
+  margin: 0.75rem auto 0.5rem;
+  font-size: 2.2rem;
+}
+
+.MapWorkspace.container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+  grid-template-rows: minmax(22rem, 1fr) auto;
+  grid-template-areas:
+    "map panel"
+    "chart panel";
+  gap: 0.75rem 1rem;
+  align-items: stretch;
+  width: 100%;
+  min-height: calc(100vh - 22rem);
+}
+
+.route-map {
+  grid-area: map;
+  position: relative;
+  min-height: 22rem;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  background: #d9e2ea;
+}
+
+.route-map .maplibregl-map,
+.route-map .maplibregl-canvas-container,
+.route-map .maplibregl-canvas {
+  width: 100%;
   height: 100%;
 }
 
-/* Responsive layout - makes a one column layout instead of a two-column layout */
-@media (max-width: 800px) {
-  /*.route-map, .results-table {
-    flex: 100%;
-  }*/
-  .container {
-    flex-direction: column;
-  }
+.route-map .maplibregl-ctrl-top-right,
+.route-map .maplibregl-ctrl-top-left,
+.route-map .maplibregl-ctrl-bottom-right,
+.route-map .maplibregl-ctrl-bottom-left {
+  z-index: 3;
 }
 
-/* Map takes up most of the flex  */
-.route-map {
-  flex: 70%;
+.chart-wrap {
+  grid-area: chart;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-height: 240px;
+  padding: 0.35rem 0.25rem 0.15rem;
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--rule);
 }
 
-/* Results table is the rest */
-.results-table {
-  flex: 30%;
+.chart-wrap:has(#outerSvg.nodisplay) {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+}
+
+#chartExpandToggle {
   display: none;
+  align-self: flex-start;
+  min-height: 2.5rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.3rem;
+  background: var(--card-bg);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+#chartExpandToggle:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
 }
 
 .svg-wrapper {
+  display: block;
   z-index: 1;
   position: relative;
+  width: 100%;
+  height: 240px;
+  min-height: 220px;
+}
+
+.chart-wrap.chart-expanded .svg-wrapper {
+  height: 55vh;
+  min-height: 50vh;
+}
+
+#outerSvg .labels {
+  color: var(--ink);
+}
+
+#outerSvg line {
+  stroke: var(--rule);
+}
+
+#elevationLine {
+  stroke: var(--link);
+}
+
+.RacePanel {
+  grid-area: panel;
+  box-sizing: border-box;
+  min-height: 16rem;
+  padding: 0.85rem 1rem 1rem;
+  overflow: auto;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  color: var(--ink);
+}
+
+.RacePanel h2#racePanelTitle {
+  margin: 0 0 0.4rem;
+  font-size: 1.7rem;
+}
+
+.RacePanelStats {
+  margin: 0 0 0.6rem;
+  color: var(--ink-muted);
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+#backToRace {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+
+#backToRace[hidden],
+#replayRoute[hidden],
+#showFullRoute[hidden] {
+  display: none;
+}
+
+.RacePanelActions {
   display: flex;
-  flex: 30%;
-  align-self: flex-start;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.6rem;
+  margin: 0 0 0.85rem;
 }
 
-.graph .grid {
-  stroke: #ccc;
-  stroke-dasharray: 0;
-  stroke-width: 1;
+.RacePanelActions button {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.3rem;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
 }
 
-/* Map nav is:
- - displayed on top
- - right justified
- - only on the map
-*/
+.RacePanelActions button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.RacePanel h3 {
+  margin: 0.75rem 0 0.35rem;
+  font-size: 1.25rem;
+}
+
+.RaceLegend,
+.RaceList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
+
+.RaceLegend li,
+.RaceList li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.2rem 0;
+}
+
+.RaceList button {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.25rem 0.4rem;
+  border: 0;
+  border-radius: 0.25rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.RaceList button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.RaceListItem--selected button,
+.RaceList button[aria-current="true"] {
+  background: var(--rule);
+  box-shadow: inset 3px 0 0 var(--focus);
+}
+
+#outerSvg .labels text,
+#outerSvg .label-title {
+  fill: currentColor;
+  color: var(--ink);
+}
+
+.RaceLegendSwatch {
+  flex: none;
+  width: 0.95rem;
+  height: 0.95rem;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background: #c62828;
+}
+
+.RaceLegendSwatch--cluster {
+  background: #1d5a8a;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 3px #1d5a8a;
+}
+
+.RaceLegendSwatch--route {
+  width: 1.4rem;
+  height: 0.35rem;
+  border-radius: 999px;
+  background: var(--focus);
+  border-color: var(--focus);
+}
+
+.RaceLegendSwatch--start {
+  background: #1b7a3a;
+}
+
+.RaceLegendSwatch--finish {
+  background: #111;
+}
+
+@media (prefers-color-scheme: dark) {
+  .RaceLegendSwatch--cluster {
+    background: #8ec5f0;
+    box-shadow: 0 0 0 2px #151515, 0 0 0 3px #8ec5f0;
+  }
+
+  .RaceLegendSwatch--finish {
+    background: #eee;
+  }
+}
+
+.results-table {
+  display: none;
+}
+
 .map-nav {
   z-index: 1;
-  display: block; 
-  /*display: flex;*/
+  display: block;
   float: right;
   position: relative;
   background-color: #3386c0;
@@ -72,24 +300,57 @@ body {
   grid-template-rows: auto;
 }
 
-.map-nav-grid input[type='checkbox'] {
-    visibility: visible;
-    cursor: pointer;
+.map-nav-grid input[type="checkbox"] {
+  visibility: visible;
+  cursor: pointer;
 }
 
 .map-nav-grid label {
-    cursor: pointer;
-    user-select: none;  /* it's a bit annoying to get text highlighted via double-click */
+  cursor: pointer;
+  user-select: none;
 }
 
-.map-nav-grid input[type='checkbox']:checked + input[type='checkbox']:before {
-    content: '✔';
-    margin-right: 5px;
-    visibility: visible;
-}
-
-/* keep last for precedence */
 .nodisplay {
   display: none;
-  /*visibility: collapse;*/
+}
+
+@media (max-width: 800px) {
+  .MapWorkspace.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    grid-template-columns: none;
+    grid-template-rows: none;
+    grid-template-areas: none;
+  }
+
+  .route-map {
+    order: 1;
+    height: 50vh;
+    min-height: 16rem;
+  }
+
+  .chart-wrap {
+    order: 2;
+    min-height: 240px;
+  }
+
+  .chart-wrap:has(#outerSvg.nodisplay) {
+    min-height: 0;
+  }
+
+  .RacePanel {
+    order: 3;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  #chartExpandToggle {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .chart-wrap:has(#outerSvg.nodisplay) #chartExpandToggle {
+    display: none;
+  }
 }

@@ -1,0 +1,303 @@
+@charset "UTF-8";
+
+/** Fonts: unhashed published paths **/
+@font-face {
+    font-family: "et-book";
+    src: url("/css/et-book/et-book-roman-line-figures/et-book-roman-line-figures.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "et-book";
+    src: url("/css/et-book/et-book-display-italic-old-style-figures/et-book-display-italic-old-style-figures.woff") format("woff");
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "et-book";
+    src: url("/css/et-book/et-book-bold-line-figures/et-book-bold-line-figures.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+
+  --bg: #fffff8;
+  --ink: #111;
+  --ink-muted: #555;
+  --rule: #d9d6c4;
+  --card-bg: #f4f2e3;
+  --card-border: #d9d6c4;
+  --link: #1d5a8a;
+  --link-visited: #5b3f8c;
+  --focus: #c2410c;
+  --banner-dim: 0.4;
+
+  --page-width: 60rem;
+  --measure: 42rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151515;
+    --ink: #ddd;
+    --ink-muted: #a0a0a0;
+    --rule: #333;
+    --card-bg: #1e1e1e;
+    --card-border: #333;
+    --link: #8ec5f0;
+    --link-visited: #c2a6ec;
+    --focus: #ffb454;
+    --banner-dim: 0.5;
+  }
+}
+
+html {
+  font-size: 15px;
+}
+
+h1 {
+  font-size: 3.2rem;
+}
+
+h2 {
+  font-size: 2.2rem;
+  font-style: italic;
+}
+
+h3 {
+  font-size: 1.7rem;
+  font-style: italic;
+}
+
+h1,
+h2,
+h3 {
+  overflow-wrap: break-word;
+}
+
+body.MapPage {
+  margin: 1rem 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: et-book, Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
+}
+
+body.MapPage header,
+body.MapPage footer {
+  box-sizing: border-box;
+  width: min(100% - 2rem, var(--page-width));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+:where(a:link) {
+  color: var(--link);
+}
+
+:where(a:visited) {
+  color: var(--link-visited);
+}
+
+:where(a:link, a:visited) {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+:where(a:link, a:visited):hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+p,
+dl,
+ol,
+ul {
+  font-size: 1.4rem;
+  line-height: 2rem;
+}
+
+.SiteBanner {
+  position: relative;
+  display: block;
+  font-size: 0;
+}
+
+.SiteBanner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 2;
+  max-height: 18rem;
+  object-fit: cover;
+  object-position: 30% 50%;
+}
+
+.SiteBannerTitles {
+  position: absolute;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0 0.5rem;
+  top: 50%;
+  width: 100%;
+  transform: translate(0, -50%);
+}
+
+.SiteBanner h1 {
+  margin: 0;
+  padding: 0;
+  color: white;
+  text-shadow: 0px 0px 8px #000;
+  text-align: center;
+}
+
+.SiteBanner h2 {
+  margin: 0;
+  padding: 0;
+  color: white;
+  text-shadow: 0px 0px 8px #000;
+  text-align: center;
+}
+
+.SiteBannerTitles h1,
+.SiteBannerTitles h2 {
+  position: static;
+  transform: initial;
+}
+
+.SiteBannerImageDimmer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(40, 40, 40, var(--banner-dim));
+}
+
+@media (max-width: 600px) {
+  .SiteBanner h1 {
+    font-size: 2.4rem;
+  }
+
+  .SiteBanner h2 {
+    font-size: 1.5rem;
+  }
+}
+
+.SiteBannerLink {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.SiteBannerLink:link,
+.SiteBannerLink:visited,
+.SiteBannerLink:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.SiteBannerLink:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.SiteNav {
+  margin: 0.45rem 0 0;
+  padding: 0.15rem 0 0.35rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.SiteNavList {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15rem 0.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: none;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+
+.SiteNavList li {
+  margin: 0;
+  padding: 0;
+}
+
+.SiteNavLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.65rem;
+  color: var(--link);
+  text-decoration: none;
+  border-radius: 0.3rem;
+}
+
+.SiteNavLink:link,
+.SiteNavLink:visited {
+  color: var(--link);
+  text-decoration: none;
+}
+
+.SiteNavLink:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.SiteNavLink[aria-current="page"],
+.SiteNavLink[aria-current="true"] {
+  color: var(--ink);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.SiteNavLink:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .SiteNavLink {
+    padding: 0.45rem 0.55rem;
+  }
+}
+
+footer:has(.SiteFooterLinks) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 1.25rem;
+  margin-top: 1.5rem;
+}
+
+footer:has(.SiteFooterLinks) p {
+  margin: 0;
+}
+
+.SiteFooterLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.SiteFooterLinks a {
+  color: var(--link);
+}
