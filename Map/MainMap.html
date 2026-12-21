@@ -1,58 +1,104 @@
 <!DOCTYPE html>
-<html lang="en">
-<meta name='viewport' content='width=device-width, initial-scale=1'>
+<html lang="en-gb">
     <head>
-        <meta charset='utf-8'>
-        <title>Main Map</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Map | Kev Longair</title>
         <link rel="icon" type="image/x-icon" href="/favicon.ico">
-        <meta property="og:description" content="Main map." />
-        <link rel='stylesheet' href='https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.css'/>
+        <meta name="description" content="Map of fellrunning races.">
+        <meta property="og:title" content="Map | Kev Longair">
+        <meta property="og:description" content="Map of fellrunning races.">
+        <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css">
+        <link rel="stylesheet" href="site-chrome.css">
         <link rel="stylesheet" href="styling.css">
-        <script src='https://unpkg.com/maplibre-gl@latest/dist/maplibre-gl.js'></script>
-        <script src='GPXProcessor.js'></script>
-        <script src='SVGGraph.js'></script>
-        <script src='RouteSimulation.js'></script>
-        <script src='MainMap.js'></script>
+        <script type="module" src="maplibre-boot.js"></script>
+        <script src="GPXProcessor.js" defer></script>
+        <script src="SVGGraph.js" defer></script>
+        <script src="RouteSimulation.js" defer></script>
+        <script src="MainMap.js" defer></script>
     </head>
-    <body>
-        <div class="container">
-            <div id='map' class='route-map'>
-                <!--<nav id="inMapNav" class="map-nav map-nav-grid">
-                    <input type="checkbox" id="race-distance-short" value="Short" class="race-distance-select">
-                    <label for="race-distance-short">Short</label>
-                    <input type="checkbox" id="race-distance-medium" value="Medium" class="race-distance-select">
-                    <label for="race-distance-medium">Medium</label>
-                    <input type="checkbox" id="race-distance-long" value="Long" class="race-distance-select">
-                    <label for="race-distance-long">Long</label>
-                </nav>-->
+    <body class="MapPage">
+        <header>
+            <a class="SiteBannerLink" href="/">
+                <div class="SiteBanner">
+                    <img src="/sitetitle.jpg" width="2400" height="1351" alt="Standing on South Head looking North with Mount Famine on the left" fetchpriority="high" decoding="async">
+                    <div class="SiteBannerImageDimmer"></div>
+                    <div class="SiteBannerTitles">
+                        <h1>Kev Longair</h1>
+                        <h2>The Falling Scotsman</h2>
+                    </div>
+                </div>
+            </a>
+            <nav class="SiteNav" aria-label="Site">
+                <ul class="SiteNavList">
+                    <li><a class="SiteNavLink" href="/">Home</a></li>
+                    <li><a class="SiteNavLink" href="/races/">Races</a></li>
+                    <li><a class="SiteNavLink" href="/Map/MainMap.html" aria-current="page">Map</a></li>
+                    <li><a class="SiteNavLink" href="/areas/">Areas</a></li>
+                    <li><a class="SiteNavLink" href="/locations/">Locations</a></li>
+                    <li><a class="SiteNavLink" href="/racetypes/">Race types</a></li>
+                    <li><a class="SiteNavLink" href="/fellcategories/">Fell categories</a></li>
+                    <li><a class="SiteNavLink" href="/roadcategories/">Road categories</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="MapMain">
+            <h1 class="MapWorkspaceTitle">Map</h1>
+            <div class="container MapWorkspace">
+                <div id="map" class="route-map"></div>
+
+                <div class="chart-wrap">
+                    <button type="button" id="chartExpandToggle" aria-expanded="false" aria-controls="outerSvg">Expand chart</button>
+                    <svg id="outerSvg" viewBox="0 0 720 540" preserveAspectRatio="xMidYMid meet" class="svg-wrapper nodisplay">
+                        <g id="xGrid">
+                            <line x1="50" x2="720" y1="490" y2="490" stroke="#ccc" stroke-width="1"></line>
+                        </g>
+                        <g class="labels x-labels" id="x-axis"></g>
+                        <g id="yGrid">
+                            <line x1="50" x2="50" y1="0" y2="490" stroke="#ccc" stroke-width="1"></line>
+                        </g>
+                        <g class="labels y-labels" id="y-axis"></g>
+                        <svg id="graphSvg" x="50" y="25" viewBox="0 0 320 240" preserveAspectRatio="none" width="620" height="490">
+                            <polyline id="elevationLine" fill="none" stroke="#0074d9" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" points="0,0"/>
+                        </svg>
+                    </svg>
+                </div>
+
+                <aside id="racePanel" class="RacePanel">
+                    <h2 id="racePanelTitle">Map</h2>
+                    <div id="racePanelStats" class="RacePanelStats"></div>
+                    <a id="backToRace" href="/races/" hidden>Back to race</a>
+                    <div class="RacePanelActions">
+                        <button type="button" id="replayRoute" hidden>Replay route</button>
+                        <button type="button" id="showFullRoute" hidden>Show full route</button>
+                    </div>
+                    <section class="RaceLegendBlock" aria-labelledby="raceLegendHeading">
+                        <h3 id="raceLegendHeading">Legend</h3>
+                        <ul id="raceLegend" class="RaceLegend">
+                            <li><span class="RaceLegendSwatch RaceLegendSwatch--race" aria-hidden="true"></span> Race</li>
+                            <li><span class="RaceLegendSwatch RaceLegendSwatch--cluster" aria-hidden="true"></span> Cluster</li>
+                            <li><span class="RaceLegendSwatch RaceLegendSwatch--route" aria-hidden="true"></span> Route</li>
+                            <li><span class="RaceLegendSwatch RaceLegendSwatch--start" aria-hidden="true"></span> Start</li>
+                            <li><span class="RaceLegendSwatch RaceLegendSwatch--finish" aria-hidden="true"></span> Finish</li>
+                        </ul>
+                    </section>
+                    <section class="RaceListBlock" aria-labelledby="raceListHeading">
+                        <h3 id="raceListHeading">Races</h3>
+                        <ul id="raceList" class="RaceList"></ul>
+                    </section>
+                </aside>
+
+                <div id="results" class="results-table" hidden></div>
             </div>
-            <svg id="outerSvg" viewBox="0 0 720 540" preserveAspectRatio="xMidYMid meet" class="svg-wrapper nodisplay">
-                <g id="xGrid">
-                  <line x1="50" x2="720" y1="490" y2="490" stroke="#ccc" stroke-width="1"></line>
-                </g>
-                <g class="labels x-labels" id="x-axis"></g>
-                <g id="yGrid">
-                  <line x1="50" x2="50" y1="0" y2="490" stroke="#ccc" stroke-width="1"></line>
-                </g>
-                <g class="labels y-labels" id="y-axis"></g>
-                <svg id="graphSvg" x="50" y="25" viewBox="0 0 320 240" preserveAspectRatio="none" width="620" height="490">
-                    <!-- <rect x="0" y="0" width="100%" height="100%" fill="#aaa" stroke="black" /> -->
-                    <polyline id='elevationLine' fill="none" stroke="#0074d9" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" points="0,0"/>
-                </svg>
-            </svg>
-            
-            <div id='results' class='results-table'>
-            <!-- <div id='results' class='results-table'> -->
-                <table>
-                    <thead>
-                        <tr>
-                            <td>Name</td><td>Time</td>
-                        </tr>
-                    </thead>
-                    <tbody>
-                    </tbody>
-                </table>
-            </div>
-        </div>
+        </main>
+
+        <footer>
+            <p>Copyright 2026. All rights reserved.</p>
+            <nav class="SiteFooterLinks" aria-label="Footer">
+                <a href="/races/">Races</a>
+                <a href="/Map/MainMap.html">Map</a>
+            </nav>
+        </footer>
     </body>
 </html>

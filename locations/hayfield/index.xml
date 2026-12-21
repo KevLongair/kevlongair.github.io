@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hayfield on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/hayfield/</link>
+		<description>Recent content in Hayfield on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 23 Mar 2024 11:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/hayfield/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Chicken Run 2024</title>
+				<link>https://www.kevlongair.com/races/2024/chicken-run/</link>
+				<pubDate>Sat, 23 Mar 2024 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2024/chicken-run/</guid>
+				<description>Running Headless</description>
+			</item>
+	</channel>
+</rss>

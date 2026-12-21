@@ -13,10 +13,10 @@ class SvgGraph {
         let svgOuter = document.getElementById('outerSvg');
         svgOuter.classList.remove('nodisplay');
 
-        var graphXLeftMargin = 50;
-        var graphXRightMargin = 10;
+        var graphXLeftMargin = 58;
+        var graphXRightMargin = 12;
         var graphYTopMargin = 10;
-        var graphYBottomMargin = 50;
+        var graphYBottomMargin = 42;
 
         // graph
         var svgGraphBox = document.getElementById('graphSvg');
@@ -29,12 +29,42 @@ class SvgGraph {
             svgGraphBox.setAttribute('height', viewBoxRect.height-(graphYTopMargin+graphYBottomMargin));
         }
 
+        this.#alignGrid(graphXLeftMargin, graphYTopMargin);
+
         // clear previous elevation points
         var svgElevationLine = document.getElementById("elevationLine");
         svgElevationLine.points.clear();
 
         this.#setupYAxis(graphYTopMargin);
         this.#setupXAxis(graphXLeftMargin, graphYTopMargin, graphYBottomMargin);
+    }
+
+    #labelFill() {
+        return 'currentColor';
+    }
+
+    #alignGrid(graphXLeftMargin, graphYTopMargin) {
+        var svgGraphBox = document.getElementById('graphSvg');
+        var width = Number(svgGraphBox.getAttribute('width'));
+        var height = Number(svgGraphBox.getAttribute('height'));
+        var plotBottom = graphYTopMargin + height;
+        var plotRight = graphXLeftMargin + width;
+
+        var xGridLine = document.querySelector('#xGrid line');
+        if (xGridLine) {
+            xGridLine.setAttribute('x1', graphXLeftMargin);
+            xGridLine.setAttribute('x2', plotRight);
+            xGridLine.setAttribute('y1', plotBottom);
+            xGridLine.setAttribute('y2', plotBottom);
+        }
+
+        var yGridLine = document.querySelector('#yGrid line');
+        if (yGridLine) {
+            yGridLine.setAttribute('x1', graphXLeftMargin);
+            yGridLine.setAttribute('x2', graphXLeftMargin);
+            yGridLine.setAttribute('y1', graphYTopMargin);
+            yGridLine.setAttribute('y2', plotBottom);
+        }
     }
 
     #niceStringForRange(value) {
@@ -73,11 +103,7 @@ class SvgGraph {
     #setupYAxis(graphYTopMargin) {
         var svgGraphBox = document.getElementById('graphSvg');
         var xLabelOffset = Number(svgGraphBox.getAttribute('x'));
-        var yLabelOffset = Number(svgGraphBox.getAttribute('y'));
 
-        let svgOuter = document.getElementById('outerSvg');
-        var viewBoxRect = svgOuter.viewBox.baseVal;
-        var width = Number(svgGraphBox.getAttribute('width'));
         var height = Number(svgGraphBox.getAttribute('height'));
 
         var yRange = this.#elevationMax - this.#elevationMin;
@@ -96,7 +122,7 @@ class SvgGraph {
         maxRangeText.setAttribute('y', graphYTopMargin);
         maxRangeText.setAttribute('text-anchor', 'end');
         maxRangeText.setAttribute('dominant-baseline', 'middle');
-        maxRangeText.setAttribute('fill', '#000');
+        maxRangeText.setAttribute('fill', this.#labelFill());
         maxRangeText.textContent = this.#elevationMax.toFixed(0);
         svgYAxis.appendChild(maxRangeText);
 
@@ -106,7 +132,7 @@ class SvgGraph {
         minRangeText.setAttribute('y', graphYTopMargin+height);
         minRangeText.setAttribute('text-anchor', 'end');
         minRangeText.setAttribute('dominant-baseline', 'middle');
-        minRangeText.setAttribute('fill', '#000');
+        minRangeText.setAttribute('fill', this.#labelFill());
         minRangeText.textContent = this.#elevationMin.toFixed(0);
         svgYAxis.appendChild(minRangeText);
 
@@ -120,7 +146,7 @@ class SvgGraph {
             midRangeText.setAttribute('y', graphYTopMargin + ((1.0 - yGraphed) * height));
             midRangeText.setAttribute('text-anchor', 'end');
             midRangeText.setAttribute('dominant-baseline', 'middle');
-            midRangeText.setAttribute('fill', '#000');
+            midRangeText.setAttribute('fill', this.#labelFill());
             midRangeText.textContent = thisY.toFixed(0);
             svgYAxis.appendChild(midRangeText);
         }
@@ -128,21 +154,17 @@ class SvgGraph {
         // label
         var labelText = document.createElementNS(svgNamespace, 'text');
         labelText.setAttribute('class', 'label-title');
-        labelText.setAttribute('fill', '#000');
-        labelText.setAttribute('transform', 'rotate(-90 20,' + (height*0.5) + ')');
-        labelText.setAttribute('x', 20);
-        labelText.setAttribute('y', height*0.5);
-        labelText.textContent = 'Elevation';
+        labelText.setAttribute('fill', this.#labelFill());
+        labelText.setAttribute('transform', 'rotate(-90 18,' + (graphYTopMargin + height*0.5) + ')');
+        labelText.setAttribute('x', 18);
+        labelText.setAttribute('y', graphYTopMargin + height*0.5);
+        labelText.textContent = 'Elevation (m)';
         svgYAxis.appendChild(labelText); 
     }
 
     #setupXAxis(graphXLeftMargin, graphYTopMargin, graphYBottomMargin) {
         var svgGraphBox = document.getElementById('graphSvg');
-        var xLabelOffset = Number(svgGraphBox.getAttribute('x'));
-        var yLabelOffset = Number(svgGraphBox.getAttribute('y'));
 
-        let svgOuter = document.getElementById('outerSvg');
-        var viewBoxRect = svgOuter.viewBox.baseVal;
         var width = Number(svgGraphBox.getAttribute('width'));
         var height = Number(svgGraphBox.getAttribute('height'));
 
@@ -156,7 +178,7 @@ class SvgGraph {
         minRangeText.setAttribute('y', graphYTopMargin+height+2);
         minRangeText.setAttribute('text-anchor', 'end');
         minRangeText.setAttribute('dominant-baseline', 'hanging');
-        minRangeText.setAttribute('fill', '#000');
+        minRangeText.setAttribute('fill', this.#labelFill());
         minRangeText.textContent = this.#niceStringForRange(this.#distance);
         svgXAxis.appendChild(minRangeText);
 
@@ -179,7 +201,7 @@ class SvgGraph {
             midRangeText.setAttribute('y', graphYTopMargin+height+2);
             midRangeText.setAttribute('text-anchor', 'middle');
             midRangeText.setAttribute('dominant-baseline', 'hanging');
-            midRangeText.setAttribute('fill', '#000');
+            midRangeText.setAttribute('fill', this.#labelFill());
             midRangeText.textContent = thisX;
             svgXAxis.appendChild(midRangeText);
         }
@@ -187,11 +209,11 @@ class SvgGraph {
         // label
         var labelText = document.createElementNS(svgNamespace, 'text');
         labelText.setAttribute('class', 'label-title');
-        labelText.setAttribute('fill', '#000');
+        labelText.setAttribute('fill', this.#labelFill());
         labelText.setAttribute('text-anchor', 'middle');
         labelText.setAttribute('x', graphXLeftMargin+(width*0.5));
-        labelText.setAttribute('y', graphYTopMargin+height+graphYBottomMargin*0.5);
-        labelText.textContent = 'Distance';
+        labelText.setAttribute('y', graphYTopMargin+height+graphYBottomMargin-8);
+        labelText.textContent = 'Distance (km)';
         svgXAxis.appendChild(labelText); 
     }
 

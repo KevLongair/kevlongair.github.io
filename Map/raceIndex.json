@@ -1,0 +1,50 @@
+{
+  "2024/ChickenRun": {
+    "ascent": 433,
+    "category": "BM",
+    "distance": 13.4,
+    "draft": false,
+    "mapname": "ChickenRun",
+    "permalink": "/races/2024/chicken-run/",
+    "racedate": "2024-03-23T11:01:22Z",
+    "start": [
+      -1.954017,
+      53.382633
+    ],
+    "title": "Chicken Run 2024",
+    "track": "/races/2024/chicken-run/data/ChickenRun.geojson",
+    "year": 2024
+  },
+  "2024/HerodFarm": {
+    "ascent": 340,
+    "category": "AS",
+    "distance": 4.8,
+    "draft": false,
+    "mapname": "HerodFarm",
+    "permalink": "/races/2024/herod-farm/",
+    "racedate": "2024-04-17T18:31:38Z",
+    "start": [
+      -1.951386,
+      53.43251
+    ],
+    "title": "Herod Farm 2024",
+    "track": "/races/2024/herod-farm/data/HerodFarm.geojson",
+    "year": 2024
+  },
+  "2024/IanRobertsMemorial": {
+    "ascent": 260,
+    "category": "BM",
+    "distance": 10.3,
+    "draft": false,
+    "mapname": "IanRobertsMemorial",
+    "permalink": "/races/2024/ian-roberts-memorial/",
+    "racedate": "2024-03-03T11:10:16Z",
+    "start": [
+      -1.938105,
+      53.594713
+    ],
+    "title": "Ian Roberts Memorial 2024",
+    "track": "/races/2024/ian-roberts-memorial/data/IanRobertsMemorial.geojson",
+    "year": 2024
+  }
+}
