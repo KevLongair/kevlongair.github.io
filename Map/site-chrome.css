@@ -31,13 +31,17 @@
   --bg: #fffff8;
   --ink: #111;
   --ink-muted: #555;
-  --rule: #d9d6c4;
-  --card-bg: #f4f2e3;
-  --card-border: #d9d6c4;
+  --rule: #c9cdb8;
+  --card-bg: #eef0e4;
+  --card-border: #c9cdb8;
   --link: #1d5a8a;
   --link-visited: #5b3f8c;
   --focus: #c2410c;
-  --banner-dim: 0.4;
+  --moss: #3d5c34;
+  --heather: #8a4b32;
+  --slate: #1d5a8a;
+  --banner-dim: 0.34;
+  --banner-dim-rgb: 28, 40, 30;
 
   --page-width: 60rem;
   --measure: 42rem;
@@ -47,14 +51,18 @@
   :root {
     --bg: #151515;
     --ink: #ddd;
-    --ink-muted: #a0a0a0;
-    --rule: #333;
-    --card-bg: #1e1e1e;
-    --card-border: #333;
+    --ink-muted: #a8ada4;
+    --rule: #33382f;
+    --card-bg: #1c211c;
+    --card-border: #33382f;
     --link: #8ec5f0;
     --link-visited: #c2a6ec;
     --focus: #ffb454;
-    --banner-dim: 0.5;
+    --moss: #a3c48a;
+    --heather: #e0a07a;
+    --slate: #8ec5f0;
+    --banner-dim: 0.45;
+    --banner-dim-rgb: 18, 28, 20;
   }
 }
 
@@ -181,7 +189,7 @@ ul {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(40, 40, 40, var(--banner-dim));
+  background: rgba(var(--banner-dim-rgb), var(--banner-dim));
 }
 
 @media (max-width: 600px) {
@@ -254,6 +262,7 @@ ul {
 
 .SiteNavLink:hover {
   color: var(--ink);
+  background: color-mix(in srgb, var(--moss) 12%, transparent);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
@@ -264,6 +273,7 @@ ul {
   color: var(--ink);
   font-weight: bold;
   text-decoration: none;
+  box-shadow: inset 0 -2px 0 var(--moss);
 }
 
 .SiteNavLink:focus-visible {

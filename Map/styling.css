@@ -129,6 +129,7 @@ body.MapPage {
   overflow: auto;
   background: var(--card-bg);
   border: 1px solid var(--card-border);
+  border-left: 3px solid var(--moss);
   color: var(--ink);
 }
 
