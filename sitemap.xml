@@ -2,65 +2,65 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.kevlongair.com/</loc>
+    <loc>http://localhost:61678/</loc>
     <lastmod>2024-12-07T22:38:04+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/areas/</loc>
+    <loc>http://localhost:61678/areas/</loc>
     <lastmod>2024-04-17T18:30:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/fellcategories/as/</loc>
+    <loc>http://localhost:61678/fellcategories/as/</loc>
     <lastmod>2024-04-17T18:30:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/racetypes/fell/</loc>
+    <loc>http://localhost:61678/racetypes/fell/</loc>
     <lastmod>2024-04-17T18:30:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/fellcategories/</loc>
+    <loc>http://localhost:61678/fellcategories/</loc>
     <lastmod>2024-04-17T18:30:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/locations/glossop/</loc>
+    <loc>http://localhost:61678/locations/glossop/</loc>
     <lastmod>2024-04-17T18:30:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/races/2024/herod-farm/</loc>
+    <loc>http://localhost:61678/races/2024/herod-farm/</loc>
     <lastmod>2024-04-17T18:30:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/locations/</loc>
+    <loc>http://localhost:61678/locations/</loc>
     <lastmod>2024-04-17T18:30:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/areas/peak-district/</loc>
+    <loc>http://localhost:61678/areas/peak-district/</loc>
     <lastmod>2024-04-17T18:30:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/racetypes/</loc>
+    <loc>http://localhost:61678/racetypes/</loc>
     <lastmod>2024-04-17T18:30:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/fellcategories/bm/</loc>
+    <loc>http://localhost:61678/fellcategories/bm/</loc>
     <lastmod>2024-03-23T11:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/races/2024/chicken-run/</loc>
+    <loc>http://localhost:61678/races/2024/chicken-run/</loc>
     <lastmod>2024-03-23T11:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/locations/hayfield/</loc>
+    <loc>http://localhost:61678/locations/hayfield/</loc>
     <lastmod>2024-03-23T11:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/races/2024/ian-roberts-memorial/</loc>
+    <loc>http://localhost:61678/races/2024/ian-roberts-memorial/</loc>
     <lastmod>2024-03-03T11:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/locations/marsden/</loc>
+    <loc>http://localhost:61678/locations/marsden/</loc>
     <lastmod>2024-03-03T11:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/areas/pennines/</loc>
+    <loc>http://localhost:61678/areas/pennines/</loc>
     <lastmod>2024-03-03T11:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/races/</loc>
+    <loc>http://localhost:61678/races/</loc>
     <lastmod>2023-01-01T08:00:00-07:00</lastmod>
   </url><url>
-    <loc>https://www.kevlongair.com/fellcategories/al/</loc>
+    <loc>http://localhost:61678/fellcategories/al/</loc>
   </url><url>
-    <loc>https://www.kevlongair.com/fellcategories/am/</loc>
+    <loc>http://localhost:61678/fellcategories/am/</loc>
   </url><url>
-    <loc>https://www.kevlongair.com/fellcategories/bl/</loc>
+    <loc>http://localhost:61678/fellcategories/bl/</loc>
   </url><url>
-    <loc>https://www.kevlongair.com/fellcategories/bs/</loc>
+    <loc>http://localhost:61678/fellcategories/bs/</loc>
   </url><url>
-    <loc>https://www.kevlongair.com/roadcategories/</loc>
+    <loc>http://localhost:61678/roadcategories/</loc>
   </url>
 </urlset>

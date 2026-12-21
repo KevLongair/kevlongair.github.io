@@ -1,0 +1,922 @@
+{
+  "filename": "HerodFarm",
+  "title": "Herod Farm",
+  "year": 2024,
+  "date": "2024-04-17",
+  "sourceUrl": "https://www.glossopdaleharriers.org.uk/club-races/herod-farm-fell-race/",
+  "sourceKind": "external",
+  "results": [
+    {
+      "position": 1,
+      "name": "Barney Nikolich",
+      "club": "Pennine Fell Runners",
+      "category": "M",
+      "time": "00:23:56",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Simon Harding",
+      "club": "Macclesfield Harriers",
+      "category": "M40",
+      "time": "00:24:42",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Josh Williams",
+      "club": "",
+      "category": "M",
+      "time": "00:24:48",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Josh Watson",
+      "club": "Trafford AC",
+      "category": "MU18",
+      "time": "00:25:10",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "Martha Tibbot",
+      "club": "Saddleworth Runners",
+      "category": "F",
+      "time": "00:25:42",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Nathanael Booker",
+      "club": "Macclesfield Harriers",
+      "category": "M",
+      "time": "00:25:45",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Chris jones",
+      "club": "Pennine Fell Runners",
+      "category": "M",
+      "time": "00:25:49",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Mark Burley",
+      "club": "Macclesfield Harriers",
+      "category": "M",
+      "time": "00:25:53",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Evan Lewis",
+      "club": "Trafford AC",
+      "category": "MU18",
+      "time": "00:25:58",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Alfie Bundy",
+      "club": "Salford Harriers",
+      "category": "MU18",
+      "time": "00:26:11",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Joseph Pickard",
+      "club": "Macclesfield Harriers",
+      "category": "M",
+      "time": "00:26:15",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "David Lewis",
+      "club": "Dark Peak",
+      "category": "M",
+      "time": "00:26:25",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "Sean Collins",
+      "club": "Glossopdale Harriers",
+      "category": "M",
+      "time": "00:26:35",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Emily Cowper-Coles",
+      "club": "",
+      "category": "F",
+      "time": "00:26:55",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Alec Burns",
+      "club": "Glossopdale Harriers",
+      "category": "M",
+      "time": "00:27:01",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Jake Fearn",
+      "club": "Buxton AC",
+      "category": "M",
+      "time": "00:27:08",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Robin Horner",
+      "club": "East Cheshire Harriers",
+      "category": "M45",
+      "time": "00:27:23",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Andy Fleet",
+      "club": "Saddleworth Runners",
+      "category": "M",
+      "time": "00:28:02",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Ed Cooper",
+      "club": "",
+      "category": "M",
+      "time": "00:28:16",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Matthew Fuller",
+      "club": "",
+      "category": "M",
+      "time": "00:28:22",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Jonty Brown",
+      "club": "Buxton AC",
+      "category": "MU18",
+      "time": "00:28:49",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Nick Priestley",
+      "club": "",
+      "category": "M",
+      "time": "00:28:52",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Joel Tidmarsh",
+      "club": "Buxton AC",
+      "category": "MU18",
+      "time": "00:29:22",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Thomas Penn",
+      "club": "Goyt Valley Striders",
+      "category": "M",
+      "time": "00:29:26",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Seb Kinsey",
+      "club": "Glossopdale Harriers",
+      "category": "MU18",
+      "time": "00:29:44",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "William Aspinall",
+      "club": "Buxton AC",
+      "category": "MU18",
+      "time": "00:29:48",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Simon Pickard",
+      "club": "Stockport Harriers",
+      "category": "M50",
+      "time": "00:29:49",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Katia Tastagh",
+      "club": "Dark Peak",
+      "category": "F",
+      "time": "00:30:11",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Neil Pettie",
+      "club": "Macclesfield Harriers",
+      "category": "M50",
+      "time": "00:30:15",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Joseph Leonard",
+      "club": "",
+      "category": "M",
+      "time": "00:30:17",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Austin Frost",
+      "club": "Dark Peak",
+      "category": "M50",
+      "time": "00:30:53",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Constance Jenneson",
+      "club": "Buxton AC",
+      "category": "FU18",
+      "time": "00:31:17",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Zoe Barton",
+      "club": "Glossopdale Harriers",
+      "category": "F45",
+      "time": "00:31:29",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Andrew Wilcox",
+      "club": "Pennine Fell Runners",
+      "category": "M",
+      "time": "00:31:32",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Steve Lomas",
+      "club": "Macclesfield Harriers",
+      "category": "M55",
+      "time": "00:31:39",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Wayne Grant",
+      "club": "Goyt Valley Striders",
+      "category": "M45",
+      "time": "00:31:53",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "John Stockdale",
+      "club": "Marple Runners",
+      "category": "M50",
+      "time": "00:31:58",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "Andy Roberts",
+      "club": "Macclesfield Harriers",
+      "category": "M55",
+      "time": "00:31:59",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "Sylvie Ellis",
+      "club": "Denby Dale AC",
+      "category": "FU18",
+      "time": "00:32:47",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Chris Randall",
+      "club": "Goyt Valley Striders",
+      "category": "M45",
+      "time": "00:32:49",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Egg Cameron",
+      "club": "Macclesfield Harriers",
+      "category": "F",
+      "time": "00:32:52",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "John Nightingale",
+      "club": "",
+      "category": "M40",
+      "time": "00:33:32",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "Daniel Latham",
+      "club": "Pennine Fell Runners",
+      "category": "M",
+      "time": "00:33:36",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "Jo Bednall",
+      "club": "Buxton AC",
+      "category": "F55",
+      "time": "00:33:40",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "Dan Croft",
+      "club": "Macclesfield Harriers",
+      "category": "M55",
+      "time": "00:33:49",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Steven Kirkham",
+      "club": "",
+      "category": "M40",
+      "time": "00:33:54",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Philip Burns",
+      "club": "Stockport Harriers",
+      "category": "M45",
+      "time": "00:33:57",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "Craig Leith",
+      "club": "Start2Jog",
+      "category": "M55",
+      "time": "00:34:01",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Andrew Green",
+      "club": "",
+      "category": "M40",
+      "time": "00:34:05",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "Kathleen ODonnell",
+      "club": "Macclesfield Harriers",
+      "category": "F45",
+      "time": "00:34:31",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "William Mcdonald",
+      "club": "Buxton AC",
+      "category": "M",
+      "time": "00:34:37",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "Steve Swallow",
+      "club": "Macclesfield Harriers",
+      "category": "M55",
+      "time": "00:34:39",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "Robert Murphy",
+      "club": "Glossopdale Harriers",
+      "category": "M60",
+      "time": "00:34:43",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Mark Jenneson",
+      "club": "Buxton AC",
+      "category": "M45",
+      "time": "00:34:46",
+      "status": "finished"
+    },
+    {
+      "position": 55,
+      "name": "Timothy Crookes",
+      "club": "Glossopdale Harriers",
+      "category": "M55",
+      "time": "00:34:50",
+      "status": "finished"
+    },
+    {
+      "position": 56,
+      "name": "Laura Telford",
+      "club": "Macclesfield Harriers",
+      "category": "F45",
+      "time": "00:35:00",
+      "status": "finished"
+    },
+    {
+      "position": 57,
+      "name": "James McGill",
+      "club": "Goyt Valley Striders",
+      "category": "M45",
+      "time": "00:35:03",
+      "status": "finished"
+    },
+    {
+      "position": 58,
+      "name": "Jennie Pickard",
+      "club": "Stockport Harriers",
+      "category": "F50",
+      "time": "00:35:05",
+      "status": "finished"
+    },
+    {
+      "position": 59,
+      "name": "Alan Turner",
+      "club": "Glossop Triathlon Club",
+      "category": "M60",
+      "time": "00:35:10",
+      "status": "finished"
+    },
+    {
+      "position": 60,
+      "name": "James Stockdale",
+      "club": "Marple Runners",
+      "category": "M",
+      "time": "00:35:18",
+      "status": "finished"
+    },
+    {
+      "position": 61,
+      "name": "Andrew Green",
+      "club": "Denby Dale AC",
+      "category": "M55",
+      "time": "00:35:24",
+      "status": "finished"
+    },
+    {
+      "position": 62,
+      "name": "Faye Jasmine Waterhouse",
+      "club": "Stockport Harriers",
+      "category": "F",
+      "time": "00:35:27",
+      "status": "finished"
+    },
+    {
+      "position": 63,
+      "name": "Ian Mount",
+      "club": "",
+      "category": "M45",
+      "time": "00:35:28",
+      "status": "finished"
+    },
+    {
+      "position": 64,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "00:35:35",
+      "status": "finished"
+    },
+    {
+      "position": 65,
+      "name": "Paul Horner",
+      "club": "Start2Jog",
+      "category": "M40",
+      "time": "00:35:40",
+      "status": "finished"
+    },
+    {
+      "position": 66,
+      "name": "Anna Aspinall",
+      "club": "Goyt Valley Striders",
+      "category": "F40",
+      "time": "00:35:44",
+      "status": "finished"
+    },
+    {
+      "position": 67,
+      "name": "Sam Monteath",
+      "club": "Pennine Fell Runners",
+      "category": "M45",
+      "time": "00:35:49",
+      "status": "finished"
+    },
+    {
+      "position": 68,
+      "name": "Paul Fryers",
+      "club": "Penistone Footpath Runners",
+      "category": "M55",
+      "time": "00:35:50",
+      "status": "finished"
+    },
+    {
+      "position": 69,
+      "name": "Josh Hewitt",
+      "club": "Macclesfield Harriers",
+      "category": "M40",
+      "time": "00:35:53",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Mick Moorhouse",
+      "club": "Matlock AC",
+      "category": "M70",
+      "time": "00:35:56",
+      "status": "finished"
+    },
+    {
+      "position": 71,
+      "name": "Emma Mason",
+      "club": "Macclesfield Harriers",
+      "category": "F",
+      "time": "00:36:04",
+      "status": "finished"
+    },
+    {
+      "position": 72,
+      "name": "Matt Crompton",
+      "club": "Holmfirth Harriers",
+      "category": "M45",
+      "time": "00:36:17",
+      "status": "finished"
+    },
+    {
+      "position": 73,
+      "name": "Kate Meskell",
+      "club": "Saddleworth Runners",
+      "category": "F",
+      "time": "00:36:35",
+      "status": "finished"
+    },
+    {
+      "position": 74,
+      "name": "Matthew Asher",
+      "club": "",
+      "category": "M",
+      "time": "00:36:42",
+      "status": "finished"
+    },
+    {
+      "position": 75,
+      "name": "Ivan Whigham",
+      "club": "Goyt Valley Striders",
+      "category": "M60",
+      "time": "00:37:02",
+      "status": "finished"
+    },
+    {
+      "position": 76,
+      "name": "Andrea Lynes",
+      "club": "Macclesfield Harriers",
+      "category": "F55",
+      "time": "00:37:10",
+      "status": "finished"
+    },
+    {
+      "position": 77,
+      "name": "Peter Fleming",
+      "club": "Ballymena Runners",
+      "category": "M50",
+      "time": "00:37:14",
+      "status": "finished"
+    },
+    {
+      "position": 78,
+      "name": "Paul Davidson",
+      "club": "Chorlton Runners",
+      "category": "M45",
+      "time": "00:37:18",
+      "status": "finished"
+    },
+    {
+      "position": 79,
+      "name": "Sarah Walch",
+      "club": "Penistone Footpath Runners",
+      "category": "F40",
+      "time": "00:37:19",
+      "status": "finished"
+    },
+    {
+      "position": 80,
+      "name": "Chris Shaw",
+      "club": "Dark Peak",
+      "category": "M60",
+      "time": "00:37:39",
+      "status": "finished"
+    },
+    {
+      "position": 81,
+      "name": "Nick Grayson",
+      "club": "Start2Jog",
+      "category": "M",
+      "time": "00:37:42",
+      "status": "finished"
+    },
+    {
+      "position": 82,
+      "name": "Laura Howe",
+      "club": "",
+      "category": "F",
+      "time": "00:37:50",
+      "status": "finished"
+    },
+    {
+      "position": 83,
+      "name": "Gordon Cresswell",
+      "club": "Matlock AC",
+      "category": "M70",
+      "time": "00:37:59",
+      "status": "finished"
+    },
+    {
+      "position": 84,
+      "name": "Nick Ham",
+      "club": "Glossopdale Harriers",
+      "category": "M60",
+      "time": "00:38:02",
+      "status": "finished"
+    },
+    {
+      "position": 85,
+      "name": "Alex Waddington",
+      "club": "",
+      "category": "M45",
+      "time": "00:38:04",
+      "status": "finished"
+    },
+    {
+      "position": 86,
+      "name": "Frank Fielding",
+      "club": "Glossopdale Harriers",
+      "category": "M70",
+      "time": "00:38:20",
+      "status": "finished"
+    },
+    {
+      "position": 87,
+      "name": "Mark Gradwell",
+      "club": "",
+      "category": "M",
+      "time": "00:38:41",
+      "status": "finished"
+    },
+    {
+      "position": 88,
+      "name": "Graham Barnes",
+      "club": "",
+      "category": "M65",
+      "time": "00:38:50",
+      "status": "finished"
+    },
+    {
+      "position": 89,
+      "name": "Evan Fitzgerald",
+      "club": "",
+      "category": "MU18",
+      "time": "00:38:53",
+      "status": "finished"
+    },
+    {
+      "position": 90,
+      "name": "Steve Shaughnessy",
+      "club": "Stockport Harriers",
+      "category": "M65",
+      "time": "00:39:05",
+      "status": "finished"
+    },
+    {
+      "position": 91,
+      "name": "Matt Lees",
+      "club": "Bollington Harriers",
+      "category": "M50",
+      "time": "00:39:23",
+      "status": "finished"
+    },
+    {
+      "position": 92,
+      "name": "Andrew Dobson",
+      "club": "Goyt Valley Striders",
+      "category": "M45",
+      "time": "00:39:43",
+      "status": "finished"
+    },
+    {
+      "position": 93,
+      "name": "Rebecca Brimage",
+      "club": "Stockport Harriers",
+      "category": "F45",
+      "time": "00:40:01",
+      "status": "finished"
+    },
+    {
+      "position": 94,
+      "name": "Paul Neal",
+      "club": "",
+      "category": "M55",
+      "time": "00:40:03",
+      "status": "finished"
+    },
+    {
+      "position": 95,
+      "name": "Helen Wright",
+      "club": "Penistone Footpath Runners",
+      "category": "F40",
+      "time": "00:40:09",
+      "status": "finished"
+    },
+    {
+      "position": 96,
+      "name": "Alan Bocking",
+      "club": "Cheshire Hill Racers",
+      "category": "M70",
+      "time": "00:40:13",
+      "status": "finished"
+    },
+    {
+      "position": 97,
+      "name": "Roy Whittle",
+      "club": "Goyt Valley Striders",
+      "category": "M45",
+      "time": "00:40:27",
+      "status": "finished"
+    },
+    {
+      "position": 98,
+      "name": "Rebecca Canaway",
+      "club": "Saddleworth Runners",
+      "category": "F",
+      "time": "00:40:31",
+      "status": "finished"
+    },
+    {
+      "position": 99,
+      "name": "Eve Chaddock",
+      "club": "Achille Ratti",
+      "category": "F",
+      "time": "00:41:01",
+      "status": "finished"
+    },
+    {
+      "position": 100,
+      "name": "Rachel Watson",
+      "club": "Belle Vue Racers",
+      "category": "F45",
+      "time": "00:41:16",
+      "status": "finished"
+    },
+    {
+      "position": 101,
+      "name": "Michael Docherty",
+      "club": "",
+      "category": "M70",
+      "time": "00:42:27",
+      "status": "finished"
+    },
+    {
+      "position": 102,
+      "name": "Fay Lewis",
+      "club": "Trafford AC",
+      "category": "FU18",
+      "time": "00:42:34",
+      "status": "finished"
+    },
+    {
+      "position": 103,
+      "name": "Mary Jones",
+      "club": "Goyt Valley Striders",
+      "category": "F50",
+      "time": "00:43:00",
+      "status": "finished"
+    },
+    {
+      "position": 104,
+      "name": "Rebecca Cudahy",
+      "club": "Buxton AC",
+      "category": "FU18",
+      "time": "00:43:02",
+      "status": "finished"
+    },
+    {
+      "position": 105,
+      "name": "Peter Bailey",
+      "club": "Buxton AC",
+      "category": "M60",
+      "time": "00:43:19",
+      "status": "finished"
+    },
+    {
+      "position": 106,
+      "name": "Julie Greengrass",
+      "club": "Glossopdale Harriers",
+      "category": "F50",
+      "time": "00:43:32",
+      "status": "finished"
+    },
+    {
+      "position": 107,
+      "name": "Anjum Khan",
+      "club": "",
+      "category": "F45",
+      "time": "00:44:06",
+      "status": "finished"
+    },
+    {
+      "position": 108,
+      "name": "Melanie Bray",
+      "club": "Glossopdale Harriers",
+      "category": "F50",
+      "time": "00:44:29",
+      "status": "finished"
+    },
+    {
+      "position": 109,
+      "name": "Mark Henderson",
+      "club": "Holmfirth Harriers",
+      "category": "M60",
+      "time": "00:44:40",
+      "status": "finished"
+    },
+    {
+      "position": 110,
+      "name": "Shirley Ralph",
+      "club": "Bramhall Runners",
+      "category": "F45",
+      "time": "00:44:56",
+      "status": "finished"
+    },
+    {
+      "position": 111,
+      "name": "Jill Boustead",
+      "club": "Saddleworth Runners",
+      "category": "F65",
+      "time": "00:47:13",
+      "status": "finished"
+    },
+    {
+      "position": 112,
+      "name": "Susan Hinde",
+      "club": "Saddleworth Runners",
+      "category": "F60",
+      "time": "00:49:24",
+      "status": "finished"
+    },
+    {
+      "position": 113,
+      "name": "Jennifer Louise Bulman",
+      "club": "Bramhall Runners",
+      "category": "F",
+      "time": "00:50:23",
+      "status": "finished"
+    },
+    {
+      "position": 114,
+      "name": "Alexis Dinsmor",
+      "club": "Stockport Harriers",
+      "category": "F70",
+      "time": "00:54:53",
+      "status": "finished"
+    }
+  ]
+}

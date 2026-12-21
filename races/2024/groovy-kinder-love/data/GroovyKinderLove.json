@@ -1,0 +1,314 @@
+{
+  "filename": "GroovyKinderLove",
+  "title": "Groovy Kinder Love",
+  "year": 2024,
+  "date": "2024-09-14",
+  "sourceUrl": "https://www.t42.org.uk/cgi-bin/hc.pl?a=list&d=hc&f=groovy-kinder-love-2024",
+  "sourceKind": "external",
+  "results": [
+    {
+      "position": 1,
+      "name": "Tom Perry",
+      "club": "Dark Peak FR",
+      "category": "MU23",
+      "time": "02:26:14",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Matt Owens",
+      "club": "Pennine FR",
+      "category": "M45",
+      "time": "02:32:57",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Tim Barry",
+      "club": "Pennine FR",
+      "category": "MU23",
+      "time": "02:33:57",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Martin Cliffe",
+      "club": "Eryri Harriers",
+      "category": "M50",
+      "time": "02:41:00",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "James Stubbs",
+      "club": "Pennine FR",
+      "category": "M",
+      "time": "02:42:55",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Ben Tetler",
+      "club": "Glossopdale Harriers",
+      "category": "M45",
+      "time": "02:48:17",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Ian Ridgeway",
+      "club": "",
+      "category": "M",
+      "time": "02:52:34",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Ross Litherland",
+      "club": "",
+      "category": "M45",
+      "time": "02:55:32",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Edward Hammerton",
+      "club": "Slaithwaite Striders",
+      "category": "M",
+      "time": "03:06:04",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Paul Turner",
+      "club": "Totley AC",
+      "category": "M45",
+      "time": "03:06:38",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Dan Calverley",
+      "club": "Glossopdale Harriers",
+      "category": "M45",
+      "time": "03:09:29",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Ian Crutchley",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "03:09:33",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "David Madden",
+      "club": "",
+      "category": "M50",
+      "time": "03:10:03",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Anthony Riley",
+      "club": "",
+      "category": "M40",
+      "time": "03:13:09",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Matt Yardley",
+      "club": "Macclesfield Harriers & AC",
+      "category": "M50",
+      "time": "03:13:35",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Christopher Barry",
+      "club": "Pennine FR",
+      "category": "M",
+      "time": "03:16:56",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "David Barlow",
+      "club": "",
+      "category": "M55",
+      "time": "03:18:08",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Graeme Fox",
+      "club": "Pennine FR",
+      "category": "M",
+      "time": "03:18:38",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Clare Cummings",
+      "club": "Pennine FR",
+      "category": "F",
+      "time": "03:22:08",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "03:26:56",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Tom Spreyer",
+      "club": "",
+      "category": "M40",
+      "time": "03:32:49",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Luke Noble",
+      "club": "",
+      "category": "M40",
+      "time": "03:32:56",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Andrew Edwards",
+      "club": "",
+      "category": "M40",
+      "time": "03:33:02",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "David Whitfield",
+      "club": "Macclesfield Harriers & AC",
+      "category": "M55",
+      "time": "03:34:57",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Sally Hale",
+      "club": "Matlock AC",
+      "category": "F",
+      "time": "03:34:59",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Lars Bevanger",
+      "club": "Marple Runners",
+      "category": "M50",
+      "time": "03:38:16",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Gordon Humphreys",
+      "club": "Belper Harriers",
+      "category": "M45",
+      "time": "03:43:07",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Ayako Yokoyama-Nichols",
+      "club": "Matlock AC",
+      "category": "F50",
+      "time": "03:43:17",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Kate Ruffell",
+      "club": "Matlock AC",
+      "category": "F60",
+      "time": "03:50:36",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Simone Capponi",
+      "club": "Bowland FR",
+      "category": "M45",
+      "time": "03:52:12",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Peter Ogley",
+      "club": "Marple Runners",
+      "category": "M50",
+      "time": "03:52:58",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Kevin Allerton",
+      "club": "",
+      "category": "M50",
+      "time": "03:59:26",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Andrew Wilson",
+      "club": "",
+      "category": "M",
+      "time": "04:04:08",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Janine Higson",
+      "club": "Pennine FR",
+      "category": "F50",
+      "time": "04:04:15",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Rebecca Johnstone",
+      "club": "Meltham AC",
+      "category": "F50",
+      "time": "04:13:29",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Lorna Robinson",
+      "club": "Meltham AC",
+      "category": "F",
+      "time": "04:13:30",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "Nicola Pennington",
+      "club": "Belle Vue Racers",
+      "category": "F50",
+      "time": "04:45:00",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "Melanie Bray",
+      "club": "Glossopdale Harriers",
+      "category": "F50",
+      "time": "04:45:01",
+      "status": "finished"
+    }
+  ]
+}

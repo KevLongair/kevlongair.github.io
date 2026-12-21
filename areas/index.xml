@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Areas on Kev Longair</title>
-		<link>https://www.kevlongair.com/areas/</link>
+		<link>http://localhost:61678/areas/</link>
 		<description>Recent content in Areas on Kev Longair</description>
 		<generator>Hugo</generator>
 		<language>en-gb</language>
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Wed, 17 Apr 2024 18:30:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://www.kevlongair.com/areas/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:61678/areas/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Peak District</title>
-				<link>https://www.kevlongair.com/areas/peak-district/</link>
+				<link>http://localhost:61678/areas/peak-district/</link>
 				<pubDate>Wed, 17 Apr 2024 18:30:00 +0000</pubDate>
-				<guid>https://www.kevlongair.com/areas/peak-district/</guid>
+				<guid>http://localhost:61678/areas/peak-district/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Pennines</title>
-				<link>https://www.kevlongair.com/areas/pennines/</link>
+				<link>http://localhost:61678/areas/pennines/</link>
 				<pubDate>Sun, 03 Mar 2024 11:00:00 +0000</pubDate>
-				<guid>https://www.kevlongair.com/areas/pennines/</guid>
+				<guid>http://localhost:61678/areas/pennines/</guid>
 				<description></description>
 			</item>
 	</channel>

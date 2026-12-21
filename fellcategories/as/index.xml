@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>AS · Short, not less than 50 m/km on Kev Longair</title>
-		<link>https://www.kevlongair.com/fellcategories/as/</link>
+		<link>http://localhost:61678/fellcategories/as/</link>
 		<description>Recent content in AS · Short, not less than 50 m/km on Kev Longair</description>
 		<generator>Hugo</generator>
 		<language>en-gb</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Wed, 17 Apr 2024 18:30:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://www.kevlongair.com/fellcategories/as/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:61678/fellcategories/as/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Herod Farm 2024</title>
-				<link>https://www.kevlongair.com/races/2024/herod-farm/</link>
+				<link>http://localhost:61678/races/2024/herod-farm/</link>
 				<pubDate>Wed, 17 Apr 2024 18:30:00 +0000</pubDate>
-				<guid>https://www.kevlongair.com/races/2024/herod-farm/</guid>
+				<guid>http://localhost:61678/races/2024/herod-farm/</guid>
 				<description>Up and Down and Up and Down</description>
 			</item>
 	</channel>
