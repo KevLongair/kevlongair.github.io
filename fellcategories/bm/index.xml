@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>BM · Medium, not less than 25 m/km on Kev Longair</title>
-		<link>http://localhost:61678/fellcategories/bm/</link>
+		<link>https://www.kevlongair.com/fellcategories/bm/</link>
 		<description>Recent content in BM · Medium, not less than 25 m/km on Kev Longair</description>
 		<generator>Hugo</generator>
 		<language>en-gb</language>
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Sat, 23 Mar 2024 11:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:61678/fellcategories/bm/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://www.kevlongair.com/fellcategories/bm/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Chicken Run 2024</title>
-				<link>http://localhost:61678/races/2024/chicken-run/</link>
+				<link>https://www.kevlongair.com/races/2024/chicken-run/</link>
 				<pubDate>Sat, 23 Mar 2024 11:00:00 +0000</pubDate>
-				<guid>http://localhost:61678/races/2024/chicken-run/</guid>
+				<guid>https://www.kevlongair.com/races/2024/chicken-run/</guid>
 				<description>Running Headless</description>
 			</item>
 			<item>
 				<title>Ian Roberts Memorial 2024</title>
-				<link>http://localhost:61678/races/2024/ian-roberts-memorial/</link>
+				<link>https://www.kevlongair.com/races/2024/ian-roberts-memorial/</link>
 				<pubDate>Sun, 03 Mar 2024 11:00:00 +0000</pubDate>
-				<guid>http://localhost:61678/races/2024/ian-roberts-memorial/</guid>
+				<guid>https://www.kevlongair.com/races/2024/ian-roberts-memorial/</guid>
 				<description>Muddy Moors</description>
 			</item>
 	</channel>

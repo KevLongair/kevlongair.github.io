@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Fell categories on Kev Longair</title>
-		<link>http://localhost:61678/fellcategories/</link>
+		<link>https://www.kevlongair.com/fellcategories/</link>
 		<description>Recent content in Fell categories on Kev Longair</description>
 		<generator>Hugo</generator>
 		<language>en-gb</language>
@@ -12,47 +12,47 @@
 		
 			<lastBuildDate>Wed, 17 Apr 2024 18:30:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:61678/fellcategories/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://www.kevlongair.com/fellcategories/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>AS · Short, not less than 50 m/km</title>
-				<link>http://localhost:61678/fellcategories/as/</link>
+				<link>https://www.kevlongair.com/fellcategories/as/</link>
 				<pubDate>Wed, 17 Apr 2024 18:30:00 +0000</pubDate>
-				<guid>http://localhost:61678/fellcategories/as/</guid>
+				<guid>https://www.kevlongair.com/fellcategories/as/</guid>
 				<description>&lt;p&gt;Short fell race: 10 kilometres or less, averaging not less than 50 metres climb per kilometre.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>BM · Medium, not less than 25 m/km</title>
-				<link>http://localhost:61678/fellcategories/bm/</link>
+				<link>https://www.kevlongair.com/fellcategories/bm/</link>
 				<pubDate>Sat, 23 Mar 2024 11:00:00 +0000</pubDate>
-				<guid>http://localhost:61678/fellcategories/bm/</guid>
+				<guid>https://www.kevlongair.com/fellcategories/bm/</guid>
 				<description>&lt;p&gt;Medium fell race: over 10 but under 20 kilometres, averaging not less than 25 metres climb per kilometre.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>AL · Long, not less than 50 m/km</title>
-				<link>http://localhost:61678/fellcategories/al/</link>
+				<link>https://www.kevlongair.com/fellcategories/al/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:61678/fellcategories/al/</guid>
+				<guid>https://www.kevlongair.com/fellcategories/al/</guid>
 				<description>&lt;p&gt;Long fell race: 20 kilometres or over, averaging not less than 50 metres climb per kilometre.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>AM · Medium, not less than 50 m/km</title>
-				<link>http://localhost:61678/fellcategories/am/</link>
+				<link>https://www.kevlongair.com/fellcategories/am/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:61678/fellcategories/am/</guid>
+				<guid>https://www.kevlongair.com/fellcategories/am/</guid>
 				<description>&lt;p&gt;Medium fell race: over 10 but under 20 kilometres, averaging not less than 50 metres climb per kilometre.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>BL · Long, not less than 25 m/km</title>
-				<link>http://localhost:61678/fellcategories/bl/</link>
+				<link>https://www.kevlongair.com/fellcategories/bl/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:61678/fellcategories/bl/</guid>
+				<guid>https://www.kevlongair.com/fellcategories/bl/</guid>
 				<description>&lt;p&gt;Long fell race: 20 kilometres or over, averaging not less than 25 metres climb per kilometre.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>BS · Short, not less than 25 m/km</title>
-				<link>http://localhost:61678/fellcategories/bs/</link>
+				<link>https://www.kevlongair.com/fellcategories/bs/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:61678/fellcategories/bs/</guid>
+				<guid>https://www.kevlongair.com/fellcategories/bs/</guid>
 				<description>&lt;p&gt;Short fell race: 10 kilometres or less, averaging not less than 25 metres climb per kilometre.&lt;/p&gt;</description>
 			</item>
 	</channel>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Locations on Kev Longair</title>
-		<link>http://localhost:61678/locations/</link>
+		<link>https://www.kevlongair.com/locations/</link>
 		<description>Recent content in Locations on Kev Longair</description>
 		<generator>Hugo</generator>
 		<language>en-gb</language>
@@ -12,26 +12,26 @@
 		
 			<lastBuildDate>Wed, 17 Apr 2024 18:30:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:61678/locations/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://www.kevlongair.com/locations/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Glossop</title>
-				<link>http://localhost:61678/locations/glossop/</link>
+				<link>https://www.kevlongair.com/locations/glossop/</link>
 				<pubDate>Wed, 17 Apr 2024 18:30:00 +0000</pubDate>
-				<guid>http://localhost:61678/locations/glossop/</guid>
+				<guid>https://www.kevlongair.com/locations/glossop/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Hayfield</title>
-				<link>http://localhost:61678/locations/hayfield/</link>
+				<link>https://www.kevlongair.com/locations/hayfield/</link>
 				<pubDate>Sat, 23 Mar 2024 11:00:00 +0000</pubDate>
-				<guid>http://localhost:61678/locations/hayfield/</guid>
+				<guid>https://www.kevlongair.com/locations/hayfield/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Marsden</title>
-				<link>http://localhost:61678/locations/marsden/</link>
+				<link>https://www.kevlongair.com/locations/marsden/</link>
 				<pubDate>Sun, 03 Mar 2024 11:00:00 +0000</pubDate>
-				<guid>http://localhost:61678/locations/marsden/</guid>
+				<guid>https://www.kevlongair.com/locations/marsden/</guid>
 				<description></description>
 			</item>
 	</channel>
