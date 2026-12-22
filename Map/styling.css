@@ -6,6 +6,22 @@ body.MapPage {
 body.MapPage {
   display: flex;
   flex-direction: column;
+  grid-template-columns: none;
+  grid-template-areas: none;
+  grid-auto-rows: auto;
+}
+
+body.MapPage header,
+body.MapPage footer {
+  box-sizing: border-box;
+  width: min(100% - 2rem, var(--page-width));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body.MapPage .MapMain {
+  flex: 1 1 auto;
+  width: 100%;
 }
 
 .MapMain {
@@ -278,37 +294,6 @@ body.MapPage {
   .RaceLegendSwatch--finish {
     background: #eee;
   }
-}
-
-.results-table {
-  display: none;
-}
-
-.map-nav {
-  z-index: 1;
-  display: block;
-  float: right;
-  position: relative;
-  background-color: #3386c0;
-  padding: 10px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.25);
-  text-align: right;
-}
-
-.map-nav-grid {
-  display: grid;
-  grid-template-columns: auto auto;
-  grid-template-rows: auto;
-}
-
-.map-nav-grid input[type="checkbox"] {
-  visibility: visible;
-  cursor: pointer;
-}
-
-.map-nav-grid label {
-  cursor: pointer;
-  user-select: none;
 }
 
 .nodisplay {
