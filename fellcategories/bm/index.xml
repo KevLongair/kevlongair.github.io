@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Sat, 23 Mar 2024 11:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 11 May 2024 10:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/fellcategories/bm/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Cake Race 2024</title>
+				<link>https://www.kevlongair.com/races/2024/the-cake-race/</link>
+				<pubDate>Sat, 11 May 2024 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2024/the-cake-race/</guid>
+				<description>Warm Cake?</description>
+			</item>
+			<item>
+				<title>Kinder Downfall 2024</title>
+				<link>https://www.kevlongair.com/races/2024/kinder-downfall/</link>
+				<pubDate>Sun, 21 Apr 2024 10:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2024/kinder-downfall/</guid>
+				<description>William Clough is my Nemesis</description>
+			</item>
 			<item>
 				<title>Chicken Run 2024</title>
 				<link>https://www.kevlongair.com/races/2024/chicken-run/</link>

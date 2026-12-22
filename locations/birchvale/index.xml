@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Birchvale on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/birchvale/</link>
+		<description>Recent content in Birchvale on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 24 Nov 2024 11:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/birchvale/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Famous Grouse 2024</title>
+				<link>https://www.kevlongair.com/races/2024/famous-grouse/</link>
+				<pubDate>Sun, 24 Nov 2024 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2024/famous-grouse/</guid>
+				<description>Long Start</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Diggle on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/diggle/</link>
+		<description>Recent content in Diggle on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 11 May 2024 10:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/diggle/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>The Cake Race 2024</title>
+				<link>https://www.kevlongair.com/races/2024/the-cake-race/</link>
+				<pubDate>Sat, 11 May 2024 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2024/the-cake-race/</guid>
+				<description>Warm Cake?</description>
+			</item>
+	</channel>
+</rss>

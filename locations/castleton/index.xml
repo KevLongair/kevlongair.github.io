@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Castleton on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/castleton/</link>
+		<description>Recent content in Castleton on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 19 Jun 2024 18:30:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/castleton/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>DCRO Dash 2024</title>
+				<link>https://www.kevlongair.com/races/2024/dcro-dash/</link>
+				<pubDate>Wed, 19 Jun 2024 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2024/dcro-dash/</guid>
+				<description>Not Caving In</description>
+			</item>
+	</channel>
+</rss>

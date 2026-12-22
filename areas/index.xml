@@ -10,20 +10,34 @@
 		
 		
 		
-			<lastBuildDate>Wed, 17 Apr 2024 18:30:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 01 Dec 2024 11:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/areas/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Peak District</title>
 				<link>https://www.kevlongair.com/areas/peak-district/</link>
-				<pubDate>Wed, 17 Apr 2024 18:30:00 +0000</pubDate>
+				<pubDate>Sun, 01 Dec 2024 11:00:00 +0000</pubDate>
 				<guid>https://www.kevlongair.com/areas/peak-district/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Fife</title>
+				<link>https://www.kevlongair.com/areas/fife/</link>
+				<pubDate>Sun, 25 Aug 2024 09:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/fife/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Lake District</title>
+				<link>https://www.kevlongair.com/areas/lake-district/</link>
+				<pubDate>Sun, 21 Jul 2024 12:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/lake-district/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Pennines</title>
 				<link>https://www.kevlongair.com/areas/pennines/</link>
-				<pubDate>Sun, 03 Mar 2024 11:00:00 +0000</pubDate>
+				<pubDate>Thu, 04 Jul 2024 18:30:00 +0000</pubDate>
 				<guid>https://www.kevlongair.com/areas/pennines/</guid>
 				<description></description>
 			</item>

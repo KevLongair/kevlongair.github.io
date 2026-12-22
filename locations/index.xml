@@ -10,21 +10,126 @@
 		
 		
 		
-			<lastBuildDate>Wed, 17 Apr 2024 18:30:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 01 Dec 2024 11:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/locations/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Tintwistle</title>
+				<link>https://www.kevlongair.com/locations/tintwistle/</link>
+				<pubDate>Sun, 01 Dec 2024 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/tintwistle/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Birchvale</title>
+				<link>https://www.kevlongair.com/locations/birchvale/</link>
+				<pubDate>Sun, 24 Nov 2024 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/birchvale/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Glossop</title>
 				<link>https://www.kevlongair.com/locations/glossop/</link>
-				<pubDate>Wed, 17 Apr 2024 18:30:00 +0000</pubDate>
+				<pubDate>Sat, 16 Nov 2024 11:00:00 +0000</pubDate>
 				<guid>https://www.kevlongair.com/locations/glossop/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Buxton</title>
+				<link>https://www.kevlongair.com/locations/buxton/</link>
+				<pubDate>Sun, 13 Oct 2024 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/buxton/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Hayfield</title>
 				<link>https://www.kevlongair.com/locations/hayfield/</link>
-				<pubDate>Sat, 23 Mar 2024 11:00:00 +0000</pubDate>
+				<pubDate>Sat, 14 Sep 2024 10:00:00 +0000</pubDate>
 				<guid>https://www.kevlongair.com/locations/hayfield/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Kirkcaldy</title>
+				<link>https://www.kevlongair.com/locations/kirkcaldy/</link>
+				<pubDate>Sun, 25 Aug 2024 09:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/kirkcaldy/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Buxworth</title>
+				<link>https://www.kevlongair.com/locations/buxworth/</link>
+				<pubDate>Wed, 14 Aug 2024 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/buxworth/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Chinley</title>
+				<link>https://www.kevlongair.com/locations/chinley/</link>
+				<pubDate>Thu, 25 Jul 2024 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/chinley/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Kentmere</title>
+				<link>https://www.kevlongair.com/locations/kentmere/</link>
+				<pubDate>Sun, 21 Jul 2024 12:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/kentmere/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Charlesworth</title>
+				<link>https://www.kevlongair.com/locations/charlesworth/</link>
+				<pubDate>Sat, 13 Jul 2024 13:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/charlesworth/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Hathersage</title>
+				<link>https://www.kevlongair.com/locations/hathersage/</link>
+				<pubDate>Mon, 08 Jul 2024 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/hathersage/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Greenfield</title>
+				<link>https://www.kevlongair.com/locations/greenfield/</link>
+				<pubDate>Thu, 04 Jul 2024 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/greenfield/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Hope</title>
+				<link>https://www.kevlongair.com/locations/hope/</link>
+				<pubDate>Wed, 26 Jun 2024 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/hope/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tideswell</title>
+				<link>https://www.kevlongair.com/locations/tideswell/</link>
+				<pubDate>Fri, 21 Jun 2024 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/tideswell/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Castleton</title>
+				<link>https://www.kevlongair.com/locations/castleton/</link>
+				<pubDate>Wed, 19 Jun 2024 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/castleton/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Diggle</title>
+				<link>https://www.kevlongair.com/locations/diggle/</link>
+				<pubDate>Sat, 11 May 2024 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/diggle/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Goyt Valley</title>
+				<link>https://www.kevlongair.com/locations/goyt-valley/</link>
+				<pubDate>Wed, 08 May 2024 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/locations/goyt-valley/</guid>
 				<description></description>
 			</item>
 			<item>

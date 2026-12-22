@@ -1,4 +1,52 @@
 {
+  "2024/AldermansAscent": {
+    "ascent": 400,
+    "category": "AS",
+    "distance": 8.5,
+    "draft": false,
+    "mapname": "AldermansAscent",
+    "permalink": "/races/2024/aldermans-ascent/",
+    "racedate": "2024-07-04T18:31:43Z",
+    "start": [
+      -2.00804,
+      53.542016
+    ],
+    "title": "Rangers Alderman's Ascent 2024",
+    "track": "/races/2024/aldermans-ascent/data/AldermansAscent.geojson",
+    "year": 2024
+  },
+  "2024/BigStone": {
+    "ascent": 373,
+    "category": "AS",
+    "distance": 6.3,
+    "draft": false,
+    "mapname": "BigStone",
+    "permalink": "/races/2024/big-stone/",
+    "racedate": "2024-07-25T18:30:27Z",
+    "start": [
+      -1.942955,
+      53.339238
+    ],
+    "title": "Big Stone 2024",
+    "track": "/races/2024/big-stone/data/BigStone.geojson",
+    "year": 2024
+  },
+  "2024/CharlesworthAndChisworthCarnival": {
+    "ascent": 180,
+    "category": "BS",
+    "distance": 5,
+    "draft": false,
+    "mapname": "CharlesworthAndChisworthCarnival",
+    "permalink": "/races/2024/charlesworth-and-chisworth-carnival/",
+    "racedate": "2024-07-13T13:31:46Z",
+    "start": [
+      -1.996404,
+      53.429781
+    ],
+    "title": "Charlesworth Carnival 2024",
+    "track": "/races/2024/charlesworth-and-chisworth-carnival/data/CharlesworthAndChisworthCarnival.geojson",
+    "year": 2024
+  },
   "2024/ChickenRun": {
     "ascent": 433,
     "category": "BM",
@@ -13,6 +61,102 @@
     ],
     "title": "Chicken Run 2024",
     "track": "/races/2024/chicken-run/data/ChickenRun.geojson",
+    "year": 2024
+  },
+  "2024/DCRODash": {
+    "ascent": 385,
+    "category": "BS",
+    "distance": 8.5,
+    "draft": false,
+    "mapname": "DCRODash",
+    "permalink": "/races/2024/dcro-dash/",
+    "racedate": "2024-06-19T18:30:00Z",
+    "start": [
+      -1.782265,
+      53.33984
+    ],
+    "title": "DCRO Dash 2024",
+    "track": "/races/2024/dcro-dash/data/DCRODash.geojson",
+    "year": 2024
+  },
+  "2024/EcclesPike": {
+    "ascent": 305,
+    "category": "AS",
+    "distance": 5.4,
+    "draft": false,
+    "mapname": "EcclesPike",
+    "permalink": "/races/2024/eccles-pike/",
+    "racedate": "2024-08-14T18:31:51Z",
+    "start": [
+      -1.964922,
+      53.336382
+    ],
+    "title": "Eccles Pike 2024",
+    "track": "/races/2024/eccles-pike/data/EcclesPike.geojson",
+    "year": 2024
+  },
+  "2024/FamousGrouse": {
+    "ascent": 335,
+    "category": "BS",
+    "distance": 8.4,
+    "draft": false,
+    "mapname": "FamousGrouse",
+    "permalink": "/races/2024/famous-grouse/",
+    "racedate": "2024-11-24T11:00:20Z",
+    "start": [
+      -1.965227,
+      53.378299
+    ],
+    "title": "Famous Grouse 2024",
+    "track": "/races/2024/famous-grouse/data/FamousGrouse.geojson",
+    "year": 2024
+  },
+  "2024/GravyPud": {
+    "ascent": 305,
+    "category": "BS",
+    "distance": 8,
+    "draft": false,
+    "mapname": "GravyPud",
+    "permalink": "/races/2024/gravy-pud/",
+    "racedate": "2024-12-01T11:01:44Z",
+    "start": [
+      -1.96846,
+      53.472777
+    ],
+    "title": "Gravy Pud 2024",
+    "track": "/races/2024/gravy-pud/data/GravyPud.geojson",
+    "year": 2024
+  },
+  "2024/GroovyKinderLove": {
+    "ascent": 1270,
+    "category": "AL",
+    "distance": 24.5,
+    "draft": false,
+    "mapname": "GroovyKinderLove",
+    "permalink": "/races/2024/groovy-kinder-love/",
+    "racedate": "2024-09-14T10:00:11Z",
+    "start": [
+      -1.941241,
+      53.377283
+    ],
+    "title": "Groovy Kinder Love 2024",
+    "track": "/races/2024/groovy-kinder-love/data/GroovyKinderLove.geojson",
+    "year": 2024
+  },
+  "2024/HathersageGala": {
+    "ascent": 325,
+    "category": "BS",
+    "distance": 7.2,
+    "draft": false,
+    "mapname": "HathersageGala",
+    "permalink": "/races/2024/hathersage-gala/",
+    "racedate": "2024-07-08T18:35:51Z",
+    "start": [
+      -1.65047,
+      53.331124
+    ],
+    "title": "Hathersage Gala 2024",
+    "track": "/races/2024/hathersage-gala/data/HathersageGala.geojson",
     "year": 2024
   },
   "2024/HerodFarm": {
@@ -31,6 +175,22 @@
     "track": "/races/2024/herod-farm/data/HerodFarm.geojson",
     "year": 2024
   },
+  "2024/Hope": {
+    "ascent": 458,
+    "category": "BS",
+    "distance": 9.5,
+    "draft": false,
+    "mapname": "Hope",
+    "permalink": "/races/2024/hope-wakes/",
+    "racedate": "2024-06-26T18:31:35Z",
+    "start": [
+      -1.750451,
+      53.348514
+    ],
+    "title": "Hope Wakes 2024",
+    "track": "/races/2024/hope-wakes/data/Hope.geojson",
+    "year": 2024
+  },
   "2024/IanRobertsMemorial": {
     "ascent": 260,
     "category": "BM",
@@ -45,6 +205,182 @@
     ],
     "title": "Ian Roberts Memorial 2024",
     "track": "/races/2024/ian-roberts-memorial/data/IanRobertsMemorial.geojson",
+    "year": 2024
+  },
+  "2024/KentmereHorseshoe": {
+    "ascent": 1006,
+    "category": "AM",
+    "distance": 19.8,
+    "draft": false,
+    "mapname": "KentmereHorseshoe",
+    "permalink": "/races/2024/kentmere-horseshoe/",
+    "racedate": "2024-07-21T11:59:59Z",
+    "start": [
+      -2.836929,
+      54.428657
+    ],
+    "title": "Kentmere Horseshoe 2024",
+    "track": "/races/2024/kentmere-horseshoe/data/KentmereHorseshoe.geojson",
+    "year": 2024
+  },
+  "2024/KinderDownfall": {
+    "ascent": 600,
+    "category": "BM",
+    "distance": 15.4,
+    "draft": false,
+    "mapname": "KinderDownfall",
+    "permalink": "/races/2024/kinder-downfall/",
+    "racedate": "2024-04-21T10:31:40Z",
+    "start": [
+      -1.945489,
+      53.379503
+    ],
+    "title": "Kinder Downfall 2024",
+    "track": "/races/2024/kinder-downfall/data/KinderDownfall.geojson",
+    "year": 2024
+  },
+  "2024/KinderTrog": {
+    "ascent": 900,
+    "category": "BL",
+    "distance": 25,
+    "draft": false,
+    "mapname": "KinderTrog",
+    "permalink": "/races/2024/kinder-trog/",
+    "racedate": "2024-06-30T10:01:06Z",
+    "start": [
+      -1.949401,
+      53.381598
+    ],
+    "title": "Kinder Trog 2024",
+    "track": "/races/2024/kinder-trog/data/KinderTrog.geojson",
+    "year": 2024
+  },
+  "2024/KirkcaldyHalf": {
+    "ascent": 350,
+    "category": "Half Marathon",
+    "distance": 21.1,
+    "draft": false,
+    "mapname": "KirkcaldyHalf",
+    "permalink": "/races/2024/kirkcaldy-half/",
+    "racedate": "2024-08-25T09:00:25Z",
+    "start": [
+      -3.171796,
+      56.107311
+    ],
+    "title": "Kirkcaldy Half 2024",
+    "track": "/races/2024/kirkcaldy-half/data/KirkcaldyHalf.geojson",
+    "year": 2024
+  },
+  "2024/MountFamine": {
+    "ascent": 564,
+    "category": "AS",
+    "distance": 8,
+    "draft": false,
+    "mapname": "MountFamine",
+    "permalink": "/races/2024/mount-famine/",
+    "racedate": "2024-05-18T10:01:22Z",
+    "start": [
+      -1.933217,
+      53.376807
+    ],
+    "title": "Mount Famine 2024",
+    "track": "/races/2024/mount-famine/data/MountFamine.geojson",
+    "year": 2024
+  },
+  "2024/PadfieldPlumScamper": {
+    "ascent": 320,
+    "category": "AS",
+    "distance": 8.8,
+    "draft": false,
+    "mapname": "PadfieldPlumScamper",
+    "permalink": "/races/2024/padfield-plum-scamper/",
+    "racedate": "2024-11-16T10:59:32Z",
+    "start": [
+      -1.94277,
+      53.463059
+    ],
+    "title": "Padfield 2024",
+    "track": "/races/2024/padfield-plum-scamper/data/PadfieldPlumScamper.geojson",
+    "year": 2024
+  },
+  "2024/ShelfMoor": {
+    "ascent": 457,
+    "category": "AS",
+    "distance": 9.6,
+    "draft": false,
+    "mapname": "ShelfMoor",
+    "permalink": "/races/2024/shelf-moor/",
+    "racedate": "2024-09-21T09:59:12Z",
+    "start": [
+      -1.920802,
+      53.451713
+    ],
+    "title": "Shelf Moor 2024",
+    "track": "/races/2024/shelf-moor/data/ShelfMoor.geojson",
+    "year": 2024
+  },
+  "2024/ShiningTor": {
+    "ascent": 311,
+    "category": "BS",
+    "distance": 10,
+    "draft": false,
+    "mapname": "ShiningTor",
+    "permalink": "/races/2024/shining-tor/",
+    "racedate": "2024-05-08T18:32:34Z",
+    "start": [
+      -1.981868,
+      53.27515
+    ],
+    "title": "Shining Tor 2024",
+    "track": "/races/2024/shining-tor/data/ShiningTor.geojson",
+    "year": 2024
+  },
+  "2024/TheCakeRace": {
+    "ascent": 518,
+    "category": "BM",
+    "distance": 16,
+    "draft": false,
+    "mapname": "TheCakeRace",
+    "permalink": "/races/2024/the-cake-race/",
+    "racedate": "2024-05-11T10:11:31Z",
+    "start": [
+      -1.989556,
+      53.569241
+    ],
+    "title": "The Cake Race 2024",
+    "track": "/races/2024/the-cake-race/data/TheCakeRace.geojson",
+    "year": 2024
+  },
+  "2024/Tideswell": {
+    "ascent": 190,
+    "category": "BS",
+    "distance": 7.3,
+    "draft": false,
+    "mapname": "Tideswell",
+    "permalink": "/races/2024/tideswell-fell-race/",
+    "racedate": "2024-06-21T18:31:23Z",
+    "start": [
+      -1.794429,
+      53.255983
+    ],
+    "title": "Tideswell 2024",
+    "track": "/races/2024/tideswell-fell-race/data/Tideswell.geojson",
+    "year": 2024
+  },
+  "2024/Windgather": {
+    "ascent": 762,
+    "category": "BL",
+    "distance": 21.7,
+    "draft": false,
+    "mapname": "Windgather",
+    "permalink": "/races/2024/windgather/",
+    "racedate": "2024-10-13T09:59:20Z",
+    "start": [
+      -1.93498,
+      53.254265
+    ],
+    "title": "Windgather 2024",
+    "track": "/races/2024/windgather/data/Windgather.geojson",
     "year": 2024
   }
 }

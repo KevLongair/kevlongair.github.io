@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Buxton on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/buxton/</link>
+		<description>Recent content in Buxton on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 13 Oct 2024 10:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/buxton/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Windgather 2024</title>
+				<link>https://www.kevlongair.com/races/2024/windgather/</link>
+				<pubDate>Sun, 13 Oct 2024 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2024/windgather/</guid>
+				<description>Ankle Twisting</description>
+			</item>
+	</channel>
+</rss>
