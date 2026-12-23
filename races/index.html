@@ -12,10 +12,10 @@
 <meta property="og:url" content="https://www.kevlongair.com/races/">
 <meta property="og:type" content="website">
 
-      <link rel="stylesheet" href="/css/main.min.810b035376fd3e657ad2696e5db03d4f663405b93153a6c0563e58609b70b395.css" integrity="sha256-gQsDU3b9PmV60mluXbA9T2Y0BbkxU6bAVj5YYJtws5U=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/main.min.94832b209e7c3220a9642913acc4d814cf5c3f0789ca4b3fddab1c1131f4d5ad.css" integrity="sha256-lIMrIJ58MiCpZCkTrMTYFM9cPweJyks/3ascETH01a0=" crossorigin="anonymous">
 
 
-      <script src="/js/main.7ed9b2a8c52481a099ac36d0a0718f4ae87d3fb7f14b62f2a0330ddd04af4398.js" integrity="sha256-ftmyqMUkgaCZrDbQoHGPSuh9P7fxS2LyoDMN3QSvQ5g=" crossorigin="anonymous"></script>
+      <script src="/js/main.27e904fb8fa5d442aea06f6d485e49db3d1ce0522c7238ad333339f21a5a97e5.js" integrity="sha256-J&#43;kE&#43;4&#43;l1EKuoG9tSF5J2z0c4FIscjitMzM58hpal&#43;U=" crossorigin="anonymous"></script>
 
 
   <link rel="preload" href="/css/et-book/et-book-roman-line-figures/et-book-roman-line-figures.woff" as="font" type="font/woff" crossorigin>
@@ -63,6 +63,11 @@
 	<symbol id="areas" viewBox="0 0 24 24" fill="none">
 		<path d="M9 20L3 17V4L9 7M9 20L15 17M9 20V7M15 17L21 20V7L15 4M15 17V4M9 7L15 4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 	</symbol>
+	<symbol id="years" viewBox="0 0 24 24" fill="none">
+		<rect x="3" y="5" width="18" height="16" rx="2" stroke-width="2"/>
+		<path d="M3 10h18" stroke-width="2"/>
+		<path d="M8 3v4M16 3v4" stroke-width="2" stroke-linecap="round"/>
+	</symbol>
 	<symbol id="roadcategories" viewBox="0 0 32 32" fill="none">
 		<path class="st0" d="M27,28h-8.1c-1.2,0-2.3-0.5-3.2-1.3L3,14l7-8v0c0,3.9,4.1,8,8,8h1v0c-0.1,4.5,1.6,7.8,6,9.2
 			c0.3,0.1,0.5,0.2,0.8,0.2l0,0c1.2,0.3,2,1.6,1.7,2.8L27,28z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -107,6 +112,9 @@
 					<a class="SiteNavLink" href="/Map/MainMap.html">Map</a>
 				</li>
 				<li>
+					<a class="SiteNavLink" href="/years/">Years</a>
+				</li>
+				<li>
 					<a class="SiteNavLink" href="/areas/">Areas</a>
 				</li>
 				<li>
@@ -147,13 +155,24 @@
       <option value="ascent">Ascent</option>
     </select>
   </label>
+  <label>Year
+    <select name="race-year">
+      <option value="">All years</option>
+      <option value="2025">2025</option>
+      <option value="2024">2024</option>
+    </select>
+  </label>
   <label>Area
     <select name="race-area">
       <option value="">All areas</option>
+      <option value="Cheshire">Cheshire</option>
       <option value="Fife">Fife</option>
       <option value="Lake District">Lake District</option>
       <option value="Peak District">Peak District</option>
       <option value="Pennines">Pennines</option>
+      <option value="South Lanarkshire">South Lanarkshire</option>
+      <option value="South Pennines">South Pennines</option>
+      <option value="Yorkshire Dales">Yorkshire Dales</option>
     </select>
   </label>
   <label>Fell / road
@@ -166,12 +185,813 @@
 </div>
 <p class="RaceListEmpty" hidden>No races match these filters.</p>
 <div class="RaceCardList">
+<a class="RaceCardLink" href="/races/2025/moors-the-merrier/"
+  data-title="Moors the Merrier 2025"
+  data-distance="34"
+  data-ascent="1220"
+  data-area="South Pennines"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-12-13T09:00:45Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Moors the Merrier 2025</span>
+		<span class="RaceCardSummary">Moor-ish</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      34&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      1220&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Mytholmroyd</span>
+			<span class="RaceCardCategory">BL</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/gravy-pud/"
+  data-title="Gravy Pud 2025"
+  data-distance="8.5"
+  data-ascent="325"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-12-07T11:01:30Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Gravy Pud 2025</span>
+		<span class="RaceCardSummary">Pudding in the Effort</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      8.5&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      325&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Tintwistle</span>
+			<span class="RaceCardCategory">BS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/famous-grouse/"
+  data-title="Famous Grouse 2025"
+  data-distance="8.4"
+  data-ascent="335"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-11-30T11:02:01Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Famous Grouse 2025</span>
+		<span class="RaceCardSummary">Iced Grouse</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      8.4&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      335&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Birch Vale</span>
+			<span class="RaceCardCategory">BS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/padfield/"
+  data-title="Padfield 2025"
+  data-distance="7"
+  data-ascent="250"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-11-23T11:00:37Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Padfield 2025</span>
+		<span class="RaceCardSummary">Wet Pad</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      7&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      250&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Padfield</span>
+			<span class="RaceCardCategory">BS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/tour-of-pendle/"
+  data-title="Tour of Pendle 2025"
+  data-distance="27"
+  data-ascent="1473"
+  data-area="South Pennines"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-11-15T10:12:55Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Tour of Pendle 2025</span>
+		<span class="RaceCardSummary">Claggy</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      27&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      1473&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Barley</span>
+			<span class="RaceCardCategory">AL</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/tinto/"
+  data-title="Tinto 2025"
+  data-distance="7"
+  data-ascent="460"
+  data-area="South Lanarkshire"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-11-01T12:00:03Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Tinto 2025</span>
+		<span class="RaceCardSummary">Soup &amp; Pie *&amp;* Cake!</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      7&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      460&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Thankerton</span>
+			<span class="RaceCardCategory">AS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/macclesfield-half/"
+  data-title="Macclesfield Half 2025"
+  data-distance="21.1"
+  data-ascent="262"
+  data-area="Cheshire"
+  data-racetype="Road"
+  data-year="2025"
+  data-date="2025-10-26T09:00:01Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Macclesfield Half 2025</span>
+		<span class="RaceCardSummary">Not By Half</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      21.1&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      262&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Macclesfield</span>
+			<span class="RaceCardCategory">Half Marathon</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/ilam/"
+  data-title="Ilam Three Peaks 2025"
+  data-distance="6.4"
+  data-ascent="520"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-09-28T10:00:01Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Ilam Three Peaks 2025</span>
+		<span class="RaceCardSummary">Thorpedo</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      6.4&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      520&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Ilam</span>
+			<span class="RaceCardCategory">AS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/sedbergh/"
+  data-title="Sedbergh Hills 2025"
+  data-distance="22.5"
+  data-ascent="1830"
+  data-area="Yorkshire Dales"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-08-17T10:00:22Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Sedbergh Hills 2025</span>
+		<span class="RaceCardSummary">Water Problem</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      22.5&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      1830&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Sedbergh</span>
+			<span class="RaceCardCategory">AL</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/eccles-pike/"
+  data-title="Eccles Pike 2025"
+  data-distance="5.2"
+  data-ascent="260"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-08-13T18:30:49Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Eccles Pike 2025</span>
+		<span class="RaceCardSummary">Warming Up</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      5.2&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      260&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Buxworth</span>
+			<span class="RaceCardCategory">AS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/kentmere-horseshoe/"
+  data-title="Kentmere Horseshoe 2025"
+  data-distance="19.8"
+  data-ascent="1006"
+  data-area="Lake District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-07-20T10:58:17Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Kentmere Horseshoe 2025</span>
+		<span class="RaceCardSummary">Rained Out</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      19.8&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      1006&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Kentmere</span>
+			<span class="RaceCardCategory">AM</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/charlesworth-and-chisworth-carnival/"
+  data-title="Charlesworth and Chisworth Carnival 2025"
+  data-distance="5"
+  data-ascent="180"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-07-12T13:30:56Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Charlesworth and Chisworth Carnival 2025</span>
+		<span class="RaceCardSummary">Hot Hot Hot</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      5&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      180&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Charlesworth</span>
+			<span class="RaceCardCategory">BS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/big-stone/"
+  data-title="Big Stone 2025"
+  data-distance="6.3"
+  data-ascent="373"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-07-10T18:35:36Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Big Stone 2025</span>
+		<span class="RaceCardSummary">Big Whoop</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      6.3&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      373&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Chinley</span>
+			<span class="RaceCardCategory">AS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/aldermans-ascent/"
+  data-title="Aldermans Ascent 2025"
+  data-distance="8.5"
+  data-ascent="400"
+  data-area="South Pennines"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-07-04T18:15:49Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Aldermans Ascent 2025</span>
+		<span class="RaceCardSummary">Ascendency</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      8.5&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      400&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Greenfield</span>
+			<span class="RaceCardCategory">AS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/great-lakes/"
+  data-title="Great Lakes 2025"
+  data-distance="21"
+  data-ascent="2130"
+  data-area="Lake District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-06-21T10:04:57Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Great Lakes 2025</span>
+		<span class="RaceCardSummary">Great Send Off</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      21&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      2130&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Stool End Farm</span>
+			<span class="RaceCardCategory">AL</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/burbage-skyline/"
+  data-title="Burbage Skyline 2025"
+  data-distance="9.9"
+  data-ascent="280"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-06-03T18:34:52Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Burbage Skyline 2025</span>
+		<span class="RaceCardSummary">Cold but Fun</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      9.9&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      280&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Burbage Moor</span>
+			<span class="RaceCardCategory">BS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/lantern-pike-dash/"
+  data-title="Lantern Pike Dash 2025"
+  data-distance="2"
+  data-ascent="200"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-05-18T10:01:04Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Lantern Pike Dash 2025</span>
+		<span class="RaceCardSummary">Three Days - Part Three</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      2&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      200&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Little Hayfield</span>
+			<span class="RaceCardCategory">AS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/mount-famine/"
+  data-title="Mount Famine 2025"
+  data-distance="8"
+  data-ascent="564"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-05-17T09:59:45Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Mount Famine 2025</span>
+		<span class="RaceCardSummary">Three Days - Part Two</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      8&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      564&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Hayfield</span>
+			<span class="RaceCardCategory">AS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/may-queen/"
+  data-title="May Queen 2025"
+  data-distance="4.7"
+  data-ascent="200"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-05-16T18:30:58Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">May Queen 2025</span>
+		<span class="RaceCardSummary">Three Days - Part 1</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      4.7&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      200&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Hayfield</span>
+			<span class="RaceCardCategory">BS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/bleaklow-blitz/"
+  data-title="Bleaklow Blitz 2025"
+  data-distance="12.9"
+  data-ascent="452"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-04-27T07:59:20Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Bleaklow Blitz 2025</span>
+		<span class="RaceCardSummary">Poor Turnout</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      12.9&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      452&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Torside</span>
+			<span class="RaceCardCategory">AM</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/herod-farm/"
+  data-title="Herod Farm 2025"
+  data-distance="4.8"
+  data-ascent="340"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-04-16T18:29:53Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Herod Farm 2025</span>
+		<span class="RaceCardSummary">Take That 2012</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      4.8&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      340&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Glossop</span>
+			<span class="RaceCardCategory">AS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/oldham-five-trigs/"
+  data-title="Oldham Five Trigs 2025"
+  data-distance="30"
+  data-ascent="900"
+  data-area="South Pennines"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-04-05T08:59:01Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Oldham Five Trigs 2025</span>
+		<span class="RaceCardSummary">Trig-y</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      30&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      900&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Delph</span>
+			<span class="RaceCardCategory">BL</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/chicken-run/"
+  data-title="Chicken Run 2025"
+  data-distance="13.9"
+  data-ascent="451"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-03-22T11:00:25Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Chicken Run 2025</span>
+		<span class="RaceCardSummary">Scratch</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      13.9&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      451&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Hayfield</span>
+			<span class="RaceCardCategory">BM</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/wolfs-pit/"
+  data-title="Wolfs Pit 2025"
+  data-distance="9"
+  data-ascent="450"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-03-09T11:04:09Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Wolfs Pit 2025</span>
+		<span class="RaceCardSummary">Wolf-ing It Down</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      9&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      450&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Shatton</span>
+			<span class="RaceCardCategory">AS</span>
+		</span>
+	</div>
+</a>
+
+<a class="RaceCardLink" href="/races/2025/dovedale-big-daddy/"
+  data-title="Dovedale Big Daddy 2025"
+  data-distance="20.4"
+  data-ascent="1370"
+  data-area="Peak District"
+  data-racetype="Fell"
+  data-year="2025"
+  data-date="2025-02-02T10:59:59Z">
+	<div class="RaceCard">
+		<span class="RaceCardTitle">Dovedale Big Daddy 2025</span>
+		<span class="RaceCardSummary">Limestone Long</span>
+<div class="RaceInfo">
+    <span class="RaceInfoDatum RaceInfoDistance">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
+      <span class="visually-hidden">Distance</span>
+      20.4&nbsp;km
+    </span>
+    <span class="RaceInfoDatum RaceInfoAscent">
+      <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#ascent"/></svg>
+      <span class="visually-hidden">Ascent</span>
+      1370&nbsp;m
+    </span>
+</div>
+
+		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2025</span>
+			<span class="RaceCardLocation">Ilam</span>
+			<span class="RaceCardCategory">AL</span>
+		</span>
+	</div>
+</a>
+
 <a class="RaceCardLink" href="/races/2024/gravy-pud/"
   data-title="Gravy Pud 2024"
   data-distance="8"
   data-ascent="305"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-12-01T11:01:44Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Gravy Pud 2024</span>
@@ -190,6 +1010,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Tintwistle</span>
 			<span class="RaceCardCategory">BS</span>
 		</span>
@@ -202,6 +1023,7 @@
   data-ascent="335"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-11-24T11:00:20Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Famous Grouse 2024</span>
@@ -220,6 +1042,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Birchvale</span>
 			<span class="RaceCardCategory">BS</span>
 		</span>
@@ -232,6 +1055,7 @@
   data-ascent="320"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-11-16T10:59:32Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Padfield 2024</span>
@@ -250,6 +1074,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Glossop</span>
 			<span class="RaceCardCategory">AS</span>
 		</span>
@@ -262,6 +1087,7 @@
   data-ascent="762"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-10-13T09:59:20Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Windgather 2024</span>
@@ -280,6 +1106,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Buxton</span>
 			<span class="RaceCardCategory">BL</span>
 		</span>
@@ -292,6 +1119,7 @@
   data-ascent="457"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-09-21T09:59:12Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Shelf Moor 2024</span>
@@ -310,6 +1138,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Glossop</span>
 			<span class="RaceCardCategory">AS</span>
 		</span>
@@ -322,6 +1151,7 @@
   data-ascent="1270"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-09-14T10:00:11Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Groovy Kinder Love 2024</span>
@@ -340,6 +1170,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Hayfield</span>
 			<span class="RaceCardCategory">AL</span>
 		</span>
@@ -352,6 +1183,7 @@
   data-ascent="350"
   data-area="Fife"
   data-racetype="Road"
+  data-year="2024"
   data-date="2024-08-25T09:00:25Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Kirkcaldy Half 2024</span>
@@ -370,6 +1202,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Kirkcaldy</span>
 			<span class="RaceCardCategory">Half Marathon</span>
 		</span>
@@ -382,6 +1215,7 @@
   data-ascent="305"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-08-14T18:31:51Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Eccles Pike 2024</span>
@@ -400,6 +1234,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Buxworth</span>
 			<span class="RaceCardCategory">AS</span>
 		</span>
@@ -412,6 +1247,7 @@
   data-ascent="373"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-07-25T18:30:27Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Big Stone 2024</span>
@@ -430,6 +1266,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Chinley</span>
 			<span class="RaceCardCategory">AS</span>
 		</span>
@@ -442,6 +1279,7 @@
   data-ascent="1006"
   data-area="Lake District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-07-21T11:59:59Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Kentmere Horseshoe 2024</span>
@@ -460,6 +1298,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Kentmere</span>
 			<span class="RaceCardCategory">AM</span>
 		</span>
@@ -472,6 +1311,7 @@
   data-ascent="180"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-07-13T13:31:46Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Charlesworth Carnival 2024</span>
@@ -490,6 +1330,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Charlesworth</span>
 			<span class="RaceCardCategory">BS</span>
 		</span>
@@ -502,6 +1343,7 @@
   data-ascent="325"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-07-08T18:35:51Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Hathersage Gala 2024</span>
@@ -520,6 +1362,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Hathersage</span>
 			<span class="RaceCardCategory">BS</span>
 		</span>
@@ -527,14 +1370,15 @@
 </a>
 
 <a class="RaceCardLink" href="/races/2024/aldermans-ascent/"
-  data-title="Rangers Alderman&#39;s Ascent 2024"
+  data-title="Alderman&#39;s Ascent 2024"
   data-distance="8.5"
   data-ascent="400"
-  data-area="Pennines"
+  data-area="South Pennines"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-07-04T18:31:43Z">
 	<div class="RaceCard">
-		<span class="RaceCardTitle">Rangers Alderman&#39;s Ascent 2024</span>
+		<span class="RaceCardTitle">Alderman&#39;s Ascent 2024</span>
 		<span class="RaceCardSummary">Steep Surprise</span>
 <div class="RaceInfo">
     <span class="RaceInfoDatum RaceInfoDistance">
@@ -550,6 +1394,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Greenfield</span>
 			<span class="RaceCardCategory">AS</span>
 		</span>
@@ -562,6 +1407,7 @@
   data-ascent="900"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-06-30T10:01:06Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Kinder Trog 2024</span>
@@ -580,6 +1426,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Hayfield</span>
 			<span class="RaceCardCategory">BL</span>
 		</span>
@@ -592,6 +1439,7 @@
   data-ascent="458"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-06-26T18:31:35Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Hope Wakes 2024</span>
@@ -610,6 +1458,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Hope</span>
 			<span class="RaceCardCategory">BS</span>
 		</span>
@@ -622,6 +1471,7 @@
   data-ascent="190"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-06-21T18:31:23Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Tideswell 2024</span>
@@ -640,6 +1490,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Tideswell</span>
 			<span class="RaceCardCategory">BS</span>
 		</span>
@@ -652,6 +1503,7 @@
   data-ascent="385"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-06-19T18:30:00Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">DCRO Dash 2024</span>
@@ -670,6 +1522,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Castleton</span>
 			<span class="RaceCardCategory">BS</span>
 		</span>
@@ -682,6 +1535,7 @@
   data-ascent="564"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-05-18T10:01:22Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Mount Famine 2024</span>
@@ -700,6 +1554,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Hayfield</span>
 			<span class="RaceCardCategory">AS</span>
 		</span>
@@ -712,6 +1567,7 @@
   data-ascent="518"
   data-area="Pennines"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-05-11T10:11:31Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">The Cake Race 2024</span>
@@ -730,6 +1586,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Diggle</span>
 			<span class="RaceCardCategory">BM</span>
 		</span>
@@ -742,6 +1599,7 @@
   data-ascent="311"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-05-08T18:32:34Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Shining Tor 2024</span>
@@ -760,6 +1618,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Goyt Valley</span>
 			<span class="RaceCardCategory">BS</span>
 		</span>
@@ -772,6 +1631,7 @@
   data-ascent="600"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-04-21T10:31:40Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Kinder Downfall 2024</span>
@@ -790,6 +1650,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Hayfield</span>
 			<span class="RaceCardCategory">BM</span>
 		</span>
@@ -802,6 +1663,7 @@
   data-ascent="340"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-04-17T18:31:38Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Herod Farm 2024</span>
@@ -820,6 +1682,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Glossop</span>
 			<span class="RaceCardCategory">AS</span>
 		</span>
@@ -832,6 +1695,7 @@
   data-ascent="433"
   data-area="Peak District"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-03-23T11:01:22Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Chicken Run 2024</span>
@@ -850,6 +1714,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Hayfield</span>
 			<span class="RaceCardCategory">BM</span>
 		</span>
@@ -862,6 +1727,7 @@
   data-ascent="260"
   data-area="Pennines"
   data-racetype="Fell"
+  data-year="2024"
   data-date="2024-03-03T11:10:16Z">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Ian Roberts Memorial 2024</span>
@@ -880,6 +1746,7 @@
 </div>
 
 		<span class="RaceCardMeta">
+			<span class="RaceCardYear">2024</span>
 			<span class="RaceCardLocation">Marsden</span>
 			<span class="RaceCardCategory">BM</span>
 		</span>

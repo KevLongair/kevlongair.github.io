@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Sun, 21 Jul 2024 12:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 20 Jul 2025 11:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/areas/lake-district/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Kentmere Horseshoe 2025</title>
+				<link>https://www.kevlongair.com/races/2025/kentmere-horseshoe/</link>
+				<pubDate>Sun, 20 Jul 2025 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2025/kentmere-horseshoe/</guid>
+				<description>Rained Out</description>
+			</item>
+			<item>
+				<title>Great Lakes 2025</title>
+				<link>https://www.kevlongair.com/races/2025/great-lakes/</link>
+				<pubDate>Sat, 21 Jun 2025 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2025/great-lakes/</guid>
+				<description>Great Send Off</description>
+			</item>
 			<item>
 				<title>Kentmere Horseshoe 2024</title>
 				<link>https://www.kevlongair.com/races/2024/kentmere-horseshoe/</link>

@@ -11,7 +11,7 @@
       -2.00804,
       53.542016
     ],
-    "title": "Rangers Alderman's Ascent 2024",
+    "title": "Alderman's Ascent 2024",
     "track": "/races/2024/aldermans-ascent/data/AldermansAscent.geojson",
     "year": 2024
   },
@@ -382,5 +382,405 @@
     "title": "Windgather 2024",
     "track": "/races/2024/windgather/data/Windgather.geojson",
     "year": 2024
+  },
+  "2025/AldermansAscent": {
+    "ascent": 400,
+    "category": "AS",
+    "distance": 8.5,
+    "draft": false,
+    "mapname": "AldermansAscent",
+    "permalink": "/races/2025/aldermans-ascent/",
+    "racedate": "2025-07-04T18:15:49Z",
+    "start": [
+      -2.00766,
+      53.542227
+    ],
+    "title": "Aldermans Ascent 2025",
+    "track": "/races/2025/aldermans-ascent/data/AldermansAscent.geojson",
+    "year": 2025
+  },
+  "2025/BigStone": {
+    "ascent": 373,
+    "category": "AS",
+    "distance": 6.3,
+    "draft": false,
+    "mapname": "BigStone",
+    "permalink": "/races/2025/big-stone/",
+    "racedate": "2025-07-10T18:35:36Z",
+    "start": [
+      -1.943387,
+      53.338378
+    ],
+    "title": "Big Stone 2025",
+    "track": "/races/2025/big-stone/data/BigStone.geojson",
+    "year": 2025
+  },
+  "2025/BleaklowBlitz": {
+    "ascent": 452,
+    "category": "AM",
+    "distance": 12.9,
+    "draft": false,
+    "mapname": "BleaklowBlitz",
+    "permalink": "/races/2025/bleaklow-blitz/",
+    "racedate": "2025-04-27T07:59:20Z",
+    "start": [
+      -1.897373,
+      53.480567
+    ],
+    "title": "Bleaklow Blitz 2025",
+    "track": "/races/2025/bleaklow-blitz/data/BleaklowBlitz.geojson",
+    "year": 2025
+  },
+  "2025/BurbageSkyline": {
+    "ascent": 280,
+    "category": "BS",
+    "distance": 9.9,
+    "draft": false,
+    "mapname": "BurbageSkyline",
+    "permalink": "/races/2025/burbage-skyline/",
+    "racedate": "2025-06-03T18:34:52Z",
+    "start": [
+      -1.591607,
+      53.32361
+    ],
+    "title": "Burbage Skyline 2025",
+    "track": "/races/2025/burbage-skyline/data/BurbageSkyline.geojson",
+    "year": 2025
+  },
+  "2025/CharlesworthAndChisworthCarnival": {
+    "ascent": 180,
+    "category": "BS",
+    "distance": 5,
+    "draft": false,
+    "mapname": "CharlesworthAndChisworthCarnival",
+    "permalink": "/races/2025/charlesworth-and-chisworth-carnival/",
+    "racedate": "2025-07-12T13:30:56Z",
+    "start": [
+      -1.996436,
+      53.429821
+    ],
+    "title": "Charlesworth and Chisworth Carnival 2025",
+    "track": "/races/2025/charlesworth-and-chisworth-carnival/data/CharlesworthAndChisworthCarnival.geojson",
+    "year": 2025
+  },
+  "2025/ChickenRun": {
+    "ascent": 451,
+    "category": "BM",
+    "distance": 13.9,
+    "draft": false,
+    "mapname": "ChickenRun",
+    "permalink": "/races/2025/chicken-run/",
+    "racedate": "2025-03-22T11:00:25Z",
+    "start": [
+      -1.953991,
+      53.382681
+    ],
+    "title": "Chicken Run 2025",
+    "track": "/races/2025/chicken-run/data/ChickenRun.geojson",
+    "year": 2025
+  },
+  "2025/DovedaleBigDaddy": {
+    "ascent": 1370,
+    "category": "AL",
+    "distance": 20.4,
+    "draft": false,
+    "mapname": "DovedaleBigDaddy",
+    "permalink": "/races/2025/dovedale-big-daddy/",
+    "racedate": "2025-02-02T10:59:59Z",
+    "start": [
+      -1.801946,
+      53.055642
+    ],
+    "title": "Dovedale Big Daddy 2025",
+    "track": "/races/2025/dovedale-big-daddy/data/DovedaleBigDaddy.geojson",
+    "year": 2025
+  },
+  "2025/EcclesPike": {
+    "ascent": 260,
+    "category": "AS",
+    "distance": 5.2,
+    "draft": false,
+    "mapname": "EcclesPike",
+    "permalink": "/races/2025/eccles-pike/",
+    "racedate": "2025-08-13T18:30:49Z",
+    "start": [
+      -1.96492,
+      53.336337
+    ],
+    "title": "Eccles Pike 2025",
+    "track": "/races/2025/eccles-pike/data/EcclesPike.geojson",
+    "year": 2025
+  },
+  "2025/FamousGrouse": {
+    "ascent": 335,
+    "category": "BS",
+    "distance": 8.4,
+    "draft": false,
+    "mapname": "FamousGrouse",
+    "permalink": "/races/2025/famous-grouse/",
+    "racedate": "2025-11-30T11:02:01Z",
+    "start": [
+      -1.965193,
+      53.378288
+    ],
+    "title": "Famous Grouse 2025",
+    "track": "/races/2025/famous-grouse/data/FamousGrouse.geojson",
+    "year": 2025
+  },
+  "2025/GravyPud": {
+    "ascent": 325,
+    "category": "BS",
+    "distance": 8.5,
+    "draft": false,
+    "mapname": "GravyPud",
+    "permalink": "/races/2025/gravy-pud/",
+    "racedate": "2025-12-07T11:01:30Z",
+    "start": [
+      -1.968457,
+      53.472777
+    ],
+    "title": "Gravy Pud 2025",
+    "track": "/races/2025/gravy-pud/data/GravyPud.geojson",
+    "year": 2025
+  },
+  "2025/GreatLakes": {
+    "ascent": 2130,
+    "category": "AL",
+    "distance": 21,
+    "draft": false,
+    "mapname": "GreatLakes",
+    "permalink": "/races/2025/great-lakes/",
+    "racedate": "2025-06-21T10:04:57Z",
+    "start": [
+      -3.117518,
+      54.44143
+    ],
+    "title": "Great Lakes 2025",
+    "track": "/races/2025/great-lakes/data/GreatLakes.geojson",
+    "year": 2025
+  },
+  "2025/HerodFarm": {
+    "ascent": 340,
+    "category": "AS",
+    "distance": 4.8,
+    "draft": false,
+    "mapname": "HerodFarm",
+    "permalink": "/races/2025/herod-farm/",
+    "racedate": "2025-04-16T18:29:53Z",
+    "start": [
+      -1.951374,
+      53.432517
+    ],
+    "title": "Herod Farm 2025",
+    "track": "/races/2025/herod-farm/data/HerodFarm.geojson",
+    "year": 2025
+  },
+  "2025/Ilam": {
+    "ascent": 520,
+    "category": "AS",
+    "distance": 6.4,
+    "draft": false,
+    "mapname": "Ilam",
+    "permalink": "/races/2025/ilam/",
+    "racedate": "2025-09-28T10:00:01Z",
+    "start": [
+      -1.797303,
+      53.055379
+    ],
+    "title": "Ilam Three Peaks 2025",
+    "track": "/races/2025/ilam/data/Ilam.geojson",
+    "year": 2025
+  },
+  "2025/KentmereHorseshoe": {
+    "ascent": 1006,
+    "category": "AM",
+    "distance": 19.8,
+    "draft": false,
+    "mapname": "KentmereHorseshoe",
+    "permalink": "/races/2025/kentmere-horseshoe/",
+    "racedate": "2025-07-20T10:58:17Z",
+    "start": [
+      -2.836877,
+      54.428651
+    ],
+    "title": "Kentmere Horseshoe 2025",
+    "track": "/races/2025/kentmere-horseshoe/data/KentmereHorseshoe.geojson",
+    "year": 2025
+  },
+  "2025/LanternPikeDash": {
+    "ascent": 200,
+    "category": "AS",
+    "distance": 2,
+    "draft": false,
+    "mapname": "LanternPikeDash",
+    "permalink": "/races/2025/lantern-pike-dash/",
+    "racedate": "2025-05-18T10:01:04Z",
+    "start": [
+      -1.950871,
+      53.391406
+    ],
+    "title": "Lantern Pike Dash 2025",
+    "track": "/races/2025/lantern-pike-dash/data/LanternPikeDash.geojson",
+    "year": 2025
+  },
+  "2025/MacclesfieldHalf": {
+    "ascent": 262,
+    "category": "Half Marathon",
+    "distance": 21.1,
+    "draft": false,
+    "mapname": "MacclesfieldHalf",
+    "permalink": "/races/2025/macclesfield-half/",
+    "racedate": "2025-10-26T09:00:01Z",
+    "start": [
+      -2.165379,
+      53.267549
+    ],
+    "title": "Macclesfield Half 2025",
+    "track": "/races/2025/macclesfield-half/data/MacclesfieldHalf.geojson",
+    "year": 2025
+  },
+  "2025/MayQueen": {
+    "ascent": 200,
+    "category": "BS",
+    "distance": 4.7,
+    "draft": false,
+    "mapname": "MayQueen",
+    "permalink": "/races/2025/may-queen/",
+    "racedate": "2025-05-16T18:30:58Z",
+    "start": [
+      -1.949175,
+      53.381422
+    ],
+    "title": "May Queen 2025",
+    "track": "/races/2025/may-queen/data/MayQueen.geojson",
+    "year": 2025
+  },
+  "2025/MoorsTheMerrier": {
+    "ascent": 1220,
+    "category": "BL",
+    "distance": 34,
+    "draft": false,
+    "mapname": "MoorsTheMerrier",
+    "permalink": "/races/2025/moors-the-merrier/",
+    "racedate": "2025-12-13T09:00:45Z",
+    "start": [
+      -1.987383,
+      53.742596
+    ],
+    "title": "Moors the Merrier 2025",
+    "track": "/races/2025/moors-the-merrier/data/MoorsTheMerrier.geojson",
+    "year": 2025
+  },
+  "2025/MountFamine": {
+    "ascent": 564,
+    "category": "AS",
+    "distance": 8,
+    "draft": false,
+    "mapname": "MountFamine",
+    "permalink": "/races/2025/mount-famine/",
+    "racedate": "2025-05-17T09:59:45Z",
+    "start": [
+      -1.933138,
+      53.376824
+    ],
+    "title": "Mount Famine 2025",
+    "track": "/races/2025/mount-famine/data/MountFamine.geojson",
+    "year": 2025
+  },
+  "2025/OldhamFiveTrigs": {
+    "ascent": 900,
+    "category": "BL",
+    "distance": 30,
+    "draft": false,
+    "mapname": "OldhamFiveTrigs",
+    "permalink": "/races/2025/oldham-five-trigs/",
+    "racedate": "2025-04-05T08:59:01Z",
+    "start": [
+      -2.006505,
+      53.579002
+    ],
+    "title": "Oldham Five Trigs 2025",
+    "track": "/races/2025/oldham-five-trigs/data/OldhamFiveTrigs.geojson",
+    "year": 2025
+  },
+  "2025/Padfield": {
+    "ascent": 250,
+    "category": "BS",
+    "distance": 7,
+    "draft": false,
+    "mapname": "Padfield",
+    "permalink": "/races/2025/padfield/",
+    "racedate": "2025-11-23T11:00:37Z",
+    "start": [
+      -1.942818,
+      53.463051
+    ],
+    "title": "Padfield 2025",
+    "track": "/races/2025/padfield/data/Padfield.geojson",
+    "year": 2025
+  },
+  "2025/Sedbergh": {
+    "ascent": 1830,
+    "category": "AL",
+    "distance": 22.5,
+    "draft": false,
+    "mapname": "Sedbergh",
+    "permalink": "/races/2025/sedbergh/",
+    "racedate": "2025-08-17T10:00:22Z",
+    "start": [
+      -2.530395,
+      54.324878
+    ],
+    "title": "Sedbergh Hills 2025",
+    "track": "/races/2025/sedbergh/data/Sedbergh.geojson",
+    "year": 2025
+  },
+  "2025/Tinto": {
+    "ascent": 460,
+    "category": "AS",
+    "distance": 7,
+    "draft": false,
+    "mapname": "Tinto",
+    "permalink": "/races/2025/tinto/",
+    "racedate": "2025-11-01T12:00:03Z",
+    "start": [
+      -3.646367,
+      55.618955
+    ],
+    "title": "Tinto 2025",
+    "track": "/races/2025/tinto/data/Tinto.geojson",
+    "year": 2025
+  },
+  "2025/TourOfPendle": {
+    "ascent": 1473,
+    "category": "AL",
+    "distance": 27,
+    "draft": false,
+    "mapname": "TourOfPendle",
+    "permalink": "/races/2025/tour-of-pendle/",
+    "racedate": "2025-11-15T10:12:55Z",
+    "start": [
+      -2.271266,
+      53.85745
+    ],
+    "title": "Tour of Pendle 2025",
+    "track": "/races/2025/tour-of-pendle/data/TourOfPendle.geojson",
+    "year": 2025
+  },
+  "2025/WolfsPit": {
+    "ascent": 450,
+    "category": "AS",
+    "distance": 9,
+    "draft": false,
+    "mapname": "WolfsPit",
+    "permalink": "/races/2025/wolfs-pit/",
+    "racedate": "2025-03-09T11:04:09Z",
+    "start": [
+      -1.707782,
+      53.33953
+    ],
+    "title": "Wolfs Pit 2025",
+    "track": "/races/2025/wolfs-pit/data/WolfsPit.geojson",
+    "year": 2025
   }
 }

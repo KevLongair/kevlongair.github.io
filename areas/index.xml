@@ -10,14 +10,49 @@
 		
 		
 		
-			<lastBuildDate>Sun, 01 Dec 2024 11:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 13 Dec 2025 09:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/areas/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>South Pennines</title>
+				<link>https://www.kevlongair.com/areas/south-pennines/</link>
+				<pubDate>Sat, 13 Dec 2025 09:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/south-pennines/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Peak District</title>
 				<link>https://www.kevlongair.com/areas/peak-district/</link>
-				<pubDate>Sun, 01 Dec 2024 11:00:00 +0000</pubDate>
+				<pubDate>Sun, 07 Dec 2025 11:00:00 +0000</pubDate>
 				<guid>https://www.kevlongair.com/areas/peak-district/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>South Lanarkshire</title>
+				<link>https://www.kevlongair.com/areas/south-lanarkshire/</link>
+				<pubDate>Sat, 01 Nov 2025 12:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/south-lanarkshire/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cheshire</title>
+				<link>https://www.kevlongair.com/areas/cheshire/</link>
+				<pubDate>Sun, 26 Oct 2025 09:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/cheshire/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Yorkshire Dales</title>
+				<link>https://www.kevlongair.com/areas/yorkshire-dales/</link>
+				<pubDate>Sun, 17 Aug 2025 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/yorkshire-dales/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Lake District</title>
+				<link>https://www.kevlongair.com/areas/lake-district/</link>
+				<pubDate>Sun, 20 Jul 2025 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/lake-district/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -28,16 +63,9 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Lake District</title>
-				<link>https://www.kevlongair.com/areas/lake-district/</link>
-				<pubDate>Sun, 21 Jul 2024 12:00:00 +0000</pubDate>
-				<guid>https://www.kevlongair.com/areas/lake-district/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Pennines</title>
 				<link>https://www.kevlongair.com/areas/pennines/</link>
-				<pubDate>Thu, 04 Jul 2024 18:30:00 +0000</pubDate>
+				<pubDate>Sat, 11 May 2024 10:00:00 +0000</pubDate>
 				<guid>https://www.kevlongair.com/areas/pennines/</guid>
 				<description></description>
 			</item>

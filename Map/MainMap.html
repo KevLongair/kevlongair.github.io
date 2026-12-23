@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://www.kevlongair.com/Map/MainMap.html">
   <meta property="og:type" content="website">
   
-      <link rel="stylesheet" href="/css/main.min.810b035376fd3e657ad2696e5db03d4f663405b93153a6c0563e58609b70b395.css" integrity="sha256-gQsDU3b9PmV60mluXbA9T2Y0BbkxU6bAVj5YYJtws5U=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/main.min.94832b209e7c3220a9642913acc4d814cf5c3f0789ca4b3fddab1c1131f4d5ad.css" integrity="sha256-lIMrIJ58MiCpZCkTrMTYFM9cPweJyks/3ascETH01a0=" crossorigin="anonymous">
 
   <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css">
   <link rel="stylesheet" href="styling.css">
@@ -26,9 +26,9 @@
 
   <script type="module" src="maplibre-boot.js"></script>
   <script src="/js/track.js" defer></script>
-  <script type="module" src="/js/map.36d9350cf08e4f13a38fc7fcf5deee127e7819e36da43daa023e78e88f85a31e.js" integrity="sha256-Ntk1DPCOTxOjj8f89d7uEn54GeNtpD2qAj546I&#43;Fox4=" crossorigin="anonymous"></script>
+  <script type="module" src="/js/map.1bfa95229429c5e5a3d67c70fbf82ae8d4ab653d95ef4ae3bdfccab2a981bd18.js" integrity="sha256-G/qVIpQpxeWj1nxw&#43;/gq6NSrZT2V70rjvfzKsqmBvRg=" crossorigin="anonymous"></script>
   
-      <script src="/js/main.7ed9b2a8c52481a099ac36d0a0718f4ae87d3fb7f14b62f2a0330ddd04af4398.js" integrity="sha256-ftmyqMUkgaCZrDbQoHGPSuh9P7fxS2LyoDMN3QSvQ5g=" crossorigin="anonymous"></script>
+      <script src="/js/main.27e904fb8fa5d442aea06f6d485e49db3d1ce0522c7238ad333339f21a5a97e5.js" integrity="sha256-J&#43;kE&#43;4&#43;l1EKuoG9tSF5J2z0c4FIscjitMzM58hpal&#43;U=" crossorigin="anonymous"></script>
 
 </head>
 <body class="MapPage"
@@ -68,6 +68,11 @@
 	</symbol>
 	<symbol id="areas" viewBox="0 0 24 24" fill="none">
 		<path d="M9 20L3 17V4L9 7M9 20L15 17M9 20V7M15 17L21 20V7L15 4M15 17V4M9 7L15 4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+	</symbol>
+	<symbol id="years" viewBox="0 0 24 24" fill="none">
+		<rect x="3" y="5" width="18" height="16" rx="2" stroke-width="2"/>
+		<path d="M3 10h18" stroke-width="2"/>
+		<path d="M8 3v4M16 3v4" stroke-width="2" stroke-linecap="round"/>
 	</symbol>
 	<symbol id="roadcategories" viewBox="0 0 32 32" fill="none">
 		<path class="st0" d="M27,28h-8.1c-1.2,0-2.3-0.5-3.2-1.3L3,14l7-8v0c0,3.9,4.1,8,8,8h1v0c-0.1,4.5,1.6,7.8,6,9.2
@@ -111,6 +116,9 @@
 				</li>
 				<li>
 					<a class="SiteNavLink" href="/Map/MainMap.html" aria-current="page">Map</a>
+				</li>
+				<li>
+					<a class="SiteNavLink" href="/years/">Years</a>
 				</li>
 				<li>
 					<a class="SiteNavLink" href="/areas/">Areas</a>
@@ -186,13 +194,24 @@
         <option value="ascent">Ascent</option>
       </select>
     </label>
+    <label>Year
+      <select name="race-year">
+        <option value="">All years</option>
+        <option value="2025">2025</option>
+        <option value="2024">2024</option>
+      </select>
+    </label>
     <label>Area
       <select name="race-area">
         <option value="">All areas</option>
+        <option value="Cheshire">Cheshire</option>
         <option value="Fife">Fife</option>
         <option value="Lake District">Lake District</option>
         <option value="Peak District">Peak District</option>
         <option value="Pennines">Pennines</option>
+        <option value="South Lanarkshire">South Lanarkshire</option>
+        <option value="South Pennines">South Pennines</option>
+        <option value="Yorkshire Dales">Yorkshire Dales</option>
       </select>
     </label>
     <label>Fell / road
@@ -206,6 +225,356 @@
   <p class="RaceListEmpty" hidden>No races match these filters.</p>
   <ul id="raceList" class="MapRaceListItems">
     <li class="MapRaceListItem"
+        data-activity-id="2025/MoorsTheMerrier"
+        data-filename="MoorsTheMerrier"
+        data-year="2025"
+        data-title="Moors the Merrier 2025"
+        data-date="2025-12-13T09:00:45Z"
+        data-distance="34"
+        data-ascent="1220"
+        data-area="South Pennines"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=MoorsTheMerrier&amp;year=2025">Moors the Merrier 2025</a>
+      <span class="MapRaceListMeta">2025 · Mytholmroyd · BL</span>
+      <a class="MapRaceListPage" href="/races/2025/moors-the-merrier/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/GravyPud"
+        data-filename="GravyPud"
+        data-year="2025"
+        data-title="Gravy Pud 2025"
+        data-date="2025-12-07T11:01:30Z"
+        data-distance="8.5"
+        data-ascent="325"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=GravyPud&amp;year=2025">Gravy Pud 2025</a>
+      <span class="MapRaceListMeta">2025 · Tintwistle · BS</span>
+      <a class="MapRaceListPage" href="/races/2025/gravy-pud/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/FamousGrouse"
+        data-filename="FamousGrouse"
+        data-year="2025"
+        data-title="Famous Grouse 2025"
+        data-date="2025-11-30T11:02:01Z"
+        data-distance="8.4"
+        data-ascent="335"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=FamousGrouse&amp;year=2025">Famous Grouse 2025</a>
+      <span class="MapRaceListMeta">2025 · Birch Vale · BS</span>
+      <a class="MapRaceListPage" href="/races/2025/famous-grouse/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/Padfield"
+        data-filename="Padfield"
+        data-year="2025"
+        data-title="Padfield 2025"
+        data-date="2025-11-23T11:00:37Z"
+        data-distance="7"
+        data-ascent="250"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=Padfield&amp;year=2025">Padfield 2025</a>
+      <span class="MapRaceListMeta">2025 · Padfield · BS</span>
+      <a class="MapRaceListPage" href="/races/2025/padfield/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/TourOfPendle"
+        data-filename="TourOfPendle"
+        data-year="2025"
+        data-title="Tour of Pendle 2025"
+        data-date="2025-11-15T10:12:55Z"
+        data-distance="27"
+        data-ascent="1473"
+        data-area="South Pennines"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=TourOfPendle&amp;year=2025">Tour of Pendle 2025</a>
+      <span class="MapRaceListMeta">2025 · Barley · AL</span>
+      <a class="MapRaceListPage" href="/races/2025/tour-of-pendle/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/Tinto"
+        data-filename="Tinto"
+        data-year="2025"
+        data-title="Tinto 2025"
+        data-date="2025-11-01T12:00:03Z"
+        data-distance="7"
+        data-ascent="460"
+        data-area="South Lanarkshire"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=Tinto&amp;year=2025">Tinto 2025</a>
+      <span class="MapRaceListMeta">2025 · Thankerton · AS</span>
+      <a class="MapRaceListPage" href="/races/2025/tinto/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/MacclesfieldHalf"
+        data-filename="MacclesfieldHalf"
+        data-year="2025"
+        data-title="Macclesfield Half 2025"
+        data-date="2025-10-26T09:00:01Z"
+        data-distance="21.1"
+        data-ascent="262"
+        data-area="Cheshire"
+        data-racetype="Road">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=MacclesfieldHalf&amp;year=2025">Macclesfield Half 2025</a>
+      <span class="MapRaceListMeta">2025 · Macclesfield · Half Marathon</span>
+      <a class="MapRaceListPage" href="/races/2025/macclesfield-half/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/Ilam"
+        data-filename="Ilam"
+        data-year="2025"
+        data-title="Ilam Three Peaks 2025"
+        data-date="2025-09-28T10:00:01Z"
+        data-distance="6.4"
+        data-ascent="520"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=Ilam&amp;year=2025">Ilam Three Peaks 2025</a>
+      <span class="MapRaceListMeta">2025 · Ilam · AS</span>
+      <a class="MapRaceListPage" href="/races/2025/ilam/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/Sedbergh"
+        data-filename="Sedbergh"
+        data-year="2025"
+        data-title="Sedbergh Hills 2025"
+        data-date="2025-08-17T10:00:22Z"
+        data-distance="22.5"
+        data-ascent="1830"
+        data-area="Yorkshire Dales"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=Sedbergh&amp;year=2025">Sedbergh Hills 2025</a>
+      <span class="MapRaceListMeta">2025 · Sedbergh · AL</span>
+      <a class="MapRaceListPage" href="/races/2025/sedbergh/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/EcclesPike"
+        data-filename="EcclesPike"
+        data-year="2025"
+        data-title="Eccles Pike 2025"
+        data-date="2025-08-13T18:30:49Z"
+        data-distance="5.2"
+        data-ascent="260"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=EcclesPike&amp;year=2025">Eccles Pike 2025</a>
+      <span class="MapRaceListMeta">2025 · Buxworth · AS</span>
+      <a class="MapRaceListPage" href="/races/2025/eccles-pike/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/KentmereHorseshoe"
+        data-filename="KentmereHorseshoe"
+        data-year="2025"
+        data-title="Kentmere Horseshoe 2025"
+        data-date="2025-07-20T10:58:17Z"
+        data-distance="19.8"
+        data-ascent="1006"
+        data-area="Lake District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=KentmereHorseshoe&amp;year=2025">Kentmere Horseshoe 2025</a>
+      <span class="MapRaceListMeta">2025 · Kentmere · AM</span>
+      <a class="MapRaceListPage" href="/races/2025/kentmere-horseshoe/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/CharlesworthAndChisworthCarnival"
+        data-filename="CharlesworthAndChisworthCarnival"
+        data-year="2025"
+        data-title="Charlesworth and Chisworth Carnival 2025"
+        data-date="2025-07-12T13:30:56Z"
+        data-distance="5"
+        data-ascent="180"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=CharlesworthAndChisworthCarnival&amp;year=2025">Charlesworth and Chisworth Carnival 2025</a>
+      <span class="MapRaceListMeta">2025 · Charlesworth · BS</span>
+      <a class="MapRaceListPage" href="/races/2025/charlesworth-and-chisworth-carnival/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/BigStone"
+        data-filename="BigStone"
+        data-year="2025"
+        data-title="Big Stone 2025"
+        data-date="2025-07-10T18:35:36Z"
+        data-distance="6.3"
+        data-ascent="373"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=BigStone&amp;year=2025">Big Stone 2025</a>
+      <span class="MapRaceListMeta">2025 · Chinley · AS</span>
+      <a class="MapRaceListPage" href="/races/2025/big-stone/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/AldermansAscent"
+        data-filename="AldermansAscent"
+        data-year="2025"
+        data-title="Aldermans Ascent 2025"
+        data-date="2025-07-04T18:15:49Z"
+        data-distance="8.5"
+        data-ascent="400"
+        data-area="South Pennines"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=AldermansAscent&amp;year=2025">Aldermans Ascent 2025</a>
+      <span class="MapRaceListMeta">2025 · Greenfield · AS</span>
+      <a class="MapRaceListPage" href="/races/2025/aldermans-ascent/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/GreatLakes"
+        data-filename="GreatLakes"
+        data-year="2025"
+        data-title="Great Lakes 2025"
+        data-date="2025-06-21T10:04:57Z"
+        data-distance="21"
+        data-ascent="2130"
+        data-area="Lake District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=GreatLakes&amp;year=2025">Great Lakes 2025</a>
+      <span class="MapRaceListMeta">2025 · Stool End Farm · AL</span>
+      <a class="MapRaceListPage" href="/races/2025/great-lakes/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/BurbageSkyline"
+        data-filename="BurbageSkyline"
+        data-year="2025"
+        data-title="Burbage Skyline 2025"
+        data-date="2025-06-03T18:34:52Z"
+        data-distance="9.9"
+        data-ascent="280"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=BurbageSkyline&amp;year=2025">Burbage Skyline 2025</a>
+      <span class="MapRaceListMeta">2025 · Burbage Moor · BS</span>
+      <a class="MapRaceListPage" href="/races/2025/burbage-skyline/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/LanternPikeDash"
+        data-filename="LanternPikeDash"
+        data-year="2025"
+        data-title="Lantern Pike Dash 2025"
+        data-date="2025-05-18T10:01:04Z"
+        data-distance="2"
+        data-ascent="200"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=LanternPikeDash&amp;year=2025">Lantern Pike Dash 2025</a>
+      <span class="MapRaceListMeta">2025 · Little Hayfield · AS</span>
+      <a class="MapRaceListPage" href="/races/2025/lantern-pike-dash/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/MountFamine"
+        data-filename="MountFamine"
+        data-year="2025"
+        data-title="Mount Famine 2025"
+        data-date="2025-05-17T09:59:45Z"
+        data-distance="8"
+        data-ascent="564"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=MountFamine&amp;year=2025">Mount Famine 2025</a>
+      <span class="MapRaceListMeta">2025 · Hayfield · AS</span>
+      <a class="MapRaceListPage" href="/races/2025/mount-famine/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/MayQueen"
+        data-filename="MayQueen"
+        data-year="2025"
+        data-title="May Queen 2025"
+        data-date="2025-05-16T18:30:58Z"
+        data-distance="4.7"
+        data-ascent="200"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=MayQueen&amp;year=2025">May Queen 2025</a>
+      <span class="MapRaceListMeta">2025 · Hayfield · BS</span>
+      <a class="MapRaceListPage" href="/races/2025/may-queen/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/BleaklowBlitz"
+        data-filename="BleaklowBlitz"
+        data-year="2025"
+        data-title="Bleaklow Blitz 2025"
+        data-date="2025-04-27T07:59:20Z"
+        data-distance="12.9"
+        data-ascent="452"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=BleaklowBlitz&amp;year=2025">Bleaklow Blitz 2025</a>
+      <span class="MapRaceListMeta">2025 · Torside · AM</span>
+      <a class="MapRaceListPage" href="/races/2025/bleaklow-blitz/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/HerodFarm"
+        data-filename="HerodFarm"
+        data-year="2025"
+        data-title="Herod Farm 2025"
+        data-date="2025-04-16T18:29:53Z"
+        data-distance="4.8"
+        data-ascent="340"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=HerodFarm&amp;year=2025">Herod Farm 2025</a>
+      <span class="MapRaceListMeta">2025 · Glossop · AS</span>
+      <a class="MapRaceListPage" href="/races/2025/herod-farm/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/OldhamFiveTrigs"
+        data-filename="OldhamFiveTrigs"
+        data-year="2025"
+        data-title="Oldham Five Trigs 2025"
+        data-date="2025-04-05T08:59:01Z"
+        data-distance="30"
+        data-ascent="900"
+        data-area="South Pennines"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=OldhamFiveTrigs&amp;year=2025">Oldham Five Trigs 2025</a>
+      <span class="MapRaceListMeta">2025 · Delph · BL</span>
+      <a class="MapRaceListPage" href="/races/2025/oldham-five-trigs/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/ChickenRun"
+        data-filename="ChickenRun"
+        data-year="2025"
+        data-title="Chicken Run 2025"
+        data-date="2025-03-22T11:00:25Z"
+        data-distance="13.9"
+        data-ascent="451"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=ChickenRun&amp;year=2025">Chicken Run 2025</a>
+      <span class="MapRaceListMeta">2025 · Hayfield · BM</span>
+      <a class="MapRaceListPage" href="/races/2025/chicken-run/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/WolfsPit"
+        data-filename="WolfsPit"
+        data-year="2025"
+        data-title="Wolfs Pit 2025"
+        data-date="2025-03-09T11:04:09Z"
+        data-distance="9"
+        data-ascent="450"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=WolfsPit&amp;year=2025">Wolfs Pit 2025</a>
+      <span class="MapRaceListMeta">2025 · Shatton · AS</span>
+      <a class="MapRaceListPage" href="/races/2025/wolfs-pit/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
+        data-activity-id="2025/DovedaleBigDaddy"
+        data-filename="DovedaleBigDaddy"
+        data-year="2025"
+        data-title="Dovedale Big Daddy 2025"
+        data-date="2025-02-02T10:59:59Z"
+        data-distance="20.4"
+        data-ascent="1370"
+        data-area="Peak District"
+        data-racetype="Fell">
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=DovedaleBigDaddy&amp;year=2025">Dovedale Big Daddy 2025</a>
+      <span class="MapRaceListMeta">2025 · Ilam · AL</span>
+      <a class="MapRaceListPage" href="/races/2025/dovedale-big-daddy/">Race page</a>
+    </li>
+    <li class="MapRaceListItem"
         data-activity-id="2024/GravyPud"
         data-filename="GravyPud"
         data-year="2024"
@@ -216,7 +585,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=GravyPud&amp;year=2024">Gravy Pud 2024</a>
-      <span class="MapRaceListMeta">Tintwistle · BS</span>
+      <span class="MapRaceListMeta">2024 · Tintwistle · BS</span>
       <a class="MapRaceListPage" href="/races/2024/gravy-pud/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -230,7 +599,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=FamousGrouse&amp;year=2024">Famous Grouse 2024</a>
-      <span class="MapRaceListMeta">Birchvale · BS</span>
+      <span class="MapRaceListMeta">2024 · Birchvale · BS</span>
       <a class="MapRaceListPage" href="/races/2024/famous-grouse/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -244,7 +613,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=PadfieldPlumScamper&amp;year=2024">Padfield 2024</a>
-      <span class="MapRaceListMeta">Glossop · AS</span>
+      <span class="MapRaceListMeta">2024 · Glossop · AS</span>
       <a class="MapRaceListPage" href="/races/2024/padfield-plum-scamper/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -258,7 +627,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=Windgather&amp;year=2024">Windgather 2024</a>
-      <span class="MapRaceListMeta">Buxton · BL</span>
+      <span class="MapRaceListMeta">2024 · Buxton · BL</span>
       <a class="MapRaceListPage" href="/races/2024/windgather/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -272,7 +641,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=ShelfMoor&amp;year=2024">Shelf Moor 2024</a>
-      <span class="MapRaceListMeta">Glossop · AS</span>
+      <span class="MapRaceListMeta">2024 · Glossop · AS</span>
       <a class="MapRaceListPage" href="/races/2024/shelf-moor/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -286,7 +655,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=GroovyKinderLove&amp;year=2024">Groovy Kinder Love 2024</a>
-      <span class="MapRaceListMeta">Hayfield · AL</span>
+      <span class="MapRaceListMeta">2024 · Hayfield · AL</span>
       <a class="MapRaceListPage" href="/races/2024/groovy-kinder-love/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -300,7 +669,7 @@
         data-area="Fife"
         data-racetype="Road">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=KirkcaldyHalf&amp;year=2024">Kirkcaldy Half 2024</a>
-      <span class="MapRaceListMeta">Kirkcaldy · Half Marathon</span>
+      <span class="MapRaceListMeta">2024 · Kirkcaldy · Half Marathon</span>
       <a class="MapRaceListPage" href="/races/2024/kirkcaldy-half/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -314,7 +683,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=EcclesPike&amp;year=2024">Eccles Pike 2024</a>
-      <span class="MapRaceListMeta">Buxworth · AS</span>
+      <span class="MapRaceListMeta">2024 · Buxworth · AS</span>
       <a class="MapRaceListPage" href="/races/2024/eccles-pike/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -328,7 +697,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=BigStone&amp;year=2024">Big Stone 2024</a>
-      <span class="MapRaceListMeta">Chinley · AS</span>
+      <span class="MapRaceListMeta">2024 · Chinley · AS</span>
       <a class="MapRaceListPage" href="/races/2024/big-stone/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -342,7 +711,7 @@
         data-area="Lake District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=KentmereHorseshoe&amp;year=2024">Kentmere Horseshoe 2024</a>
-      <span class="MapRaceListMeta">Kentmere · AM</span>
+      <span class="MapRaceListMeta">2024 · Kentmere · AM</span>
       <a class="MapRaceListPage" href="/races/2024/kentmere-horseshoe/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -356,7 +725,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=CharlesworthAndChisworthCarnival&amp;year=2024">Charlesworth Carnival 2024</a>
-      <span class="MapRaceListMeta">Charlesworth · BS</span>
+      <span class="MapRaceListMeta">2024 · Charlesworth · BS</span>
       <a class="MapRaceListPage" href="/races/2024/charlesworth-and-chisworth-carnival/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -370,21 +739,21 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=HathersageGala&amp;year=2024">Hathersage Gala 2024</a>
-      <span class="MapRaceListMeta">Hathersage · BS</span>
+      <span class="MapRaceListMeta">2024 · Hathersage · BS</span>
       <a class="MapRaceListPage" href="/races/2024/hathersage-gala/">Race page</a>
     </li>
     <li class="MapRaceListItem"
         data-activity-id="2024/AldermansAscent"
         data-filename="AldermansAscent"
         data-year="2024"
-        data-title="Rangers Alderman&#39;s Ascent 2024"
+        data-title="Alderman&#39;s Ascent 2024"
         data-date="2024-07-04T18:31:43Z"
         data-distance="8.5"
         data-ascent="400"
-        data-area="Pennines"
+        data-area="South Pennines"
         data-racetype="Fell">
-      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=AldermansAscent&amp;year=2024">Rangers Alderman&#39;s Ascent 2024</a>
-      <span class="MapRaceListMeta">Greenfield · AS</span>
+      <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=AldermansAscent&amp;year=2024">Alderman&#39;s Ascent 2024</a>
+      <span class="MapRaceListMeta">2024 · Greenfield · AS</span>
       <a class="MapRaceListPage" href="/races/2024/aldermans-ascent/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -398,7 +767,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=KinderTrog&amp;year=2024">Kinder Trog 2024</a>
-      <span class="MapRaceListMeta">Hayfield · BL</span>
+      <span class="MapRaceListMeta">2024 · Hayfield · BL</span>
       <a class="MapRaceListPage" href="/races/2024/kinder-trog/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -412,7 +781,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=Hope&amp;year=2024">Hope Wakes 2024</a>
-      <span class="MapRaceListMeta">Hope · BS</span>
+      <span class="MapRaceListMeta">2024 · Hope · BS</span>
       <a class="MapRaceListPage" href="/races/2024/hope-wakes/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -426,7 +795,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=Tideswell&amp;year=2024">Tideswell 2024</a>
-      <span class="MapRaceListMeta">Tideswell · BS</span>
+      <span class="MapRaceListMeta">2024 · Tideswell · BS</span>
       <a class="MapRaceListPage" href="/races/2024/tideswell-fell-race/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -440,7 +809,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=DCRODash&amp;year=2024">DCRO Dash 2024</a>
-      <span class="MapRaceListMeta">Castleton · BS</span>
+      <span class="MapRaceListMeta">2024 · Castleton · BS</span>
       <a class="MapRaceListPage" href="/races/2024/dcro-dash/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -454,7 +823,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=MountFamine&amp;year=2024">Mount Famine 2024</a>
-      <span class="MapRaceListMeta">Hayfield · AS</span>
+      <span class="MapRaceListMeta">2024 · Hayfield · AS</span>
       <a class="MapRaceListPage" href="/races/2024/mount-famine/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -468,7 +837,7 @@
         data-area="Pennines"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=TheCakeRace&amp;year=2024">The Cake Race 2024</a>
-      <span class="MapRaceListMeta">Diggle · BM</span>
+      <span class="MapRaceListMeta">2024 · Diggle · BM</span>
       <a class="MapRaceListPage" href="/races/2024/the-cake-race/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -482,7 +851,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=ShiningTor&amp;year=2024">Shining Tor 2024</a>
-      <span class="MapRaceListMeta">Goyt Valley · BS</span>
+      <span class="MapRaceListMeta">2024 · Goyt Valley · BS</span>
       <a class="MapRaceListPage" href="/races/2024/shining-tor/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -496,7 +865,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=KinderDownfall&amp;year=2024">Kinder Downfall 2024</a>
-      <span class="MapRaceListMeta">Hayfield · BM</span>
+      <span class="MapRaceListMeta">2024 · Hayfield · BM</span>
       <a class="MapRaceListPage" href="/races/2024/kinder-downfall/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -510,7 +879,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=HerodFarm&amp;year=2024">Herod Farm 2024</a>
-      <span class="MapRaceListMeta">Glossop · AS</span>
+      <span class="MapRaceListMeta">2024 · Glossop · AS</span>
       <a class="MapRaceListPage" href="/races/2024/herod-farm/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -524,7 +893,7 @@
         data-area="Peak District"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=ChickenRun&amp;year=2024">Chicken Run 2024</a>
-      <span class="MapRaceListMeta">Hayfield · BM</span>
+      <span class="MapRaceListMeta">2024 · Hayfield · BM</span>
       <a class="MapRaceListPage" href="/races/2024/chicken-run/">Race page</a>
     </li>
     <li class="MapRaceListItem"
@@ -538,12 +907,20 @@
         data-area="Pennines"
         data-racetype="Fell">
       <a class="MapRaceListSelect" href="/Map/MainMap.html?raceName=IanRobertsMemorial&amp;year=2024">Ian Roberts Memorial 2024</a>
-      <span class="MapRaceListMeta">Marsden · BM</span>
+      <span class="MapRaceListMeta">2024 · Marsden · BM</span>
       <a class="MapRaceListPage" href="/races/2024/ian-roberts-memorial/">Race page</a>
     </li>
   </ul>
 </section>
 
+    <dialog id="raceChooser" class="RaceChooser" aria-labelledby="raceChooserHeading">
+      <div class="RaceChooserPanel">
+        <h2 id="raceChooserHeading">Choose a race</h2>
+        <p id="raceChooserHint" class="RaceChooserHint">Several races share this start.</p>
+        <ul id="raceChooserList" class="RaceChooserList"></ul>
+        <button type="button" id="raceChooserCancel" class="RaceChooserCancel">Cancel</button>
+      </div>
+    </dialog>
   </main>
   <footer>
     <p>Copyright 2026. All rights reserved.</p>

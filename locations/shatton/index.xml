@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Shatton on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/shatton/</link>
+		<description>Recent content in Shatton on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 09 Mar 2025 11:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/shatton/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Wolfs Pit 2025</title>
+				<link>https://www.kevlongair.com/races/2025/wolfs-pit/</link>
+				<pubDate>Sun, 09 Mar 2025 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2025/wolfs-pit/</guid>
+				<description>Wolf-ing It Down</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Mytholmroyd on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/mytholmroyd/</link>
+		<description>Recent content in Mytholmroyd on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 13 Dec 2025 09:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/mytholmroyd/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Moors the Merrier 2025</title>
+				<link>https://www.kevlongair.com/races/2025/moors-the-merrier/</link>
+				<pubDate>Sat, 13 Dec 2025 09:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2025/moors-the-merrier/</guid>
+				<description>Moor-ish</description>
+			</item>
+	</channel>
+</rss>

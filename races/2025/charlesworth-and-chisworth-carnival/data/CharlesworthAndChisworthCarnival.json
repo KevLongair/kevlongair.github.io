@@ -1,0 +1,298 @@
+{
+  "filename": "CharlesworthAndChisworthCarnival",
+  "title": "Charlesworth & Chisworth Carnival Fell Race",
+  "year": 2025,
+  "date": "2025-07-12",
+  "sourceUrl": "https://www.race-results.co.uk/results/2025/charlesworth%20fell%20race%20results%202025.pdf",
+  "sourceKind": "external",
+  "results": [
+    {
+      "position": 1,
+      "name": "Steve Brown",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "00:24:38",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Neal Bann",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "00:25:02",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Paul Skuse",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "00:25:49",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Clay Conlon",
+      "club": "",
+      "category": "M",
+      "time": "00:26:11",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "Benjamin Moriaty",
+      "club": "Belle Vue Racers",
+      "category": "M",
+      "time": "00:26:49",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "00:27:55",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Steve Bedder",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "00:28:13",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Simon Anderson",
+      "club": "",
+      "category": "M40",
+      "time": "00:29:03",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Ian Grue",
+      "club": "",
+      "category": "M40",
+      "time": "00:29:20",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Anthony Goodchild",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "00:29:43",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Rianne Foxcroft",
+      "club": "",
+      "category": "F",
+      "time": "00:29:45",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Paul Neal",
+      "club": "Fylde Coast Runners",
+      "category": "M50",
+      "time": "00:30:28",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "James Riley",
+      "club": "Todmorden Harriers",
+      "category": "M50",
+      "time": "00:30:31",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Chris Singleton",
+      "club": "",
+      "category": "M",
+      "time": "00:30:55",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Leigh Morris",
+      "club": "",
+      "category": "M50",
+      "time": "00:31:11",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Mike Burton",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "00:31:36",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Phil Kitchman",
+      "club": "Macclesfield Harriers",
+      "category": "M50",
+      "time": "00:31:46",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Russ Hyde",
+      "club": "",
+      "category": "M40",
+      "time": "00:32:03",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Kerrie Wood-Doyle",
+      "club": "Stockport Harriers",
+      "category": "F50",
+      "time": "00:32:12",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Joseph Brereton",
+      "club": "Holmfirth Harriers AC",
+      "category": "M",
+      "time": "00:33:01",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Chris Harries",
+      "club": "Belle Vue Racers",
+      "category": "M40",
+      "time": "00:33:31",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Tracey Griffin",
+      "club": "Start2Jog",
+      "category": "F",
+      "time": "00:33:47",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Emily Adams",
+      "club": "",
+      "category": "F",
+      "time": "00:34:42",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Frances Turrell",
+      "club": "",
+      "category": "F",
+      "time": "00:36:22",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Lisa Costello",
+      "club": "Belle Vue Racers",
+      "category": "F40",
+      "time": "00:36:22",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Lauren Oakland",
+      "club": "Glossopdale Harriers",
+      "category": "F",
+      "time": "00:37:53",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "James Leighton",
+      "club": "",
+      "category": "M",
+      "time": "00:38:05",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Kate Bowden",
+      "club": "Glossopdale Harriers",
+      "category": "F50",
+      "time": "00:38:35",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Ray Conlon",
+      "club": "",
+      "category": "M60",
+      "time": "00:38:40",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Bridget Thomas",
+      "club": "",
+      "category": "F",
+      "time": "00:38:41",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Guy Conlon",
+      "club": "",
+      "category": "M",
+      "time": "00:38:44",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Jay Colson",
+      "club": "",
+      "category": "M",
+      "time": "00:38:44",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Aileen Baird",
+      "club": "Glossopdale Harriers",
+      "category": "F",
+      "time": "00:40:45",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Tony Lee",
+      "club": "",
+      "category": "M50",
+      "time": "00:41:16",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Kim Frankish",
+      "club": "",
+      "category": "F60",
+      "time": "00:50:50",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Natalie Cervi",
+      "club": "",
+      "category": "F70",
+      "time": "01:07:10",
+      "status": "finished"
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "filename": "MayQueen",
+  "title": "Hayfield May Queen",
+  "year": 2025,
+  "date": "2025-05-16",
+  "sourceUrl": "https://www.t42.org.uk/cgi-bin/hc.pl?a=list&d=hc&f=may-queen-2025",
+  "sourceKind": "external",
+  "results": [
+    {
+      "position": 1,
+      "name": "Joe Brooks",
+      "club": "Pennine FR",
+      "category": "M",
+      "time": "00:21:07",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Thomas Gilliver",
+      "club": "High Peak AC",
+      "category": "MU19",
+      "time": "00:21:09",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Jack Harris",
+      "club": "Pennine FR",
+      "category": "M",
+      "time": "00:22:25",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Alfie Branch",
+      "club": "",
+      "category": "MU17",
+      "time": "00:22:53",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "Daniel Lawlor",
+      "club": "Staffordshire Moorlands",
+      "category": "M",
+      "time": "00:23:57",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "William Aspinall",
+      "club": "Buxton & District AC",
+      "category": "MU17",
+      "time": "00:24:02",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Constance Jenneson",
+      "club": "Buxton & District AC",
+      "category": "FU19",
+      "time": "00:24:07",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Tom Pape",
+      "club": "Dark Peak FR",
+      "category": "M40",
+      "time": "00:24:08",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Shane Fenton",
+      "club": "Staffordshire Moorlands",
+      "category": "M",
+      "time": "00:24:16",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Paul Skuse",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "00:24:21",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Ivan Burton",
+      "club": "Glossopdale Harriers",
+      "category": "MU17",
+      "time": "00:24:21",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Poppy Branch",
+      "club": "Stockport Harriers & AC",
+      "category": "FU15",
+      "time": "00:24:23",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "Stephen Edwards",
+      "club": "",
+      "category": "M50",
+      "time": "00:24:28",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Evan Fitzgerald",
+      "club": "Buxton & District AC",
+      "category": "MU17",
+      "time": "00:24:41",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Andy Brown",
+      "club": "",
+      "category": "M",
+      "time": "00:24:56",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Sean Collins",
+      "club": "Glossopdale Harriers",
+      "category": "M",
+      "time": "00:25:09",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Luke Harwood",
+      "club": "",
+      "category": "M40",
+      "time": "00:25:17",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Emma Johnson",
+      "club": "Macclesfield Harriers & AC",
+      "category": "FU19",
+      "time": "00:25:28",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "David Hatch",
+      "club": "",
+      "category": "M",
+      "time": "00:25:47",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Eleanor Johnstone",
+      "club": "Pennine FR",
+      "category": "F",
+      "time": "00:26:31",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Ian Fraser",
+      "club": "Pennine FR",
+      "category": "M60",
+      "time": "00:26:38",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "00:26:47",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Thomas Ertman",
+      "club": "",
+      "category": "M",
+      "time": "00:26:55",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Jon Hallam",
+      "club": "Penistone Footpath Runners & AC",
+      "category": "M40",
+      "time": "00:26:59",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "John Stockdale",
+      "club": "Marple Runners",
+      "category": "M50",
+      "time": "00:27:04",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Steven Pepper",
+      "club": "Pennine FR",
+      "category": "M40",
+      "time": "00:27:09",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Nigel Crossfield",
+      "club": "Halifax Harriers & AC",
+      "category": "M50",
+      "time": "00:27:22",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Andrew Campbell",
+      "club": "Pennine FR",
+      "category": "M",
+      "time": "00:27:32",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "David Finch",
+      "club": "Buxton & District AC",
+      "category": "M50",
+      "time": "00:27:46",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Gareth Hurfurt",
+      "club": "Stockport Harriers & AC",
+      "category": "M50",
+      "time": "00:28:07",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Andy Butler",
+      "club": "Start 2 Jog",
+      "category": "M40",
+      "time": "00:28:46",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Ben Allen",
+      "club": "Handsworth Roadhogs",
+      "category": "M50",
+      "time": "00:28:50",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Bashir Hussain",
+      "club": "Stockport Harriers & AC",
+      "category": "M60",
+      "time": "00:29:00",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Paul Deeran",
+      "club": "Stockport Harriers & AC",
+      "category": "M50",
+      "time": "00:29:05",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Geoff Evatt",
+      "club": "Goyt Valley Striders",
+      "category": "M40",
+      "time": "00:29:09",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Rachel Evatt",
+      "club": "Goyt Valley Striders",
+      "category": "F40",
+      "time": "00:29:19",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "Chris Delaney",
+      "club": "",
+      "category": "M",
+      "time": "00:29:30",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "Oliver Cook",
+      "club": "Long Eaton RC",
+      "category": "M50",
+      "time": "00:29:34",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "Mark Jenneson",
+      "club": "Buxton & District AC",
+      "category": "M50",
+      "time": "00:29:40",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Saul Gallagher",
+      "club": "Pennine FR",
+      "category": "M50",
+      "time": "00:29:45",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Dan Riley",
+      "club": "Pennine FR",
+      "category": "M50",
+      "time": "00:29:50",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "Graham Barnes",
+      "club": "",
+      "category": "M70",
+      "time": "00:29:51",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "Lisa Davies",
+      "club": "",
+      "category": "F40",
+      "time": "00:29:55",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "Sam Johnson",
+      "club": "Stockport Harriers & AC",
+      "category": "M",
+      "time": "00:29:58",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "Tim Ruck",
+      "club": "Pennine FR",
+      "category": "M40",
+      "time": "00:30:13",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Bertie Gallagher",
+      "club": "",
+      "category": "M50",
+      "time": "00:30:26",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Amelia Brown",
+      "club": "",
+      "category": "F",
+      "time": "00:30:44",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "James Stockdale",
+      "club": "Marple Runners",
+      "category": "MU23",
+      "time": "00:31:00",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Richard Martin",
+      "club": "Glossopdale Harriers",
+      "category": "M",
+      "time": "00:31:06",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "Mike Burton",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "00:31:36",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "Tony Lee",
+      "club": "",
+      "category": "M60",
+      "time": "00:31:39",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "Andrei Vais",
+      "club": "",
+      "category": "M40",
+      "time": "00:31:55",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "Clare MacNeill",
+      "club": "",
+      "category": "F40",
+      "time": "00:32:23",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Janine Higson",
+      "club": "Pennine FR",
+      "category": "F50",
+      "time": "00:32:42",
+      "status": "finished"
+    },
+    {
+      "position": 55,
+      "name": "Matt Broadhead",
+      "club": "Steel City Striders RC",
+      "category": "M40",
+      "time": "00:32:48",
+      "status": "finished"
+    },
+    {
+      "position": 56,
+      "name": "Rebecca Cudahy",
+      "club": "Buxton & District AC",
+      "category": "FU19",
+      "time": "00:32:53",
+      "status": "finished"
+    },
+    {
+      "position": 57,
+      "name": "Lisa Costello",
+      "club": "Belle Vue Racers",
+      "category": "F40",
+      "time": "00:33:48",
+      "status": "finished"
+    },
+    {
+      "position": 58,
+      "name": "Colin Hill",
+      "club": "Macclesfield Harriers & AC",
+      "category": "M",
+      "time": "00:33:53",
+      "status": "finished"
+    },
+    {
+      "position": 59,
+      "name": "Scarlet Aspinall",
+      "club": "Buxton & District AC",
+      "category": "FU13",
+      "time": "00:34:12",
+      "status": "finished"
+    },
+    {
+      "position": 60,
+      "name": "Martin Spencer",
+      "club": "",
+      "category": "M40",
+      "time": "00:34:29",
+      "status": "finished"
+    },
+    {
+      "position": 61,
+      "name": "Garry Burton",
+      "club": "Glossopdale Harriers",
+      "category": "M50",
+      "time": "00:34:36",
+      "status": "finished"
+    },
+    {
+      "position": 62,
+      "name": "Samantha Greenhalgh",
+      "club": "",
+      "category": "F",
+      "time": "00:34:39",
+      "status": "finished"
+    },
+    {
+      "position": 63,
+      "name": "Darrel Gough",
+      "club": "Marple Runners",
+      "category": "M50",
+      "time": "00:36:01",
+      "status": "finished"
+    },
+    {
+      "position": 64,
+      "name": "Mark Henderson",
+      "club": "Holmfirth Harriers AC",
+      "category": "M60",
+      "time": "00:36:29",
+      "status": "finished"
+    },
+    {
+      "position": 65,
+      "name": "Jackie Newton",
+      "club": "Stockport Harriers & AC",
+      "category": "F60",
+      "time": "00:37:50",
+      "status": "finished"
+    },
+    {
+      "position": 66,
+      "name": "Ron Rees",
+      "club": "Pennine FR",
+      "category": "M70",
+      "time": "00:38:32",
+      "status": "finished"
+    },
+    {
+      "position": 67,
+      "name": "Emily Pitcher",
+      "club": "",
+      "category": "F",
+      "time": "00:39:14",
+      "status": "finished"
+    },
+    {
+      "position": 68,
+      "name": "Sophie Burton",
+      "club": "",
+      "category": "FU19",
+      "time": "00:39:44",
+      "status": "finished"
+    },
+    {
+      "position": 69,
+      "name": "Oscar Clayton",
+      "club": "",
+      "category": "MU19",
+      "time": "00:39:46",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Lisa Ashmore",
+      "club": "",
+      "category": "F40",
+      "time": "00:41:48",
+      "status": "finished"
+    },
+    {
+      "position": 71,
+      "name": "Isaac Winton-Hayes",
+      "club": "Bramhall Runners",
+      "category": "MU23",
+      "time": "00:43:32",
+      "status": "finished"
+    },
+    {
+      "position": 72,
+      "name": "Emily Davies",
+      "club": "",
+      "category": "FU23",
+      "time": "00:43:34",
+      "status": "finished"
+    },
+    {
+      "position": 73,
+      "name": "Steven Davies",
+      "club": "",
+      "category": "M50",
+      "time": "00:43:35",
+      "status": "finished"
+    },
+    {
+      "position": 74,
+      "name": "Chris Harries",
+      "club": "Belle Vue Racers",
+      "category": "M40",
+      "time": "00:56:55",
+      "status": "finished"
+    },
+    {
+      "position": 75,
+      "name": "Toby Harries",
+      "club": "",
+      "category": "MU15",
+      "time": "00:56:56",
+      "status": "finished"
+    },
+    {
+      "position": null,
+      "name": "Lee Barratt",
+      "club": "Stockport Harriers & AC",
+      "category": "M50",
+      "time": null,
+      "status": "dnf"
+    }
+  ]
+}

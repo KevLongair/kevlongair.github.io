@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Delph on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/delph/</link>
+		<description>Recent content in Delph on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Apr 2025 09:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/delph/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Oldham Five Trigs 2025</title>
+				<link>https://www.kevlongair.com/races/2025/oldham-five-trigs/</link>
+				<pubDate>Sat, 05 Apr 2025 09:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2025/oldham-five-trigs/</guid>
+				<description>Trig-y</description>
+			</item>
+	</channel>
+</rss>

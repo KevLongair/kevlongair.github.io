@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Burbage Moor on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/burbage-moor/</link>
+		<description>Recent content in Burbage Moor on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 03 Jun 2025 18:30:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/burbage-moor/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Burbage Skyline 2025</title>
+				<link>https://www.kevlongair.com/races/2025/burbage-skyline/</link>
+				<pubDate>Tue, 03 Jun 2025 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2025/burbage-skyline/</guid>
+				<description>Cold but Fun</description>
+			</item>
+	</channel>
+</rss>

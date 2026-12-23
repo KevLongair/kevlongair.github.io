@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Padfield on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/padfield/</link>
+		<description>Recent content in Padfield on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 23 Nov 2025 11:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/padfield/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Padfield 2025</title>
+				<link>https://www.kevlongair.com/races/2025/padfield/</link>
+				<pubDate>Sun, 23 Nov 2025 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2025/padfield/</guid>
+				<description>Wet Pad</description>
+			</item>
+	</channel>
+</rss>

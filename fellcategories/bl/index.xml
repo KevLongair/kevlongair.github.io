@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Sun, 13 Oct 2024 10:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 13 Dec 2025 09:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/fellcategories/bl/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Moors the Merrier 2025</title>
+				<link>https://www.kevlongair.com/races/2025/moors-the-merrier/</link>
+				<pubDate>Sat, 13 Dec 2025 09:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2025/moors-the-merrier/</guid>
+				<description>Moor-ish</description>
+			</item>
+			<item>
+				<title>Oldham Five Trigs 2025</title>
+				<link>https://www.kevlongair.com/races/2025/oldham-five-trigs/</link>
+				<pubDate>Sat, 05 Apr 2025 09:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2025/oldham-five-trigs/</guid>
+				<description>Trig-y</description>
+			</item>
 			<item>
 				<title>Windgather 2024</title>
 				<link>https://www.kevlongair.com/races/2024/windgather/</link>

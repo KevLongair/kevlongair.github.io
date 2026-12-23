@@ -1,0 +1,986 @@
+{
+  "filename": "FamousGrouse",
+  "title": "Famous Grouse",
+  "year": 2025,
+  "date": "2025-11-30",
+  "sourceUrl": "https://www.reasonwhy.uk/famous-grouse",
+  "sourceKind": "external",
+  "results": [
+    {
+      "position": 1,
+      "name": "Joe Mercer",
+      "club": "Pennine",
+      "category": "M",
+      "time": "00:35:30",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Sam Soles",
+      "club": "Pennine",
+      "category": "M",
+      "time": "00:35:58",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "josh Williams",
+      "club": "Glossopdale",
+      "category": "M",
+      "time": "00:37:38",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Joe Thorp",
+      "club": "Pennine",
+      "category": "M",
+      "time": "00:38:08",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "James Stubbs",
+      "club": "Pennine",
+      "category": "M",
+      "time": "00:38:34",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Gareth Lee",
+      "club": "Lancaster and Morecambe",
+      "category": "M",
+      "time": "00:39:48",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Jason Brunnock",
+      "club": "Buxton",
+      "category": "M40",
+      "time": "00:40:09",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Malcolm Johnson",
+      "club": "Stockport Harriers",
+      "category": "M50",
+      "time": "00:40:30",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "DanielLawler",
+      "club": "Staffordshire Moorlands",
+      "category": "M",
+      "time": "00:40:45",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Richard Shuttleworth",
+      "club": "",
+      "category": "M",
+      "time": "00:41:22",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Lee Ashwood",
+      "club": "Disley Runners",
+      "category": "M50",
+      "time": "00:41:36",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Ben Martin",
+      "club": "Pennine",
+      "category": "M50",
+      "time": "00:41:40",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "Matthew Fuller",
+      "club": "",
+      "category": "M",
+      "time": "00:41:55",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Jamie Helmer",
+      "club": "Glossopdale",
+      "category": "M40",
+      "time": "00:42:10",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Andy Brown",
+      "club": "Glossopdale",
+      "category": "M",
+      "time": "00:42:31",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Mark Condon",
+      "club": "Pennine",
+      "category": "M",
+      "time": "00:42:32",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Mark Shatwell",
+      "club": "Stockport Harriers",
+      "category": "M40",
+      "time": "00:42:42",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Ethan Less",
+      "club": "Monty P",
+      "category": "M",
+      "time": "00:42:51",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Catherine Williams",
+      "club": "Sinfin",
+      "category": "F",
+      "time": "00:43:25",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Basil Moss",
+      "club": "Dark Peak",
+      "category": "M40",
+      "time": "00:43:35",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Stefan Bramwell",
+      "club": "Glossopdale",
+      "category": "M50",
+      "time": "00:43:44",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Simon Pickard",
+      "club": "Stockport Harriers",
+      "category": "M50",
+      "time": "00:43:56",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "00:44:04",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "George Bate",
+      "club": "Fell Ponies",
+      "category": "M50",
+      "time": "00:44:10",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Joanne Mosley",
+      "club": "Pennine",
+      "category": "F",
+      "time": "00:44:12",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Davide Previti",
+      "club": "Stockport Harriers",
+      "category": "M",
+      "time": "00:44:19",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Jerome Francis",
+      "club": "",
+      "category": "M",
+      "time": "00:44:52",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Ian Judge",
+      "club": "",
+      "category": "M50",
+      "time": "00:45:29",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Rosie Philbin",
+      "club": "Stockport Harriers",
+      "category": "F",
+      "time": "00:45:38",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Oliver Hill",
+      "club": "Stockport Harriers",
+      "category": "M50",
+      "time": "00:45:41",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Chris Jackson",
+      "club": "Glossopdale",
+      "category": "M",
+      "time": "00:45:57",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Muir Morton",
+      "club": "Pennine",
+      "category": "M50",
+      "time": "00:46:07",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Mark Pursell",
+      "club": "Pennine",
+      "category": "M50",
+      "time": "00:46:15",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Oliver Wickham",
+      "club": "",
+      "category": "M",
+      "time": "00:46:34",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Neil Colquhoun",
+      "club": "Goyt Vallet",
+      "category": "M40",
+      "time": "00:46:57",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Richard Kendall",
+      "club": "Marple Runners",
+      "category": "M40",
+      "time": "00:46:59",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "Alexander Ratcliffe",
+      "club": "Marple Runners",
+      "category": "M",
+      "time": "00:47:06",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "John Thorpe",
+      "club": "Matlock",
+      "category": "M40",
+      "time": "00:47:07",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "James Corden",
+      "club": "Stockport Harriers",
+      "category": "M50",
+      "time": "00:48:08",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Jim Trueman",
+      "club": "Pennine",
+      "category": "M60",
+      "time": "00:48:15",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Bob Foreman",
+      "club": "",
+      "category": "M60",
+      "time": "00:48:28",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "Richard Farr",
+      "club": "Tiptree RoadRunners",
+      "category": "M",
+      "time": "00:48:30",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "Peter Daly",
+      "club": "Glossopdale",
+      "category": "M50",
+      "time": "00:48:34",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "Anna Wildman",
+      "club": "Pennine",
+      "category": "F40",
+      "time": "00:48:45",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "Georgina Illsley",
+      "club": "Sinfin",
+      "category": "F",
+      "time": "00:49:13",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Simon Bray",
+      "club": "Sinfin",
+      "category": "M50",
+      "time": "00:49:25",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Evan Davies",
+      "club": "Didsbury Runners",
+      "category": "M",
+      "time": "00:49:30",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "Michael Clewlow",
+      "club": "Staffordshire Moorlands",
+      "category": "M40",
+      "time": "00:49:42",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Sean Lord",
+      "club": "Chorlton",
+      "category": "M50",
+      "time": "00:49:51",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "James Stott",
+      "club": "",
+      "category": "M40",
+      "time": "00:49:53",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "Laurie Sage",
+      "club": "Levenshulme",
+      "category": "M40",
+      "time": "00:49:55",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "Vincent Gillies",
+      "club": "Levenshulme",
+      "category": "M",
+      "time": "00:49:55",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "Richard Tomlinson",
+      "club": "Sinfin",
+      "category": "M40",
+      "time": "00:50:05",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Aaron Gallimore",
+      "club": "",
+      "category": "M",
+      "time": "00:50:42",
+      "status": "finished"
+    },
+    {
+      "position": 55,
+      "name": "Richard Brooksby",
+      "club": "Sinfin",
+      "category": "M",
+      "time": "00:50:48",
+      "status": "finished"
+    },
+    {
+      "position": 56,
+      "name": "Zoe Barton",
+      "club": "Glossopdale",
+      "category": "F40",
+      "time": "00:51:09",
+      "status": "finished"
+    },
+    {
+      "position": 57,
+      "name": "Ian Sharpe",
+      "club": "Chorlton",
+      "category": "M50",
+      "time": "00:51:12",
+      "status": "finished"
+    },
+    {
+      "position": 58,
+      "name": "Sarah Warhurst",
+      "club": "Pennine",
+      "category": "F",
+      "time": "00:51:36",
+      "status": "finished"
+    },
+    {
+      "position": 59,
+      "name": "Jennie Pickard",
+      "club": "Stockport Harriers",
+      "category": "F50",
+      "time": "00:51:50",
+      "status": "finished"
+    },
+    {
+      "position": 60,
+      "name": "Tim Ruck",
+      "club": "Pennine",
+      "category": "M40",
+      "time": "00:51:56",
+      "status": "finished"
+    },
+    {
+      "position": 61,
+      "name": "Alan Turner",
+      "club": "Glossop Triathlon",
+      "category": "M60",
+      "time": "00:52:11",
+      "status": "finished"
+    },
+    {
+      "position": 62,
+      "name": "Brendan Devlin",
+      "club": "Sinfin",
+      "category": "M50",
+      "time": "00:52:22",
+      "status": "finished"
+    },
+    {
+      "position": 63,
+      "name": "Lisa Davies",
+      "club": "Stockport Harriers",
+      "category": "F40",
+      "time": "00:52:26",
+      "status": "finished"
+    },
+    {
+      "position": 64,
+      "name": "Steph Curtis",
+      "club": "Pennine",
+      "category": "F50",
+      "time": "00:52:27",
+      "status": "finished"
+    },
+    {
+      "position": 65,
+      "name": "Ben Brindley",
+      "club": "Running Bear",
+      "category": "M40",
+      "time": "00:52:30",
+      "status": "finished"
+    },
+    {
+      "position": 66,
+      "name": "Jane Mellor",
+      "club": "",
+      "category": "F60",
+      "time": "00:52:43",
+      "status": "finished"
+    },
+    {
+      "position": 67,
+      "name": "Martin Lundy",
+      "club": "Marple Runners",
+      "category": "M60",
+      "time": "00:52:49",
+      "status": "finished"
+    },
+    {
+      "position": 68,
+      "name": "Trevor Hibbert",
+      "club": "Sinfin",
+      "category": "M40",
+      "time": "00:52:56",
+      "status": "finished"
+    },
+    {
+      "position": 69,
+      "name": "Jamie McMillan",
+      "club": "Skem Boundary Harriers",
+      "category": "M50",
+      "time": "00:53:07",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Matthew Eastwood",
+      "club": "",
+      "category": "M",
+      "time": "00:53:17",
+      "status": "finished"
+    },
+    {
+      "position": 71,
+      "name": "Marianne Beevor",
+      "club": "Stockport Harriers",
+      "category": "F",
+      "time": "00:53:22",
+      "status": "finished"
+    },
+    {
+      "position": 72,
+      "name": "Paul Rowland",
+      "club": "Pennine",
+      "category": "M60",
+      "time": "00:53:42",
+      "status": "finished"
+    },
+    {
+      "position": 73,
+      "name": "Alison Wainwright",
+      "club": "Dark Peak",
+      "category": "F50",
+      "time": "00:53:45",
+      "status": "finished"
+    },
+    {
+      "position": 74,
+      "name": "Carlos Bedson",
+      "club": "Cheshire Hill",
+      "category": "M50",
+      "time": "00:54:04",
+      "status": "finished"
+    },
+    {
+      "position": 75,
+      "name": "Duncan Irving",
+      "club": "Pennine",
+      "category": "M50",
+      "time": "00:54:19",
+      "status": "finished"
+    },
+    {
+      "position": 76,
+      "name": "Gary Devereux",
+      "club": "",
+      "category": "M40",
+      "time": "00:54:20",
+      "status": "finished"
+    },
+    {
+      "position": 77,
+      "name": "Amelia Brown",
+      "club": "Glossopdale",
+      "category": "F",
+      "time": "00:54:34",
+      "status": "finished"
+    },
+    {
+      "position": 78,
+      "name": "Roland Meylan",
+      "club": "Staffordshire Moorlands",
+      "category": "M50",
+      "time": "00:54:44",
+      "status": "finished"
+    },
+    {
+      "position": 79,
+      "name": "Helen Hamilton",
+      "club": "Pennine",
+      "category": "F50",
+      "time": "00:54:49",
+      "status": "finished"
+    },
+    {
+      "position": 80,
+      "name": "David Owen",
+      "club": "Staffordshire Moorlands",
+      "category": "M40",
+      "time": "00:54:59",
+      "status": "finished"
+    },
+    {
+      "position": 81,
+      "name": "Joel Fisher",
+      "club": "",
+      "category": "M",
+      "time": "00:55:29",
+      "status": "finished"
+    },
+    {
+      "position": 81,
+      "name": "Matt Govan",
+      "club": "Matlock",
+      "category": "M",
+      "time": "00:55:29",
+      "status": "finished"
+    },
+    {
+      "position": 83,
+      "name": "Chris Nappin",
+      "club": "Sinfin",
+      "category": "M50",
+      "time": "00:55:34",
+      "status": "finished"
+    },
+    {
+      "position": 84,
+      "name": "Anne Williams",
+      "club": "Glossopdale",
+      "category": "F50",
+      "time": "00:55:46",
+      "status": "finished"
+    },
+    {
+      "position": 85,
+      "name": "Mark Gibson",
+      "club": "",
+      "category": "M60",
+      "time": "00:55:56",
+      "status": "finished"
+    },
+    {
+      "position": 86,
+      "name": "Janine Higson",
+      "club": "Pennine",
+      "category": "F50",
+      "time": "00:56:07",
+      "status": "finished"
+    },
+    {
+      "position": 87,
+      "name": "Alex Joyce",
+      "club": "",
+      "category": "M",
+      "time": "00:56:25",
+      "status": "finished"
+    },
+    {
+      "position": 88,
+      "name": "Ro Cole",
+      "club": "Glossopdale",
+      "category": "F60",
+      "time": "00:57:04",
+      "status": "finished"
+    },
+    {
+      "position": 89,
+      "name": "Bill Lever",
+      "club": "",
+      "category": "M50",
+      "time": "00:57:06",
+      "status": "finished"
+    },
+    {
+      "position": 90,
+      "name": "Simon Bolton",
+      "club": "Cheshire Hill",
+      "category": "M60",
+      "time": "00:57:27",
+      "status": "finished"
+    },
+    {
+      "position": 91,
+      "name": "Stephen Wright",
+      "club": "Sandbach Striders",
+      "category": "M40",
+      "time": "00:57:31",
+      "status": "finished"
+    },
+    {
+      "position": 92,
+      "name": "Carlone Scott",
+      "club": "Sinfin",
+      "category": "F50",
+      "time": "00:57:45",
+      "status": "finished"
+    },
+    {
+      "position": 93,
+      "name": "Ian Warhurst",
+      "club": "Pennine",
+      "category": "M60",
+      "time": "00:58:00",
+      "status": "finished"
+    },
+    {
+      "position": 94,
+      "name": "Kevin Rowles",
+      "club": "Killamarsh Kestrels",
+      "category": "M60",
+      "time": "00:58:17",
+      "status": "finished"
+    },
+    {
+      "position": 95,
+      "name": "David Walker",
+      "club": "",
+      "category": "M60",
+      "time": "00:58:38",
+      "status": "finished"
+    },
+    {
+      "position": 96,
+      "name": "Tom Bolton",
+      "club": "",
+      "category": "M",
+      "time": "00:59:35",
+      "status": "finished"
+    },
+    {
+      "position": 97,
+      "name": "Lisa Ashwood",
+      "club": "Disley Runners",
+      "category": "F50",
+      "time": "00:59:44",
+      "status": "finished"
+    },
+    {
+      "position": 98,
+      "name": "Darrel Gough",
+      "club": "Marple Runners",
+      "category": "M50",
+      "time": "00:59:54",
+      "status": "finished"
+    },
+    {
+      "position": 99,
+      "name": "Lorna Siddons",
+      "club": "",
+      "category": "F40",
+      "time": "00:59:59",
+      "status": "finished"
+    },
+    {
+      "position": 100,
+      "name": "Xian Zhav",
+      "club": "",
+      "category": "F",
+      "time": "01:00:07",
+      "status": "finished"
+    },
+    {
+      "position": 101,
+      "name": "Amy Billing",
+      "club": "Stockport Harriers",
+      "category": "F40",
+      "time": "01:01:23",
+      "status": "finished"
+    },
+    {
+      "position": 102,
+      "name": "Michael Stubbs",
+      "club": "",
+      "category": "M50",
+      "time": "01:01:27",
+      "status": "finished"
+    },
+    {
+      "position": 103,
+      "name": "Ernesto De LA Fuente",
+      "club": "Levenshulme",
+      "category": "M40",
+      "time": "01:01:38",
+      "status": "finished"
+    },
+    {
+      "position": 104,
+      "name": "Nick Ham",
+      "club": "Glossopdale",
+      "category": "M60",
+      "time": "01:02:09",
+      "status": "finished"
+    },
+    {
+      "position": 105,
+      "name": "Manhar Patel",
+      "club": "Calder Valley",
+      "category": "M50",
+      "time": "01:02:38",
+      "status": "finished"
+    },
+    {
+      "position": 106,
+      "name": "Robert Tonkinson",
+      "club": "",
+      "category": "M50",
+      "time": "01:02:54",
+      "status": "finished"
+    },
+    {
+      "position": 107,
+      "name": "Mathhew BELL",
+      "club": "",
+      "category": "M",
+      "time": "01:03:12",
+      "status": "finished"
+    },
+    {
+      "position": 108,
+      "name": "Lindsay Plamer",
+      "club": "Glossopdale",
+      "category": "F60",
+      "time": "01:03:34",
+      "status": "finished"
+    },
+    {
+      "position": 109,
+      "name": "Alan Bocking",
+      "club": "Cheshire Hill",
+      "category": "M70",
+      "time": "01:03:50",
+      "status": "finished"
+    },
+    {
+      "position": 110,
+      "name": "Lee Martin",
+      "club": "Levenshulme",
+      "category": "M40",
+      "time": "01:04:01",
+      "status": "finished"
+    },
+    {
+      "position": 111,
+      "name": "Julian Sackofsky",
+      "club": "Levenshulme",
+      "category": "M60",
+      "time": "01:06:18",
+      "status": "finished"
+    },
+    {
+      "position": 112,
+      "name": "Elaine Rose Feluriot",
+      "club": "Pennine",
+      "category": "F60",
+      "time": "01:07:06",
+      "status": "finished"
+    },
+    {
+      "position": 113,
+      "name": "Su Crossland",
+      "club": "Skem Boundary Harriers",
+      "category": "F40",
+      "time": "01:07:12",
+      "status": "finished"
+    },
+    {
+      "position": 114,
+      "name": "Will Meredith",
+      "club": "Pennine",
+      "category": "M50",
+      "time": "01:07:32",
+      "status": "finished"
+    },
+    {
+      "position": 115,
+      "name": "Ellie Croxford",
+      "club": "Marple Runners",
+      "category": "F",
+      "time": "01:07:38",
+      "status": "finished"
+    },
+    {
+      "position": 116,
+      "name": "Mark Foster",
+      "club": "Glossopdale",
+      "category": "M40",
+      "time": "01:08:15",
+      "status": "finished"
+    },
+    {
+      "position": 117,
+      "name": "Gill Watson",
+      "club": "Sinfin",
+      "category": "F60",
+      "time": "01:09:00",
+      "status": "finished"
+    },
+    {
+      "position": 118,
+      "name": "Jan Forrester",
+      "club": "Belper Harriers",
+      "category": "F70",
+      "time": "01:09:09",
+      "status": "finished"
+    },
+    {
+      "position": 119,
+      "name": "Jennifer Mc Guinnes",
+      "club": "Stockport Harriers",
+      "category": "F60",
+      "time": "01:12:18",
+      "status": "finished"
+    },
+    {
+      "position": 120,
+      "name": "Ron Rees",
+      "club": "Pennine",
+      "category": "M70",
+      "time": "01:12:29",
+      "status": "finished"
+    },
+    {
+      "position": 121,
+      "name": "Jane Scanlon",
+      "club": "Glossopdale",
+      "category": "F",
+      "time": "01:12:55",
+      "status": "finished"
+    },
+    {
+      "position": 122,
+      "name": "Karen Wright",
+      "club": "Sandbach Striders",
+      "category": "F40",
+      "time": "01:23:58",
+      "status": "finished"
+    }
+  ]
+}

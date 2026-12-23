@@ -1,0 +1,674 @@
+{
+  "filename": "BigStone",
+  "title": "Big Stone Fell Race",
+  "year": 2025,
+  "date": "2025-07-10",
+  "sourceUrl": "https://crazylegsevents.co.uk/wp-content/uploads/2025/07/Big-Stone-Fell-Race-2025-Master.pdf",
+  "sourceKind": "external",
+  "results": [
+    {
+      "position": 1,
+      "name": "Tupelo Burdeau",
+      "club": "DARK PEAK FELL RUNNERS",
+      "category": "M",
+      "time": "00:32:02",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Joseph Young",
+      "club": "DERBY ATHLETIC CLUB",
+      "category": "MU18",
+      "time": "00:33:05",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Matt Lawton",
+      "club": "MACCLESFIELD HARRIERS & AC",
+      "category": "M40",
+      "time": "00:34:48",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Alfie Branch",
+      "club": "BUXTON AC",
+      "category": "MU18",
+      "time": "00:34:57",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "William Aspinall",
+      "club": "BUXTON AC",
+      "category": "MU18",
+      "time": "00:35:15",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Sean Merryweather",
+      "club": "SCOTT RUNNING",
+      "category": "M",
+      "time": "00:35:17",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Daniel Lawlor",
+      "club": "STAFFORDSHIRE MOORLANDS AC",
+      "category": "M",
+      "time": "00:35:27",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Gavin Peach",
+      "club": "GOYT VALLEY STRIDERS",
+      "category": "M40",
+      "time": "00:35:29",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Jordan Burke",
+      "club": "",
+      "category": "M",
+      "time": "00:35:58",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Robert White",
+      "club": "BUXTON AC",
+      "category": "M50",
+      "time": "00:36:29",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Evan Fitzgerald",
+      "club": "BUXTON AC",
+      "category": "MU18",
+      "time": "00:36:32",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "John Perry",
+      "club": "WHARFEDALE HARRIERS",
+      "category": "M40",
+      "time": "00:37:41",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "John Stockdale",
+      "club": "",
+      "category": "M50",
+      "time": "00:38:04",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Andy Brown",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M",
+      "time": "00:38:08",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Mark Pursell",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M50",
+      "time": "00:38:48",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Damian Kilpin",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "M45",
+      "time": "00:39:10",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "00:39:19",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Joel Tidmarsh",
+      "club": "BUXTON AC",
+      "category": "MU18",
+      "time": "00:39:46",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Nick Jones",
+      "club": "BUXTON AC",
+      "category": "M50",
+      "time": "00:39:46",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Rob Longley",
+      "club": "",
+      "category": "M",
+      "time": "00:39:50",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "James Calthorpe",
+      "club": "",
+      "category": "M",
+      "time": "00:40:00",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Oliver Gold",
+      "club": "",
+      "category": "M",
+      "time": "00:40:04",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Samantha Willis",
+      "club": "BUXTON AC",
+      "category": "F45",
+      "time": "00:40:09",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Chris Jackson",
+      "club": "",
+      "category": "M",
+      "time": "00:40:33",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Harley Steward",
+      "club": "",
+      "category": "M",
+      "time": "00:40:46",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Travis Pell",
+      "club": "",
+      "category": "M",
+      "time": "00:40:49",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Luke Beswick",
+      "club": "CHAPEL RUNNERS",
+      "category": "M",
+      "time": "00:41:04",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "David James",
+      "club": "PHOENIX MC",
+      "category": "M45",
+      "time": "00:41:12",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Jasper Reeves",
+      "club": "BUXTON AC",
+      "category": "MU18",
+      "time": "00:41:37",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Gary Donaldson",
+      "club": "BUXTON AC",
+      "category": "M",
+      "time": "00:41:54",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Ben Chaffey",
+      "club": "DISLEY RUNNERS",
+      "category": "M45",
+      "time": "00:42:19",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Matt Wall",
+      "club": "STAFFORDSHIRE MOORLANDS AC",
+      "category": "M50",
+      "time": "00:43:38",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "John King",
+      "club": "",
+      "category": "M",
+      "time": "00:43:40",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Matthew Jones",
+      "club": "",
+      "category": "M40",
+      "time": "00:43:57",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Darren Spibey",
+      "club": "MATLOCK ATHLETIC CLUB",
+      "category": "M45",
+      "time": "00:44:01",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Martin Lundy",
+      "club": "MARPLE RUNNERS",
+      "category": "M60",
+      "time": "00:44:10",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "Bill McDonald",
+      "club": "BUXTON AC",
+      "category": "M",
+      "time": "00:44:14",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "Paul Neal",
+      "club": "",
+      "category": "M55",
+      "time": "00:44:26",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "Roland Meylan",
+      "club": "STAFFORDSHIRE MOORLANDS AC",
+      "category": "M50",
+      "time": "00:44:43",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Bob Wellings",
+      "club": "DISLEY RUNNERS",
+      "category": "M55",
+      "time": "00:44:51",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Andrew Fox",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M65",
+      "time": "00:44:58",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "Tom Tredwell",
+      "club": "BUXTON AC",
+      "category": "M40",
+      "time": "00:45:06",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "Ishmael Burdeau",
+      "club": "DARK PEAK FELL RUNNERS",
+      "category": "M55",
+      "time": "00:45:17",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "Benjamin Wolstenholme",
+      "club": "BRAMHALL RUNNERS",
+      "category": "M40",
+      "time": "00:45:24",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "Matthew Rolfe",
+      "club": "BUXTON AC",
+      "category": "MU18",
+      "time": "00:45:28",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Joseph Sizeland",
+      "club": "",
+      "category": "M",
+      "time": "00:45:52",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Anna Aspinall",
+      "club": "GOYT VALLEY STRIDERS",
+      "category": "F40",
+      "time": "00:45:58",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "Mike Murfin",
+      "club": "",
+      "category": "M55",
+      "time": "00:46:10",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Tom Camberwell",
+      "club": "",
+      "category": "M40",
+      "time": "00:46:25",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "Paul Durkin",
+      "club": "BUXTON AC",
+      "category": "M60",
+      "time": "00:46:29",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "Tamsin Belfield",
+      "club": "RUNDAMENTALISTS",
+      "category": "F",
+      "time": "00:46:39",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "Steve Storey",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "M65",
+      "time": "00:47:28",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "Sarah Walch",
+      "club": "DENBY DALE ATHLETICS CLUB",
+      "category": "F45",
+      "time": "00:47:30",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Daniel Tollervey",
+      "club": "",
+      "category": "M40",
+      "time": "00:47:44",
+      "status": "finished"
+    },
+    {
+      "position": 55,
+      "name": "Janine Higson",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "F55",
+      "time": "00:48:06",
+      "status": "finished"
+    },
+    {
+      "position": 56,
+      "name": "Graeme Marsden",
+      "club": "DISLEY RUNNERS",
+      "category": "M65",
+      "time": "00:48:11",
+      "status": "finished"
+    },
+    {
+      "position": 57,
+      "name": "Amelia Brown",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "F",
+      "time": "00:48:33",
+      "status": "finished"
+    },
+    {
+      "position": 58,
+      "name": "Carlos Bedson",
+      "club": "CHESHIRE HILL RACERS",
+      "category": "M55",
+      "time": "00:49:17",
+      "status": "finished"
+    },
+    {
+      "position": 59,
+      "name": "Adam Calthorpe",
+      "club": "",
+      "category": "M",
+      "time": "00:49:19",
+      "status": "finished"
+    },
+    {
+      "position": 60,
+      "name": "Dan Phillips",
+      "club": "",
+      "category": "M",
+      "time": "00:49:45",
+      "status": "finished"
+    },
+    {
+      "position": 61,
+      "name": "Rebecca Cudahy",
+      "club": "BUXTON AC",
+      "category": "FU18",
+      "time": "00:49:55",
+      "status": "finished"
+    },
+    {
+      "position": 62,
+      "name": "Lisa Ashwood",
+      "club": "DISLEY RUNNERS",
+      "category": "F50",
+      "time": "00:50:18",
+      "status": "finished"
+    },
+    {
+      "position": 63,
+      "name": "Alex James",
+      "club": "",
+      "category": "M",
+      "time": "00:50:20",
+      "status": "finished"
+    },
+    {
+      "position": 64,
+      "name": "Nick Ham",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M60",
+      "time": "00:50:43",
+      "status": "finished"
+    },
+    {
+      "position": 65,
+      "name": "Sophia Critchlow",
+      "club": "",
+      "category": "F40",
+      "time": "00:50:47",
+      "status": "finished"
+    },
+    {
+      "position": 66,
+      "name": "Ian Wolfendale",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M65",
+      "time": "00:51:06",
+      "status": "finished"
+    },
+    {
+      "position": 67,
+      "name": "James Hinchliffe",
+      "club": "",
+      "category": "M45",
+      "time": "00:51:06",
+      "status": "finished"
+    },
+    {
+      "position": 68,
+      "name": "Joe Cray",
+      "club": "",
+      "category": "M",
+      "time": "00:52:06",
+      "status": "finished"
+    },
+    {
+      "position": 69,
+      "name": "Helen Wright",
+      "club": "DENBY DALE ATHLETICS CLUB",
+      "category": "F40",
+      "time": "00:52:08",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Sarah Nicholson",
+      "club": "",
+      "category": "F40",
+      "time": "00:52:29",
+      "status": "finished"
+    },
+    {
+      "position": 71,
+      "name": "Claire Macneill",
+      "club": "DAVENPORT REBELS",
+      "category": "F45",
+      "time": "00:53:05",
+      "status": "finished"
+    },
+    {
+      "position": 72,
+      "name": "Andrew Dobson",
+      "club": "GOYT VALLEY STRIDERS",
+      "category": "M45",
+      "time": "00:53:11",
+      "status": "finished"
+    },
+    {
+      "position": 73,
+      "name": "Mark Henderson",
+      "club": "HOLMFIRTH HARRIERS AC",
+      "category": "M60",
+      "time": "00:53:56",
+      "status": "finished"
+    },
+    {
+      "position": 74,
+      "name": "Steven Cooke",
+      "club": "GOYT VALLEY STRIDERS",
+      "category": "M50",
+      "time": "00:54:59",
+      "status": "finished"
+    },
+    {
+      "position": 75,
+      "name": "Heather Fryerwinder",
+      "club": "BUXTON AC",
+      "category": "F60",
+      "time": "00:56:02",
+      "status": "finished"
+    },
+    {
+      "position": 76,
+      "name": "Mary Jeal",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "F60",
+      "time": "01:00:29",
+      "status": "finished"
+    },
+    {
+      "position": 77,
+      "name": "Daniel Archer",
+      "club": "",
+      "category": "M",
+      "time": "01:01:17",
+      "status": "finished"
+    },
+    {
+      "position": 78,
+      "name": "Jack Cunningham",
+      "club": "",
+      "category": "M",
+      "time": "01:02:46",
+      "status": "finished"
+    },
+    {
+      "position": 79,
+      "name": "Michael Normoyle",
+      "club": "",
+      "category": "M55",
+      "time": "01:08:04",
+      "status": "finished"
+    },
+    {
+      "position": 80,
+      "name": "Charlotte Bacon",
+      "club": "",
+      "category": "F",
+      "time": "01:09:12",
+      "status": "finished"
+    },
+    {
+      "position": 81,
+      "name": "Tracy Gregory",
+      "club": "BUXTON AC",
+      "category": "F60",
+      "time": "01:10:32",
+      "status": "finished"
+    },
+    {
+      "position": 82,
+      "name": "Emma Gee",
+      "club": "",
+      "category": "F40",
+      "time": "01:13:59",
+      "status": "finished"
+    },
+    {
+      "position": 83,
+      "name": "Alice Buxton",
+      "club": "",
+      "category": "F45",
+      "time": "01:13:59",
+      "status": "finished"
+    }
+  ]
+}
