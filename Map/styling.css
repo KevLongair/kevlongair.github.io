@@ -140,7 +140,7 @@ body.MapPage .MapMain {
 .RacePanel {
   grid-area: panel;
   box-sizing: border-box;
-  min-height: 16rem;
+  min-height: 12rem;
   padding: 0.85rem 1rem 1rem;
   overflow: auto;
   background: var(--card-bg);
@@ -205,8 +205,7 @@ body.MapPage .MapMain {
   font-size: 1.25rem;
 }
 
-.RaceLegend,
-.RaceList {
+.RaceLegend {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -214,39 +213,11 @@ body.MapPage .MapMain {
   line-height: 1.45;
 }
 
-.RaceLegend li,
-.RaceList li {
+.RaceLegend li {
   display: flex;
   align-items: center;
   gap: 0.5rem;
   margin: 0.2rem 0;
-}
-
-.RaceList button {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.5rem;
-  width: 100%;
-  padding: 0.25rem 0.4rem;
-  border: 0;
-  border-radius: 0.25rem;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-}
-
-.RaceList button:focus-visible {
-  outline: 3px solid var(--focus);
-  outline-offset: 2px;
-}
-
-.RaceListItem--selected button,
-.RaceList button[aria-current="true"] {
-  background: var(--rule);
-  box-shadow: inset 3px 0 0 var(--focus);
 }
 
 #outerSvg .labels text,
@@ -284,6 +255,78 @@ body.MapPage .MapMain {
 
 .RaceLegendSwatch--finish {
   background: var(--map-finish, #111);
+}
+
+.MapRaceList {
+  box-sizing: border-box;
+  width: min(100%, var(--page-width));
+  margin: 1.75rem auto 1.25rem;
+  color: var(--ink);
+}
+
+.MapRaceList h2 {
+  margin: 0 0 0.35rem;
+}
+
+.MapRaceListItems {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+
+.MapRaceListItem {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "title page"
+    "meta page";
+  gap: 0.1rem 0.85rem;
+  align-items: center;
+  margin: 0;
+  padding: 0.4rem 0.55rem 0.45rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.MapRaceListItem[hidden] {
+  display: none;
+}
+
+.MapRaceListSelect {
+  grid-area: title;
+  font-weight: bold;
+}
+
+.MapRaceListSelect:link,
+.MapRaceListSelect:visited {
+  color: var(--ink);
+}
+
+.MapRaceListMeta {
+  grid-area: meta;
+  color: var(--ink-muted);
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+
+.MapRaceListPage {
+  grid-area: page;
+  white-space: nowrap;
+  font-size: 1.05rem;
+}
+
+.MapRaceListSelect:focus-visible,
+.MapRaceListPage:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.MapRaceListItem.RaceListItem--selected,
+.MapRaceListItem:has(.MapRaceListSelect[aria-current="true"]) {
+  background: var(--rule);
+  box-shadow: inset 3px 0 0 var(--focus);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -383,5 +426,13 @@ body.MapPage .MapMain {
 
   .chart-wrap:has(#outerSvg.nodisplay) #chartExpandToggle {
     display: none;
+  }
+
+  .MapRaceList {
+    margin: 1.25rem auto 1rem;
+  }
+
+  .MapRaceListItem {
+    padding: 0.45rem 0.4rem 0.5rem;
   }
 }
