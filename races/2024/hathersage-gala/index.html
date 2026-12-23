@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fffff8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
 <title>Hathersage Gala 2024 | Kev Longair</title>
 <link rel="icon" href="/favicon.ico"><meta name="description" content="Going Well">
 <meta property="og:title" content="Hathersage Gala 2024 | Kev Longair">
@@ -10,7 +12,7 @@
 <meta property="og:url" content="https://www.kevlongair.com/races/2024/hathersage-gala/">
 <meta property="og:type" content="website">
 
-      <link rel="stylesheet" href="/css/main.min.60383197bf2d23925fb16c01c06b5c231d83c0379f5f095984e4cb9709685732.css" integrity="sha256-YDgxl78tI5JfsWwBwGtcIx2DwDefXwlZhOTLlwloVzI=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/main.min.c75ab287f1d5197051ad23ca067dc5bc4cbdad131d46bcb014ae8f6bcb28bdda.css" integrity="sha256-x1qyh/HVGXBRrSPKBn3FvEy9rRMdRrywFK6Pa8sovdo=" crossorigin="anonymous">
 
 
       <script src="/js/main.1b50c9d4063ac409e28c2745aa6cbdac6057db663d0f0c19998e6dbb498d56a8.js" integrity="sha256-G1DJ1AY6xAnijCdFqmy9rGBX22Y9DwwZmY5tu0mNVqg=" crossorigin="anonymous"></script>
@@ -26,6 +28,7 @@
 
 </head>
 <body>
+  <a class="SkipLink" href="#content">Skip to content</a>
   <header>
     <svg xmlns="http://www.w3.org/2000/svg" style="display: none;" >
 	<symbol id="locations" viewBox="0 0 24 24" fill="none">
@@ -103,27 +106,49 @@
 				<li>
 					<a class="SiteNavLink" href="/Map/MainMap.html">Map</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/areas/">Areas</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/locations/">Locations</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/racetypes/">Race types</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/fellcategories/">Fell categories</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/roadcategories/">Road categories</a>
 				</li>
+			<li class="SiteNavBrowse">
+				<details class="SiteNavBrowseDetails">
+					<summary class="SiteNavLink SiteNavBrowseToggle">Browse</summary>
+					<ul class="SiteNavBrowseList">
+								<li>
+									<a class="SiteNavLink" href="/areas/">Areas</a>
+								</li>
+								<li>
+									<a class="SiteNavLink" href="/locations/">Locations</a>
+								</li>
+								<li>
+									<a class="SiteNavLink" href="/racetypes/">Race types</a>
+								</li>
+								<li>
+									<a class="SiteNavLink" href="/fellcategories/">Fell categories</a>
+								</li>
+								<li>
+									<a class="SiteNavLink" href="/roadcategories/">Road categories</a>
+								</li>
+					</ul>
+				</details>
+			</li>
 	</ul>
 </nav>
 
 
   </header>
-  <article>
+  <main id="content" tabindex="-1">
     
 <nav class="Breadcrumbs" aria-label="Breadcrumb">
   <ol class="BreadcrumbList">
@@ -142,7 +167,7 @@
   <div class="RaceTitleSection">
     <div>
         <h1>Hathersage Gala 2024</h1>
-        <h2>Going Well</h2>
+        <p class="RaceTagline">Going Well</p>
         <p class="RaceDate"><time datetime="2024-07-08T18:35:51Z">8 July 2024</time></p>
     </div>
     <div class="RaceMeta">
@@ -182,7 +207,7 @@
     </div>
   </div>
   <section class="RaceSection">
-    <h2 class="RaceSectionHeading">Summary</h2><p>This was great. Felt like I ran really well, completely sailed up the ascents and made up a ton of places.</p>
+    <h2 class="RaceSectionHeading">Race notes</h2><p>This was great. Felt like I ran really well, completely sailed up the ascents and made up a ton of places.</p>
 <p>Almost got a couple of guys right at the end too but we were 3 abreast on the last corner and I was on the outside, so that didn&rsquo;t quite work out. Don&rsquo;t understand why this felt so good but will need to try and replicate!</p>
 <p>Busy, always lots more people when closer to the Sheffield side.</p>
 
@@ -261,7 +286,7 @@
 		<header class="RaceResultsPanelHeader">
 			<div>
 				<h3 class="RaceResultsPanelTitle">Finish-time distribution</h3>
-				<p class="RaceResultsPanelSub">Histogram with KDE overlay. Drag horizontally to brush-filter the results table.</p>
+				<p class="RaceResultsPanelSub">Bars show how many runners finished in each time band, with a smoothed trend line. Drag across the chart to filter the table by time.</p>
 			</div>
 			<div class="RaceResultsPanelControls">
 				<label class="RaceResultsCheck">
@@ -283,7 +308,7 @@
 		<header class="RaceResultsPanelHeader">
 			<div>
 				<h3 class="RaceResultsPanelTitle">Age category &amp; gender</h3>
-				<p class="RaceResultsPanelSub">IQR boxes (n ≥ 5) with jittered finisher dots. Click a dot to highlight.</p>
+				<p class="RaceResultsPanelSub">Boxes show the middle half of finish times when a category has at least five finishers. Dots are individual runners. Click a dot to highlight.</p>
 			</div>
 			<div class="RaceResultsPanelControls">
 				<label class="RaceResultsInline" for="rr-agecat-sort-0d7e02c11e05a9fbdf3430556d7b6c51">
@@ -300,12 +325,12 @@
 	</article>
 </section>
 <script src="/js/vendor/d3/d3.min.912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1.js" integrity="sha256-kSERCY6plQOm9JZzYdK73J2/WM&#43;cZ4yOJ&#43;WwLRoH8ME=" crossorigin="anonymous" defer></script>
-<script src="/js/raceresults.d61e476928e2c1ff153c335be0f8ae66329d38e2a938de8cb9f01da544c8ab19.js" integrity="sha256-1h5HaSjiwf8VPDNb4PiuZjKdOOKpON6MufAdpUTIqxk=" crossorigin="anonymous" defer></script>
+<script src="/js/raceresults.89e3f9c6d0551b7015470c6b4089011860313313b855457119e701bc3f23dc65.js" integrity="sha256-ieP5xtBVG3AVRwxrQIkBGGAxMxO4VUVxGecBvD8j3GU=" crossorigin="anonymous" defer></script>
   <nav class="RacePrevNext" aria-label="Adjacent races">
     <a rel="prev" href="/races/2024/charlesworth-and-chisworth-carnival/">Previous: Charlesworth Carnival 2024</a>
     <a rel="next" href="/races/2024/aldermans-ascent/">Next: Rangers Alderman&#39;s Ascent 2024</a>
   </nav>
-  </article>
+  </main>
   <footer>
     <p>Copyright 2026. All rights reserved.</p>
 <nav class="SiteFooterLinks" aria-label="Footer">

@@ -56,8 +56,8 @@ body.MapPage .MapMain {
   min-height: 22rem;
   height: 100%;
   overflow: hidden;
-  border: 1px solid var(--rule);
-  background: #d9e2ea;
+  border: 1px solid var(--map-frame-border, var(--rule));
+  background: var(--map-canvas, #d9e2ea);
 }
 
 .route-map .maplibregl-map,
@@ -253,6 +253,7 @@ body.MapPage .MapMain {
 #outerSvg .label-title {
   fill: currentColor;
   color: var(--ink);
+  font-size: 13px;
 }
 
 .RaceLegendSwatch {
@@ -261,38 +262,43 @@ body.MapPage .MapMain {
   height: 0.95rem;
   border: 1px solid var(--ink);
   border-radius: 50%;
-  background: #c62828;
+  background: var(--map-pin, #c62828);
 }
 
 .RaceLegendSwatch--cluster {
-  background: #1d5a8a;
-  box-shadow: 0 0 0 2px #fff, 0 0 0 3px #1d5a8a;
+  background: var(--map-cluster, #1d5a8a);
+  box-shadow: 0 0 0 2px var(--map-halo, #fff), 0 0 0 3px var(--map-cluster, #1d5a8a);
 }
 
 .RaceLegendSwatch--route {
   width: 1.4rem;
   height: 0.35rem;
   border-radius: 999px;
-  background: var(--focus);
-  border-color: var(--focus);
+  background: var(--map-route, #c2410c);
+  border-color: var(--map-route, #c2410c);
 }
 
 .RaceLegendSwatch--start {
-  background: #1b7a3a;
+  background: var(--map-start, #1b7a3a);
 }
 
 .RaceLegendSwatch--finish {
-  background: #111;
+  background: var(--map-finish, #111);
 }
 
 @media (prefers-color-scheme: dark) {
-  .RaceLegendSwatch--cluster {
-    background: #8ec5f0;
-    box-shadow: 0 0 0 2px #151515, 0 0 0 3px #8ec5f0;
+  .route-map {
+    box-shadow:
+      inset 0 0 0 1px rgba(12, 16, 12, 0.4),
+      0 0 0 1px #0e110e,
+      0 10px 28px rgba(0, 0, 0, 0.42);
   }
 
-  .RaceLegendSwatch--finish {
-    background: #eee;
+  .RaceLegendSwatch--cluster {
+    box-shadow:
+      0 0 0 2px var(--map-halo, #fff),
+      0 0 0 3px var(--map-cluster, #1d5a8a),
+      0 0 0 4px color-mix(in srgb, var(--ink) 45%, transparent);
   }
 }
 
@@ -301,6 +307,40 @@ body.MapPage .MapMain {
 }
 
 @media (max-width: 800px) {
+  body.MapPage {
+    margin-top: 0.35rem;
+  }
+
+  body.MapPage header,
+  body.MapPage footer {
+    width: min(100% - 1.25rem, var(--page-width));
+  }
+
+  body.MapPage .SiteBanner img {
+    aspect-ratio: auto;
+    height: 6.75rem;
+    max-height: 6.75rem;
+    object-fit: cover;
+    object-position: 30% 45%;
+  }
+
+  body.MapPage .SiteBanner h1 {
+    font-size: 1.7rem;
+  }
+
+  body.MapPage .SiteBanner h2 {
+    font-size: 1.05rem;
+  }
+
+  .MapMain {
+    padding: 0.45rem 0.65rem 0.85rem;
+  }
+
+  .MapWorkspaceTitle {
+    margin: 0.35rem auto 0.35rem;
+    font-size: 1.55rem;
+  }
+
   .MapWorkspace.container {
     display: flex;
     flex-direction: column;
@@ -312,23 +352,28 @@ body.MapPage .MapMain {
 
   .route-map {
     order: 1;
-    height: 50vh;
-    min-height: 16rem;
+    height: 46vh;
+    min-height: 15rem;
+  }
+
+  .RacePanel {
+    order: 2;
+    min-height: 0;
+    overflow: visible;
   }
 
   .chart-wrap {
-    order: 2;
-    min-height: 240px;
+    order: 3;
+    min-height: 280px;
   }
 
   .chart-wrap:has(#outerSvg.nodisplay) {
     min-height: 0;
   }
 
-  .RacePanel {
-    order: 3;
-    min-height: 0;
-    overflow: visible;
+  .svg-wrapper {
+    height: 280px;
+    min-height: 260px;
   }
 
   #chartExpandToggle {

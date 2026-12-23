@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffff8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
   <title>Map | Kev Longair</title>
   <link rel="icon" href="/favicon.ico"><meta name="description" content="Map of fellrunning races.">
   <meta property="og:title" content="Map | Kev Longair">
@@ -10,7 +12,7 @@
   <meta property="og:url" content="https://www.kevlongair.com/Map/MainMap.html">
   <meta property="og:type" content="website">
   
-      <link rel="stylesheet" href="/css/main.min.60383197bf2d23925fb16c01c06b5c231d83c0379f5f095984e4cb9709685732.css" integrity="sha256-YDgxl78tI5JfsWwBwGtcIx2DwDefXwlZhOTLlwloVzI=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/main.min.c75ab287f1d5197051ad23ca067dc5bc4cbdad131d46bcb014ae8f6bcb28bdda.css" integrity="sha256-x1qyh/HVGXBRrSPKBn3FvEy9rRMdRrywFK6Pa8sovdo=" crossorigin="anonymous">
 
   <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css">
   <link rel="stylesheet" href="styling.css">
@@ -24,11 +26,12 @@
 
   <script type="module" src="maplibre-boot.js"></script>
   <script src="/js/track.js" defer></script>
-  <script type="module" src="/js/map.9e55baebaf876171704275e60c543ad0149c48514a43cc6548ebbb9ce98377cd.js" integrity="sha256-nlW666&#43;HYXFwQnXmDFQ60BScSFFKQ8xlSOu7nOmDd80=" crossorigin="anonymous"></script>
+  <script type="module" src="/js/map.e45646d1ce0aa07bb885bb50b9075e3003799e6f83e757233952637bb38414f5.js" integrity="sha256-5FZG0c4KoHu4hbtQuQdeMAN5nm&#43;D51cjOVJje7OEFPU=" crossorigin="anonymous"></script>
 </head>
 <body class="MapPage"
   data-map-race-name="raceName"
   data-map-year="year">
+  <a class="SkipLink" href="#content">Skip to content</a>
   <header>
     <svg xmlns="http://www.w3.org/2000/svg" style="display: none;" >
 	<symbol id="locations" viewBox="0 0 24 24" fill="none">
@@ -106,47 +109,52 @@
 				<li>
 					<a class="SiteNavLink" href="/Map/MainMap.html" aria-current="page">Map</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/areas/">Areas</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/locations/">Locations</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/racetypes/">Race types</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/fellcategories/">Fell categories</a>
 				</li>
-				<li>
+				<li class="SiteNavDesktopOnly">
 					<a class="SiteNavLink" href="/roadcategories/">Road categories</a>
 				</li>
+			<li class="SiteNavBrowse">
+				<details class="SiteNavBrowseDetails">
+					<summary class="SiteNavLink SiteNavBrowseToggle">Browse</summary>
+					<ul class="SiteNavBrowseList">
+								<li>
+									<a class="SiteNavLink" href="/areas/">Areas</a>
+								</li>
+								<li>
+									<a class="SiteNavLink" href="/locations/">Locations</a>
+								</li>
+								<li>
+									<a class="SiteNavLink" href="/racetypes/">Race types</a>
+								</li>
+								<li>
+									<a class="SiteNavLink" href="/fellcategories/">Fell categories</a>
+								</li>
+								<li>
+									<a class="SiteNavLink" href="/roadcategories/">Road categories</a>
+								</li>
+					</ul>
+				</details>
+			</li>
 	</ul>
 </nav>
 
 
   </header>
-  <main class="MapMain">
+  <main id="content" class="MapMain" tabindex="-1">
     <h1 class="MapWorkspaceTitle">Map</h1>
     <div class="container MapWorkspace">
       <div id="map" class="route-map"></div>
-
-      <div class="chart-wrap">
-        <button type="button" id="chartExpandToggle" aria-expanded="false" aria-controls="outerSvg">Expand chart</button>
-        <svg id="outerSvg" viewBox="0 0 720 540" preserveAspectRatio="xMidYMid meet" class="svg-wrapper nodisplay">
-          <g id="xGrid">
-            <line x1="50" x2="720" y1="490" y2="490" stroke="#ccc" stroke-width="1"></line>
-          </g>
-          <g class="labels x-labels" id="x-axis"></g>
-          <g id="yGrid">
-            <line x1="50" x2="50" y1="0" y2="490" stroke="#ccc" stroke-width="1"></line>
-          </g>
-          <g class="labels y-labels" id="y-axis"></g>
-          <svg id="graphSvg" x="50" y="25" viewBox="0 0 320 240" preserveAspectRatio="none" width="620" height="490">
-            <polyline id="elevationLine" fill="none" stroke="#0074d9" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" points="0,0"/>
-          </svg>
-        </svg>
-      </div>
 
       <aside id="racePanel" class="RacePanel">
         <h2 id="racePanelTitle">Map</h2>
@@ -171,6 +179,23 @@
           <ul id="raceList" class="RaceList"></ul>
         </section>
       </aside>
+
+      <div class="chart-wrap">
+        <button type="button" id="chartExpandToggle" aria-expanded="false" aria-controls="outerSvg">Expand chart</button>
+        <svg id="outerSvg" viewBox="0 0 720 540" preserveAspectRatio="xMidYMid meet" class="svg-wrapper nodisplay">
+          <g id="xGrid">
+            <line x1="50" x2="720" y1="490" y2="490" stroke="#ccc" stroke-width="1"></line>
+          </g>
+          <g class="labels x-labels" id="x-axis"></g>
+          <g id="yGrid">
+            <line x1="50" x2="50" y1="0" y2="490" stroke="#ccc" stroke-width="1"></line>
+          </g>
+          <g class="labels y-labels" id="y-axis"></g>
+          <svg id="graphSvg" x="50" y="25" viewBox="0 0 320 240" preserveAspectRatio="none" width="620" height="490">
+            <polyline id="elevationLine" fill="none" stroke="#0074d9" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" points="0,0"/>
+          </svg>
+        </svg>
+      </div>
     </div>
   </main>
   <footer>
