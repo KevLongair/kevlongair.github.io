@@ -1,0 +1,1290 @@
+{
+  "filename": "GravyPud",
+  "title": "Bill Fox Gravy Pud Fell Race",
+  "year": 2026,
+  "date": "2026-12-06",
+  "sourceUrl": "https://crazylegsevents.co.uk/wp-content/uploads/2026/12/Gravy-Pud-2026-Results.pdf",
+  "sourceKind": "external",
+  "results": [
+    {
+      "position": 1,
+      "name": "Steve Vernon",
+      "club": "",
+      "category": "M45",
+      "time": "00:34:57",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Joshua Williams",
+      "club": "",
+      "category": "M",
+      "time": "00:36:16",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Howard Oldham",
+      "club": "EAST CHESHIRE HARRIERS & TAMESIDE AC",
+      "category": "M",
+      "time": "00:36:30",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Steven Henderson",
+      "club": "SALE HARRIERS MANCHESTER",
+      "category": "M40",
+      "time": "00:36:43",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "Joshua Southall",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M",
+      "time": "00:37:41",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Tom Fryers",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "M",
+      "time": "00:38:11",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Harry Prady",
+      "club": "",
+      "category": "M",
+      "time": "00:38:17",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Daniel Lawlor",
+      "club": "STAFFS MOORLANDS AC",
+      "category": "M",
+      "time": "00:38:37",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Kian Ball",
+      "club": "DENBY DALE ATHLETICS CLUB",
+      "category": "M",
+      "time": "00:38:52",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Steve Knowles",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M55",
+      "time": "00:38:55",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Harvey Hinchliffe",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M",
+      "time": "00:39:02",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Duncan Steen",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M40",
+      "time": "00:39:12",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "Tom Daly",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M",
+      "time": "00:39:20",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Neil Stabbs",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M50",
+      "time": "00:40:11",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Archie King",
+      "club": "TORRINGTON AAC",
+      "category": "M",
+      "time": "00:40:48",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "00:41:21",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Jack Phillips",
+      "club": "",
+      "category": "M",
+      "time": "00:41:52",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Cameron Douglas",
+      "club": "",
+      "category": "M",
+      "time": "00:42:10",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Molly Frost",
+      "club": "",
+      "category": "F",
+      "time": "00:42:18",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Riley Thomson",
+      "club": "EAST CHESHIRE HARRIERS & TAMESIDE AC",
+      "category": "M",
+      "time": "00:42:25",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Andy Brown",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M",
+      "time": "00:42:30",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Iestyn Jones-Evans",
+      "club": "",
+      "category": "M",
+      "time": "00:42:40",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Gabin Lemasson",
+      "club": "",
+      "category": "M",
+      "time": "00:42:47",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Oliver Pike",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "M45",
+      "time": "00:42:55",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Austin Frost",
+      "club": "DARK PEAK FELL RUNNERS",
+      "category": "M50",
+      "time": "00:42:59",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Haco Santana",
+      "club": "EAST CHESHIRE HARRIERS & TAMESIDE AC",
+      "category": "M45",
+      "time": "00:43:06",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Simon Pickard",
+      "club": "STOCKPORT HARRIERS & AC",
+      "category": "M55",
+      "time": "00:43:09",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Sean Collins",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M",
+      "time": "00:43:19",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Jordan Street",
+      "club": "CLOWNE ROAD RUNNERS CLUB",
+      "category": "M45",
+      "time": "00:43:25",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Shaun Chambers",
+      "club": "SALFORD HARRIERS & AC",
+      "category": "M60",
+      "time": "00:43:33",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Ross Litherland",
+      "club": "",
+      "category": "M50",
+      "time": "00:43:39",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Tom Atkinson",
+      "club": "",
+      "category": "M55",
+      "time": "00:43:42",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Alice Swift",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "F40",
+      "time": "00:43:43",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Jon Terry",
+      "club": "SALE HARRIERS MANCHESTER",
+      "category": "M55",
+      "time": "00:43:46",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Ian Kramer",
+      "club": "BELLE VUE RACERS",
+      "category": "M55",
+      "time": "00:44:03",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Daniel Wood",
+      "club": "",
+      "category": "M",
+      "time": "00:44:10",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "Kemim Marfey",
+      "club": "",
+      "category": "M",
+      "time": "00:44:19",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "Tom English",
+      "club": "",
+      "category": "M",
+      "time": "00:44:25",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "Olivier Wales",
+      "club": "",
+      "category": "M",
+      "time": "00:44:37",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Mike Gillibrand",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M40",
+      "time": "00:44:38",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Steven Jones",
+      "club": "EAST CHESHIRE HARRIERS & TAMESIDE AC",
+      "category": "M40",
+      "time": "00:45:16",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "James Young",
+      "club": "",
+      "category": "M50",
+      "time": "00:45:19",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "John Robinson",
+      "club": "HOLMFIRTH HARRIERS AC",
+      "category": "M50",
+      "time": "00:45:42",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "Duncan Delaney",
+      "club": "EAST CHESHIRE HARRIERS & TAMESIDE AC",
+      "category": "M65",
+      "time": "00:45:55",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "Dominic Pole",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M40",
+      "time": "00:45:58",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Nicholas Galpin",
+      "club": "",
+      "category": "M45",
+      "time": "00:46:21",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Ross Taylor",
+      "club": "",
+      "category": "M",
+      "time": "00:46:29",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "Josie Smith",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "F40",
+      "time": "00:46:31",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Gary Royle",
+      "club": "",
+      "category": "M40",
+      "time": "00:46:35",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "Connor McLaren",
+      "club": "",
+      "category": "M",
+      "time": "00:46:41",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "Evan Davies",
+      "club": "STOCKPORT HARRIERS & AC",
+      "category": "M",
+      "time": "00:46:43",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "John Cooper",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M",
+      "time": "00:46:48",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "Jonathan Briggs",
+      "club": "VALLEY HILL RUNNERS",
+      "category": "M50",
+      "time": "00:46:58",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Anthony McGivney",
+      "club": "HYDE VILLAGE STRIDERS",
+      "category": "M",
+      "time": "00:47:00",
+      "status": "finished"
+    },
+    {
+      "position": 55,
+      "name": "Katie Kay",
+      "club": "EAST CHESHIRE HARRIERS & TAMESIDE AC",
+      "category": "F45",
+      "time": "00:47:22",
+      "status": "finished"
+    },
+    {
+      "position": 56,
+      "name": "Anna Wildman",
+      "club": "",
+      "category": "F40",
+      "time": "00:47:55",
+      "status": "finished"
+    },
+    {
+      "position": 57,
+      "name": "Gemma Cox",
+      "club": "MATLOCK",
+      "category": "F45",
+      "time": "00:48:35",
+      "status": "finished"
+    },
+    {
+      "position": 58,
+      "name": "Bluebell Evans",
+      "club": "",
+      "category": "F",
+      "time": "00:48:36",
+      "status": "finished"
+    },
+    {
+      "position": 59,
+      "name": "David Clarke",
+      "club": "HYDE VILLAGE STRIDERS",
+      "category": "M65",
+      "time": "00:48:51",
+      "status": "finished"
+    },
+    {
+      "position": 60,
+      "name": "Rob Murphy",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M65",
+      "time": "00:49:00",
+      "status": "finished"
+    },
+    {
+      "position": 61,
+      "name": "Martin Lundy",
+      "club": "MARPLE RUNNERS",
+      "category": "M65",
+      "time": "00:49:07",
+      "status": "finished"
+    },
+    {
+      "position": 62,
+      "name": "Rob Evans",
+      "club": "",
+      "category": "M",
+      "time": "00:49:10",
+      "status": "finished"
+    },
+    {
+      "position": 63,
+      "name": "Tommy Bancroft",
+      "club": "HYDE VILLAGE STRIDERS",
+      "category": "M55",
+      "time": "00:49:15",
+      "status": "finished"
+    },
+    {
+      "position": 64,
+      "name": "Peter Dean",
+      "club": "",
+      "category": "M45",
+      "time": "00:49:31",
+      "status": "finished"
+    },
+    {
+      "position": 65,
+      "name": "Jonathan Carlton",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M",
+      "time": "00:49:46",
+      "status": "finished"
+    },
+    {
+      "position": 66,
+      "name": "Kate Stabbs",
+      "club": "TOTLEY AC",
+      "category": "F40",
+      "time": "00:49:49",
+      "status": "finished"
+    },
+    {
+      "position": 67,
+      "name": "David Elliott",
+      "club": "",
+      "category": "M45",
+      "time": "00:49:53",
+      "status": "finished"
+    },
+    {
+      "position": 68,
+      "name": "Jemma Holton",
+      "club": "TRAFFORD ATHLETIC CLUB",
+      "category": "F",
+      "time": "00:50:08",
+      "status": "finished"
+    },
+    {
+      "position": 69,
+      "name": "Tim Crookes",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M60",
+      "time": "00:50:09",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Alan Turner",
+      "club": "",
+      "category": "M65",
+      "time": "00:50:19",
+      "status": "finished"
+    },
+    {
+      "position": 71,
+      "name": "Phillip Shore",
+      "club": "",
+      "category": "M55",
+      "time": "00:50:28",
+      "status": "finished"
+    },
+    {
+      "position": 72,
+      "name": "Groot Theo",
+      "club": "",
+      "category": "M",
+      "time": "00:50:35",
+      "status": "finished"
+    },
+    {
+      "position": 73,
+      "name": "Yow Mutins",
+      "club": "",
+      "category": "M",
+      "time": "00:50:35",
+      "status": "finished"
+    },
+    {
+      "position": 74,
+      "name": "Frankie Yan",
+      "club": "",
+      "category": "M45",
+      "time": "00:50:40",
+      "status": "finished"
+    },
+    {
+      "position": 75,
+      "name": "Laura Brown Howe",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "F",
+      "time": "00:50:46",
+      "status": "finished"
+    },
+    {
+      "position": 76,
+      "name": "John Peel",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M45",
+      "time": "00:50:53",
+      "status": "finished"
+    },
+    {
+      "position": 77,
+      "name": "Dan Croft",
+      "club": "VEGAN RUNNERS UK",
+      "category": "M60",
+      "time": "00:50:54",
+      "status": "finished"
+    },
+    {
+      "position": 78,
+      "name": "Amelia Brown",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "F",
+      "time": "00:50:56",
+      "status": "finished"
+    },
+    {
+      "position": 79,
+      "name": "Jane Crowson",
+      "club": "DARK PEAK FELL RUNNERS",
+      "category": "F60",
+      "time": "00:50:57",
+      "status": "finished"
+    },
+    {
+      "position": 80,
+      "name": "Rob Marsden",
+      "club": "SALE HARRIERS MANCHESTER",
+      "category": "M40",
+      "time": "00:51:01",
+      "status": "finished"
+    },
+    {
+      "position": 81,
+      "name": "Daniel Limb",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "M40",
+      "time": "00:51:02",
+      "status": "finished"
+    },
+    {
+      "position": 82,
+      "name": "Ronald Kelly",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M40",
+      "time": "00:51:02",
+      "status": "finished"
+    },
+    {
+      "position": 83,
+      "name": "Matt Yardley",
+      "club": "",
+      "category": "M55",
+      "time": "00:51:21",
+      "status": "finished"
+    },
+    {
+      "position": 84,
+      "name": "Liam Cook",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M",
+      "time": "00:51:32",
+      "status": "finished"
+    },
+    {
+      "position": 85,
+      "name": "Andrew Green",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "M55",
+      "time": "00:51:37",
+      "status": "finished"
+    },
+    {
+      "position": 86,
+      "name": "Suzanne Darke",
+      "club": "ROYTON ROAD RUNNERS",
+      "category": "F50",
+      "time": "00:51:39",
+      "status": "finished"
+    },
+    {
+      "position": 87,
+      "name": "John Mackintosh",
+      "club": "",
+      "category": "M55",
+      "time": "00:51:45",
+      "status": "finished"
+    },
+    {
+      "position": 88,
+      "name": "Jane Mellor",
+      "club": "",
+      "category": "F60",
+      "time": "00:51:57",
+      "status": "finished"
+    },
+    {
+      "position": 89,
+      "name": "Kirsty Read",
+      "club": "",
+      "category": "F50",
+      "time": "00:52:02",
+      "status": "finished"
+    },
+    {
+      "position": 90,
+      "name": "Andrea Lynes",
+      "club": "VEGAN RUNNERS UK",
+      "category": "F55",
+      "time": "00:52:18",
+      "status": "finished"
+    },
+    {
+      "position": 91,
+      "name": "Chris Hunt",
+      "club": "",
+      "category": "M45",
+      "time": "00:52:29",
+      "status": "finished"
+    },
+    {
+      "position": 92,
+      "name": "Karen Fleming",
+      "club": "EAST CHESHIRE HARRIERS & TAMESIDE AC",
+      "category": "F50",
+      "time": "00:52:32",
+      "status": "finished"
+    },
+    {
+      "position": 93,
+      "name": "Jim Staveley",
+      "club": "WORKSOP HARRIERS",
+      "category": "M55",
+      "time": "00:52:33",
+      "status": "finished"
+    },
+    {
+      "position": 94,
+      "name": "Josey Taylor",
+      "club": "MARPLE RUNNERS",
+      "category": "F45",
+      "time": "00:52:42",
+      "status": "finished"
+    },
+    {
+      "position": 95,
+      "name": "Paul Fryers",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "M55",
+      "time": "00:52:44",
+      "status": "finished"
+    },
+    {
+      "position": 96,
+      "name": "Paul McDaid",
+      "club": "HEALD GREEN RUNNERS",
+      "category": "M55",
+      "time": "00:53:05",
+      "status": "finished"
+    },
+    {
+      "position": 97,
+      "name": "Graham Barnes",
+      "club": "",
+      "category": "M70",
+      "time": "00:53:13",
+      "status": "finished"
+    },
+    {
+      "position": 98,
+      "name": "James Kendrick",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M",
+      "time": "00:53:19",
+      "status": "finished"
+    },
+    {
+      "position": 99,
+      "name": "Tom Smith",
+      "club": "VALLEY HILL RUNNERS",
+      "category": "M50",
+      "time": "00:53:22",
+      "status": "finished"
+    },
+    {
+      "position": 100,
+      "name": "Victoria Stott",
+      "club": "",
+      "category": "F40",
+      "time": "00:53:58",
+      "status": "finished"
+    },
+    {
+      "position": 101,
+      "name": "Lisa Costello",
+      "club": "BELLE VUE RACERS",
+      "category": "F45",
+      "time": "00:54:19",
+      "status": "finished"
+    },
+    {
+      "position": 102,
+      "name": "David Walker",
+      "club": "",
+      "category": "M60",
+      "time": "00:54:21",
+      "status": "finished"
+    },
+    {
+      "position": 103,
+      "name": "David Whitfield",
+      "club": "MACCLESFIELD HARRIERS & AC",
+      "category": "M55",
+      "time": "00:54:24",
+      "status": "finished"
+    },
+    {
+      "position": 104,
+      "name": "John Hare",
+      "club": "HYDE VILLAGE STRIDERS",
+      "category": "M40",
+      "time": "00:54:41",
+      "status": "finished"
+    },
+    {
+      "position": 105,
+      "name": "Alan Byrne",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M65",
+      "time": "00:54:45",
+      "status": "finished"
+    },
+    {
+      "position": 106,
+      "name": "Rachel Walton",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "F50",
+      "time": "00:54:47",
+      "status": "finished"
+    },
+    {
+      "position": 107,
+      "name": "Diane Clarke",
+      "club": "HYDE VILLAGE STRIDERS",
+      "category": "F60",
+      "time": "00:54:48",
+      "status": "finished"
+    },
+    {
+      "position": 108,
+      "name": "Deirdre McCarthy",
+      "club": "MANCHESTER TRI",
+      "category": "M45",
+      "time": "00:55:14",
+      "status": "finished"
+    },
+    {
+      "position": 109,
+      "name": "Tim Horrocks",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M60",
+      "time": "00:55:15",
+      "status": "finished"
+    },
+    {
+      "position": 110,
+      "name": "Matthew Paul Freeman Savory",
+      "club": "VEGAN RUNNERS UK",
+      "category": "M50",
+      "time": "00:55:28",
+      "status": "finished"
+    },
+    {
+      "position": 111,
+      "name": "Janine Higson",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "F55",
+      "time": "00:55:35",
+      "status": "finished"
+    },
+    {
+      "position": 112,
+      "name": "Kirsty Fisher",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "F45",
+      "time": "00:55:44",
+      "status": "finished"
+    },
+    {
+      "position": 113,
+      "name": "Rachel McCurrie",
+      "club": "",
+      "category": "F45",
+      "time": "00:55:47",
+      "status": "finished"
+    },
+    {
+      "position": 114,
+      "name": "Jonathan Atkinson",
+      "club": "DIDSBURY RUNNERS",
+      "category": "M55",
+      "time": "00:56:20",
+      "status": "finished"
+    },
+    {
+      "position": 115,
+      "name": "Christina Emerson",
+      "club": "HEALD GREEN RUNNERS",
+      "category": "F50",
+      "time": "00:56:52",
+      "status": "finished"
+    },
+    {
+      "position": 116,
+      "name": "Fay Nichols",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "F",
+      "time": "00:57:19",
+      "status": "finished"
+    },
+    {
+      "position": 117,
+      "name": "Annie Morton",
+      "club": "KILLAMARSH KESTRELS",
+      "category": "F40",
+      "time": "00:57:49",
+      "status": "finished"
+    },
+    {
+      "position": 118,
+      "name": "Alan Bocking",
+      "club": "CHESHIRE HILL RACERS",
+      "category": "M70",
+      "time": "00:57:52",
+      "status": "finished"
+    },
+    {
+      "position": 119,
+      "name": "Anne Marie Jones",
+      "club": "MACCLESFIELD HARRIERS & AC",
+      "category": "F70",
+      "time": "00:58:14",
+      "status": "finished"
+    },
+    {
+      "position": 120,
+      "name": "Alan Keane",
+      "club": "SADDLEWORTH RUNNERS CLUB",
+      "category": "M60",
+      "time": "00:58:41",
+      "status": "finished"
+    },
+    {
+      "position": 121,
+      "name": "Jill Scrivens",
+      "club": "PENISTONE FOOTPATH RUNNERS & ATHLETIC CLUB",
+      "category": "F55",
+      "time": "00:58:51",
+      "status": "finished"
+    },
+    {
+      "position": 122,
+      "name": "Jonathan Lilliot",
+      "club": "",
+      "category": "M60",
+      "time": "00:59:03",
+      "status": "finished"
+    },
+    {
+      "position": 123,
+      "name": "Nick Ham",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "M60",
+      "time": "00:59:18",
+      "status": "finished"
+    },
+    {
+      "position": 124,
+      "name": "Arron Jackson",
+      "club": "WORKSOP HARRIERS",
+      "category": "M55",
+      "time": "00:59:31",
+      "status": "finished"
+    },
+    {
+      "position": 125,
+      "name": "James Fairfield",
+      "club": "EAST CHESHIRE HARRIERS & TAMESIDE AC",
+      "category": "M55",
+      "time": "00:59:52",
+      "status": "finished"
+    },
+    {
+      "position": 126,
+      "name": "Robert Lilliot",
+      "club": "",
+      "category": "M",
+      "time": "01:00:03",
+      "status": "finished"
+    },
+    {
+      "position": 127,
+      "name": "Ian Wolfendale",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M65",
+      "time": "01:00:05",
+      "status": "finished"
+    },
+    {
+      "position": 128,
+      "name": "David Richards",
+      "club": "FORMULA ONE CIRCUIT CREW",
+      "category": "M65",
+      "time": "01:00:18",
+      "status": "finished"
+    },
+    {
+      "position": 129,
+      "name": "Andrew Horsfall",
+      "club": "HANDSWORTH ROADHOGS",
+      "category": "M40",
+      "time": "01:00:50",
+      "status": "finished"
+    },
+    {
+      "position": 130,
+      "name": "Clare Elliott",
+      "club": "",
+      "category": "F40",
+      "time": "01:01:10",
+      "status": "finished"
+    },
+    {
+      "position": 131,
+      "name": "David Meehan",
+      "club": "",
+      "category": "M40",
+      "time": "01:01:15",
+      "status": "finished"
+    },
+    {
+      "position": 132,
+      "name": "Robert McCurrie",
+      "club": "UIA",
+      "category": "M45",
+      "time": "01:01:18",
+      "status": "finished"
+    },
+    {
+      "position": 133,
+      "name": "Joanne Barrow",
+      "club": "",
+      "category": "F45",
+      "time": "01:01:45",
+      "status": "finished"
+    },
+    {
+      "position": 134,
+      "name": "Vicky Bunnage",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "F50",
+      "time": "01:02:08",
+      "status": "finished"
+    },
+    {
+      "position": 135,
+      "name": "Caroline Batty",
+      "club": "KINGSTONE RUNNERS BARNSLEY",
+      "category": "F50",
+      "time": "01:02:29",
+      "status": "finished"
+    },
+    {
+      "position": 136,
+      "name": "Natalie McManus",
+      "club": "HOLMFIRTH HARRIERS AC",
+      "category": "F",
+      "time": "01:02:39",
+      "status": "finished"
+    },
+    {
+      "position": 137,
+      "name": "Mick Fowler",
+      "club": "MATLOCK",
+      "category": "M70",
+      "time": "01:03:18",
+      "status": "finished"
+    },
+    {
+      "position": 138,
+      "name": "Keith Holmes",
+      "club": "DARK PEAK FELL RUNNERS",
+      "category": "M70",
+      "time": "01:03:51",
+      "status": "finished"
+    },
+    {
+      "position": 139,
+      "name": "Shirley Ralph",
+      "club": "BRAMHALL RUNNERS",
+      "category": "F50",
+      "time": "01:04:20",
+      "status": "finished"
+    },
+    {
+      "position": 140,
+      "name": "Paul Guerina",
+      "club": "SADDLEWORTH RUNNERS CLUB",
+      "category": "M55",
+      "time": "01:05:23",
+      "status": "finished"
+    },
+    {
+      "position": 141,
+      "name": "Bettina Houghton",
+      "club": "",
+      "category": "F55",
+      "time": "01:05:28",
+      "status": "finished"
+    },
+    {
+      "position": 142,
+      "name": "Jane Cheetham",
+      "club": "",
+      "category": "F55",
+      "time": "01:05:28",
+      "status": "finished"
+    },
+    {
+      "position": 143,
+      "name": "Julian Sacofsky",
+      "club": "LEVENSHULME RUNNERS",
+      "category": "M65",
+      "time": "01:05:40",
+      "status": "finished"
+    },
+    {
+      "position": 144,
+      "name": "Mark Ferguson",
+      "club": "UIA",
+      "category": "M40",
+      "time": "01:05:48",
+      "status": "finished"
+    },
+    {
+      "position": 145,
+      "name": "Chris Goulden",
+      "club": "",
+      "category": "M",
+      "time": "01:06:02",
+      "status": "finished"
+    },
+    {
+      "position": 146,
+      "name": "Ruby Goulden",
+      "club": "",
+      "category": "F",
+      "time": "01:06:03",
+      "status": "finished"
+    },
+    {
+      "position": 147,
+      "name": "Elaine Rose Fleuriot",
+      "club": "PENNINE FELL RUNNERS",
+      "category": "M60",
+      "time": "01:06:42",
+      "status": "finished"
+    },
+    {
+      "position": 148,
+      "name": "Annette Ireland",
+      "club": "",
+      "category": "F60",
+      "time": "01:07:29",
+      "status": "finished"
+    },
+    {
+      "position": 149,
+      "name": "Clare Higgins",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "F50",
+      "time": "01:07:31",
+      "status": "finished"
+    },
+    {
+      "position": 150,
+      "name": "Lindsey Appleby",
+      "club": "DERBY TRIATHLON CLUB",
+      "category": "F55",
+      "time": "01:07:39",
+      "status": "finished"
+    },
+    {
+      "position": 151,
+      "name": "Scott Russell",
+      "club": "DARK PEAK FELL RUNNERS",
+      "category": "M45",
+      "time": "01:08:07",
+      "status": "finished"
+    },
+    {
+      "position": 152,
+      "name": "Elaine White",
+      "club": "DENBY DALE ATHLETICS CLUB",
+      "category": "F55",
+      "time": "01:08:32",
+      "status": "finished"
+    },
+    {
+      "position": 153,
+      "name": "Julia Foy",
+      "club": "BELLE VUE RACERS",
+      "category": "F55",
+      "time": "01:08:48",
+      "status": "finished"
+    },
+    {
+      "position": 154,
+      "name": "Beryl Buckley",
+      "club": "GLOSSOPDALE HARRIERS",
+      "category": "F75",
+      "time": "01:09:27",
+      "status": "finished"
+    },
+    {
+      "position": 155,
+      "name": "Kerry Dickinson",
+      "club": "WORKSOP HARRIERS",
+      "category": "F50",
+      "time": "01:09:51",
+      "status": "finished"
+    },
+    {
+      "position": 156,
+      "name": "Sally Staveley",
+      "club": "WORKSOP HARRIERS",
+      "category": "F60",
+      "time": "01:10:40",
+      "status": "finished"
+    },
+    {
+      "position": 157,
+      "name": "Karen Charters",
+      "club": "BELLE VUE RACERS",
+      "category": "F50",
+      "time": "01:12:14",
+      "status": "finished"
+    },
+    {
+      "position": 158,
+      "name": "Mark Fearnley",
+      "club": "NORTHWICH RUNNING CLUB",
+      "category": "M60",
+      "time": "01:12:14",
+      "status": "finished"
+    },
+    {
+      "position": 159,
+      "name": "Frank Rogers",
+      "club": "BELLE VUE RACERS",
+      "category": "M50",
+      "time": "01:14:13",
+      "status": "finished"
+    },
+    {
+      "position": 160,
+      "name": "Robert Taylor",
+      "club": "STOCKPORT HARRIERS & AC",
+      "category": "M75",
+      "time": "01:39:37",
+      "status": "finished"
+    }
+  ]
+}

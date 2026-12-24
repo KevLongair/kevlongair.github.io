@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ultra on Kev Longair</title>
+		<link>https://www.kevlongair.com/racetypes/ultra/</link>
+		<description>Recent content in Ultra on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Sep 2026 07:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/racetypes/ultra/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>High Peak 40 2026</title>
+				<link>https://www.kevlongair.com/races/2026/high-peak-40/</link>
+				<pubDate>Sat, 19 Sep 2026 07:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2026/high-peak-40/</guid>
+				<description>Peak Performance</description>
+			</item>
+			<item>
+				<title>Saddleworth 15 Res&#39;s 2026</title>
+				<link>https://www.kevlongair.com/races/2026/saddleworth-15-res/</link>
+				<pubDate>Sat, 07 Mar 2026 08:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2026/saddleworth-15-res/</guid>
+				<description>Ultra Effort</description>
+			</item>
+	</channel>
+</rss>

@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Fri, 04 Jul 2025 18:15:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 25 Jul 2026 11:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/locations/greenfield/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Aldermans Ascent 2026</title>
+				<link>https://www.kevlongair.com/races/2026/aldermans-ascent/</link>
+				<pubDate>Sat, 25 Jul 2026 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2026/aldermans-ascent/</guid>
+				<description>Manning Up</description>
+			</item>
+			<item>
+				<title>Saddleworth 15 Res&#39;s 2026</title>
+				<link>https://www.kevlongair.com/races/2026/saddleworth-15-res/</link>
+				<pubDate>Sat, 07 Mar 2026 08:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2026/saddleworth-15-res/</guid>
+				<description>Ultra Effort</description>
+			</item>
 			<item>
 				<title>Aldermans Ascent 2025</title>
 				<link>https://www.kevlongair.com/races/2025/aldermans-ascent/</link>

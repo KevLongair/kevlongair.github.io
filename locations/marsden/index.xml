@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 03 Mar 2024 11:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 11 Jan 2026 08:30:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/locations/marsden/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Trigger 2026</title>
+				<link>https://www.kevlongair.com/races/2026/trigger/</link>
+				<pubDate>Sun, 11 Jan 2026 08:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2026/trigger/</guid>
+				<description>Trigger-ing</description>
+			</item>
 			<item>
 				<title>Ian Roberts Memorial 2024</title>
 				<link>https://www.kevlongair.com/races/2024/ian-roberts-memorial/</link>

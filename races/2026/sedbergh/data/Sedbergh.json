@@ -1,0 +1,610 @@
+{
+  "filename": "Sedbergh",
+  "title": "Sedbergh Hills",
+  "year": 2026,
+  "date": "2026-08-16",
+  "sourceUrl": "https://files.fellrunner.org.uk/results/e326f572-3baa-4743-a314-2206bbf81fda/files/sedbergh-hills-26-b.xlsx",
+  "sourceKind": "xlsx",
+  "results": [
+    {
+      "position": 1,
+      "name": "George Foster",
+      "club": "Keswick AC",
+      "category": "M40",
+      "time": "02:09:26",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Sam Holding",
+      "club": "Keswick AC",
+      "category": "M",
+      "time": "02:14:21",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Garry Greenhow",
+      "club": "Ambleside",
+      "category": "M40",
+      "time": "02:14:44",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Mark Lamb",
+      "club": "Keswick AC",
+      "category": "M",
+      "time": "02:16:05",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "Sam Gunning",
+      "club": "Cybi Striders",
+      "category": "MU23",
+      "time": "02:23:14",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Martin Howard",
+      "club": "Calder Valley",
+      "category": "M",
+      "time": "02:27:47",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Ed Newbould",
+      "club": "Helm Hill",
+      "category": "M",
+      "time": "02:28:21",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Oliver Dawson",
+      "club": "Northern Fells",
+      "category": "M",
+      "time": "02:30:55",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Mark Burley",
+      "club": "Macclesfield",
+      "category": "M",
+      "time": "02:31:29",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Sean Leckey",
+      "club": "Ambleside",
+      "category": "M",
+      "time": "02:36:04",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Tommy Holroyd",
+      "club": "Holmfirth",
+      "category": "M",
+      "time": "02:37:01",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Chris Webb",
+      "club": "Glossopdale",
+      "category": "M40",
+      "time": "02:37:57",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "Phil Mather",
+      "club": "Helm Hill",
+      "category": "M40",
+      "time": "02:38:22",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Jack Harris",
+      "club": "Pennine",
+      "category": "M",
+      "time": "02:44:23",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Charles Fletcher",
+      "club": "",
+      "category": "M",
+      "time": "02:46:01",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Jon Hopper",
+      "club": "Macclesfield",
+      "category": "M40",
+      "time": "02:46:33",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Paul Neild",
+      "club": "Bowland",
+      "category": "M50",
+      "time": "02:48:21",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Poppy Wardle",
+      "club": "Dark Peak",
+      "category": "F",
+      "time": "02:49:22",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Mark Walker",
+      "club": "Northern Fells",
+      "category": "M",
+      "time": "02:49:43",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Michael Rudd",
+      "club": "Northern Fells",
+      "category": "M50",
+      "time": "02:53:14",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Dan Haworth",
+      "club": "Matlock",
+      "category": "M",
+      "time": "02:53:42",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "James Scott-Farrington Horwich",
+      "club": "Horwich",
+      "category": "M",
+      "time": "02:54:38",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Ben Farrar",
+      "club": "",
+      "category": "M",
+      "time": "02:54:54",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Catriona MacDonald",
+      "club": "Morpeth",
+      "category": "F",
+      "time": "02:55:31",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "John Hunt",
+      "club": "Dark Peak",
+      "category": "M60",
+      "time": "02:55:41",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Ian Stewart",
+      "club": "Helm Hill",
+      "category": "M40",
+      "time": "02:57:35",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "James Stubbs",
+      "club": "Pennine",
+      "category": "M",
+      "time": "02:57:49",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Ian Thompson",
+      "club": "Helm Hill",
+      "category": "M40",
+      "time": "02:57:57",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Scott Baistow",
+      "club": "",
+      "category": "M",
+      "time": "02:58:59",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Craig Burrow",
+      "club": "Helm Hill",
+      "category": "M50",
+      "time": "03:02:31",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Richard Tunicliffe",
+      "club": "Pennine",
+      "category": "M40",
+      "time": "03:05:31",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Dave Nuttall",
+      "club": "Bowland",
+      "category": "M60",
+      "time": "03:06:38",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Dave Robson",
+      "club": "Ilkley",
+      "category": "M50",
+      "time": "03:07:40",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Tony Bolton",
+      "club": "Northern Fells",
+      "category": "M60",
+      "time": "03:07:55",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Daniel Jenkins",
+      "club": "Saltaire Striders",
+      "category": "M50",
+      "time": "03:08:40",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Mark Taylor",
+      "club": "Calder Valley",
+      "category": "M50",
+      "time": "03:09:46",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "Thomas Jackson",
+      "club": "Saltaire Striders",
+      "category": "M",
+      "time": "03:11:06",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "Mick Proctor",
+      "club": "Clayton",
+      "category": "M60",
+      "time": "03:16:56",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "John Singh",
+      "club": "Saltaire Striders",
+      "category": "M40",
+      "time": "03:18:05",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Tom Newberry",
+      "club": "Billinge",
+      "category": "M",
+      "time": "03:19:12",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Daniel Miller",
+      "club": "Billinge",
+      "category": "M",
+      "time": "03:19:14",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "Amy Boustead",
+      "club": "Helm Hill",
+      "category": "F40",
+      "time": "03:19:52",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "James Hall",
+      "club": "Pennine",
+      "category": "M40",
+      "time": "03:20:05",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "James McMurtry",
+      "club": "Ashbourne",
+      "category": "M60",
+      "time": "03:22:06",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "Annie Garside",
+      "club": "Holmfirth",
+      "category": "F",
+      "time": "03:22:38",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Will Lloyd",
+      "club": "Northumberland",
+      "category": "M",
+      "time": "03:25:43",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Digby Harris",
+      "club": "Pennine",
+      "category": "M50",
+      "time": "03:26:11",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "Tom Simpson",
+      "club": "",
+      "category": "M",
+      "time": "03:30:22",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Jean Powell",
+      "club": "Wharfedale",
+      "category": "F50",
+      "time": "03:30:29",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "Jim O’Hara",
+      "club": "Tattenhall",
+      "category": "M40",
+      "time": "03:30:38",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "Justina Berskyte",
+      "club": "Holcombe",
+      "category": "F",
+      "time": "03:30:44",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "03:31:17",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "Tom Sykes-Davis",
+      "club": "Settle",
+      "category": "M",
+      "time": "03:31:21",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Annette Haines",
+      "club": "",
+      "category": "F40",
+      "time": "03:33:46",
+      "status": "finished"
+    },
+    {
+      "position": 55,
+      "name": "John Miles",
+      "club": "Ambleside",
+      "category": "M50",
+      "time": "03:34:27",
+      "status": "finished"
+    },
+    {
+      "position": 56,
+      "name": "Peter Hampshire",
+      "club": "Pensby",
+      "category": "M50",
+      "time": "03:34:29",
+      "status": "finished"
+    },
+    {
+      "position": 57,
+      "name": "Pete Newham",
+      "club": "Wharfedale",
+      "category": "M50",
+      "time": "03:34:34",
+      "status": "finished"
+    },
+    {
+      "position": 58,
+      "name": "Sam Threadgill",
+      "club": "Todmorden",
+      "category": "M",
+      "time": "03:35:12",
+      "status": "finished"
+    },
+    {
+      "position": 59,
+      "name": "Graham Lewis",
+      "club": "Northern Fells",
+      "category": "M40",
+      "time": "03:42:58",
+      "status": "finished"
+    },
+    {
+      "position": 60,
+      "name": "Adam Malloy",
+      "club": "Northumberland",
+      "category": "M40",
+      "time": "03:43:05",
+      "status": "finished"
+    },
+    {
+      "position": 61,
+      "name": "Maxie Scheske",
+      "club": "Calder Valley",
+      "category": "F",
+      "time": "03:44:28",
+      "status": "finished"
+    },
+    {
+      "position": 62,
+      "name": "Stewart MacDonald",
+      "club": "Bingley",
+      "category": "M60",
+      "time": "03:45:54",
+      "status": "finished"
+    },
+    {
+      "position": 63,
+      "name": "Stuart Graham",
+      "club": "",
+      "category": "M50",
+      "time": "03:49:06",
+      "status": "finished"
+    },
+    {
+      "position": 64,
+      "name": "Toby Green",
+      "club": "",
+      "category": "M",
+      "time": "03:49:30",
+      "status": "finished"
+    },
+    {
+      "position": 65,
+      "name": "Mick Hoffe",
+      "club": "Helm Hill",
+      "category": "M70",
+      "time": "03:53:41",
+      "status": "finished"
+    },
+    {
+      "position": 66,
+      "name": "Keith Dunham",
+      "club": "Pensby",
+      "category": "M40",
+      "time": "03:58:04",
+      "status": "finished"
+    },
+    {
+      "position": 67,
+      "name": "Warren McNally",
+      "club": "Pensby",
+      "category": "M50",
+      "time": "03:58:06",
+      "status": "finished"
+    },
+    {
+      "position": 68,
+      "name": "Eddie Liles",
+      "club": "Northowram Puma",
+      "category": "MU23",
+      "time": "03:59:05",
+      "status": "finished"
+    },
+    {
+      "position": 69,
+      "name": "Paul Rowland",
+      "club": "Pennine",
+      "category": "M60",
+      "time": "04:09:21",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Eddie Lesniak",
+      "club": "Achille Ratti",
+      "category": "M70",
+      "time": "04:13:35",
+      "status": "finished"
+    },
+    {
+      "position": 71,
+      "name": "Mike Gillibrand",
+      "club": "Pennine",
+      "category": "M40",
+      "time": "04:14:47",
+      "status": "finished"
+    },
+    {
+      "position": 72,
+      "name": "Lewis Reeves",
+      "club": "",
+      "category": "M",
+      "time": "04:14:49",
+      "status": "finished"
+    },
+    {
+      "position": 73,
+      "name": "Ryan Plews",
+      "club": "",
+      "category": "M40",
+      "time": "04:21:44",
+      "status": "finished"
+    },
+    {
+      "position": 74,
+      "name": "Wendy Dodds",
+      "club": "Dallam",
+      "category": "F70",
+      "time": "04:23:40",
+      "status": "finished"
+    },
+    {
+      "position": 75,
+      "name": "Kezia Thomas",
+      "club": "Durham",
+      "category": "F",
+      "time": "04:28:09",
+      "status": "finished"
+    }
+  ]
+}

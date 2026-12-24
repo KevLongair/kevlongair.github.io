@@ -1,0 +1,466 @@
+{
+  "filename": "Saddleworth15Res",
+  "title": "Saddleworth 15 Reservoirs",
+  "year": 2026,
+  "date": "2026-03-07",
+  "sourceUrl": "https://www.ukresults.net/2026/sadd15res.html",
+  "sourceKind": "external",
+  "results": [
+    {
+      "position": 1,
+      "name": "Kevin Hoult",
+      "club": "Calder Valley Fell Runners",
+      "category": "M50",
+      "time": "06:19:43",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Maciej Chmura",
+      "club": "",
+      "category": "M",
+      "time": "06:28:17",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Andrew Barker",
+      "club": "Ashbourne Running Club",
+      "category": "M45",
+      "time": "06:48:46",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Curtis Firth",
+      "club": "Holmfirth Harriers AC",
+      "category": "M",
+      "time": "07:00:27",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "Adam Storer",
+      "club": "Unatached",
+      "category": "M50",
+      "time": "07:07:25",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Harry Michalas",
+      "club": "Pennine Fell Runners",
+      "category": "M",
+      "time": "07:43:25",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Oliver Rushton",
+      "club": "",
+      "category": "M40",
+      "time": "07:47:58",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "William White",
+      "club": "Levenshulme Runners",
+      "category": "M",
+      "time": "08:02:38",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "James Aird",
+      "club": "",
+      "category": "M45",
+      "time": "08:03:59",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Tino Oudesluijs",
+      "club": "Saddleworth Runners Club",
+      "category": "M",
+      "time": "08:13:43",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Rob Wilson-Knowles",
+      "club": "",
+      "category": "M",
+      "time": "08:13:48",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Grace Hunt",
+      "club": "",
+      "category": "F",
+      "time": "08:14:37",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "Ben Faulks",
+      "club": "Todmorden Harriers",
+      "category": "M45",
+      "time": "08:27:21",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "08:36:22",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Karen Nash",
+      "club": "",
+      "category": "F60",
+      "time": "08:36:35",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Ian Jones",
+      "club": "ERYRI Orienteering Club",
+      "category": "M55",
+      "time": "08:37:37",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Rachel Williams",
+      "club": "Northowram Pumas Running Club",
+      "category": "F40",
+      "time": "08:43:45",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Daniel Shorrock",
+      "club": "",
+      "category": "M",
+      "time": "08:46:24",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Arron Jackson",
+      "club": "Worksop Harriers",
+      "category": "M55",
+      "time": "08:47:12",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Dan Smith",
+      "club": "",
+      "category": "M",
+      "time": "08:48:27",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Johnnie Watson",
+      "club": "Calder Valley Fell Runners",
+      "category": "M50",
+      "time": "08:53:48",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Dave Browning",
+      "club": "",
+      "category": "M40",
+      "time": "08:58:47",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Lynn Murphy",
+      "club": "Haworth Social Runners",
+      "category": "F55",
+      "time": "09:01:04",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Sue Straw",
+      "club": "",
+      "category": "F55",
+      "time": "09:01:17",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Richard Ward",
+      "club": "",
+      "category": "M55",
+      "time": "09:20:11",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Tony Harris",
+      "club": "",
+      "category": "M55",
+      "time": "09:20:17",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Clare Farrell",
+      "club": "Delamere Spartans",
+      "category": "F45",
+      "time": "09:20:22",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Will Magee",
+      "club": "Warrington Road Runners",
+      "category": "M45",
+      "time": "09:20:39",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Rebecca Till",
+      "club": "Macclesfield Harriers & AC",
+      "category": "F50",
+      "time": "09:21:31",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Gary Rogerson",
+      "club": "Macclesfield Harriers & AC",
+      "category": "M50",
+      "time": "09:21:44",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Ben Stansfield",
+      "club": "Forth Valley Orienteers",
+      "category": "M55",
+      "time": "09:39:06",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Pat Bartlett",
+      "club": "Interlopers",
+      "category": "M55",
+      "time": "09:39:09",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Justin Faulds",
+      "club": "",
+      "category": "M50",
+      "time": "09:41:31",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Josie Rothera",
+      "club": "",
+      "category": "F45",
+      "time": "09:49:08",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Tim Fox",
+      "club": "",
+      "category": "M55",
+      "time": "10:05:09",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Paul Hunt",
+      "club": "Goyt Valley Striders",
+      "category": "M60",
+      "time": "10:26:20",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "Ashleigh Crosby",
+      "club": "Calder Valley Fell Runners",
+      "category": "M",
+      "time": "10:39:46",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "Isabelle Lemasson",
+      "club": "",
+      "category": "F40",
+      "time": "10:57:12",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "Eszter Adam",
+      "club": "",
+      "category": "F",
+      "time": "10:59:46",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Jake Senogles",
+      "club": "",
+      "category": "M",
+      "time": "11:02:25",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Garry Jones",
+      "club": "",
+      "category": "M60",
+      "time": "11:02:42",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "Alex Jones",
+      "club": "",
+      "category": "M",
+      "time": "11:02:46",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "Vicky Hogg",
+      "club": "Thorne Twilight Trotters",
+      "category": "F",
+      "time": "11:09:22",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "Lorrel Staton",
+      "club": "Lonely Goat RC",
+      "category": "F40",
+      "time": "11:09:37",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "Gary Lang",
+      "club": "Thorne Twilight Trotters",
+      "category": "M50",
+      "time": "11:09:40",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Simon Gregory",
+      "club": "Handsworth Roadhogs",
+      "category": "M50",
+      "time": "11:47:18",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Mark Caffery",
+      "club": "",
+      "category": "M55",
+      "time": "11:47:21",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "Victor Ridding",
+      "club": "Levenshulme Runners",
+      "category": "M65",
+      "time": "12:08:20",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Alastair Fensome",
+      "club": "Levenshulme Runners",
+      "category": "M",
+      "time": "12:08:39",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "Netty Watson",
+      "club": "Levenshulme Runners",
+      "category": "F55",
+      "time": "12:08:48",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "Lee Martin",
+      "club": "Levenshulme Runners",
+      "category": "M45",
+      "time": "12:09:10",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "Laurie Sage",
+      "club": "Levenshulme Runners",
+      "category": "M45",
+      "time": "12:17:28",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "Craig Taylor",
+      "club": "",
+      "category": "M50",
+      "time": "12:17:53",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Sandra Eaton",
+      "club": "LDWA",
+      "category": "F55",
+      "time": "08:16:06",
+      "status": "finished"
+    },
+    {
+      "position": null,
+      "name": "Chris Frontczak",
+      "club": "Slaithwaite Striders",
+      "category": "M",
+      "time": null,
+      "status": "dnf"
+    },
+    {
+      "position": null,
+      "name": "Ian Williams",
+      "club": "",
+      "category": "M55",
+      "time": null,
+      "status": "dnf"
+    },
+    {
+      "position": null,
+      "name": "Sean Merryweather",
+      "club": "Scott Running",
+      "category": "M",
+      "time": null,
+      "status": "dnf"
+    }
+  ]
+}

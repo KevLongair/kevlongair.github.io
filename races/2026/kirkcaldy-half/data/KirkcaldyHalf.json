@@ -1,0 +1,4674 @@
+{
+  "filename": "KirkcaldyHalf",
+  "title": "Kirkcaldy Parks Half Marathon 2026",
+  "year": 2026,
+  "date": "2026-08-30",
+  "sourceUrl": "https://results.perfecttimingscotland.co.uk/results.aspx?CId=20065&RId=9128&EId=1&dt=0",
+  "sourceKind": "external",
+  "results": [
+    {
+      "position": 1,
+      "name": "Jamie LESSELS",
+      "club": "",
+      "category": "M",
+      "time": "01:12:56",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Mark MCGUIRE",
+      "club": "",
+      "category": "M",
+      "time": "01:13:59",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Luke MCNEIL",
+      "club": "",
+      "category": "M",
+      "time": "01:15:38",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Yulian VASILEV",
+      "club": "",
+      "category": "M",
+      "time": "01:17:37",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "Marcas MACFARLANE",
+      "club": "",
+      "category": "MU18",
+      "time": "01:19:54",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Blane FERRIS",
+      "club": "",
+      "category": "M",
+      "time": "01:20:23",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Simon ANETTS",
+      "club": "",
+      "category": "M",
+      "time": "01:21:32",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Dale CUNNINGHAM",
+      "club": "",
+      "category": "M40",
+      "time": "01:21:38",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Bruce MYLES",
+      "club": "",
+      "category": "M50",
+      "time": "01:22:35",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Ali TWEEDIE",
+      "club": "",
+      "category": "M",
+      "time": "01:22:38",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Richard MCCLELLAND",
+      "club": "",
+      "category": "M",
+      "time": "01:22:39",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Stuart HALLEY",
+      "club": "",
+      "category": "M40",
+      "time": "01:22:56",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "Liam FOTHERINGHAM",
+      "club": "",
+      "category": "M",
+      "time": "01:23:04",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Graeme MCDOWALL",
+      "club": "",
+      "category": "M50",
+      "time": "01:23:09",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Reece BROWN",
+      "club": "",
+      "category": "M",
+      "time": "01:24:17",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "James DIAS",
+      "club": "",
+      "category": "M40",
+      "time": "01:24:40",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Scott ROWAND",
+      "club": "",
+      "category": "M",
+      "time": "01:25:07",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Kevin WALLACE",
+      "club": "",
+      "category": "M40",
+      "time": "01:25:37",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "John MURRAY",
+      "club": "",
+      "category": "M50",
+      "time": "01:26:26",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Jamie GREIG",
+      "club": "",
+      "category": "M",
+      "time": "01:26:47",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Ryan GRAY",
+      "club": "",
+      "category": "M",
+      "time": "01:26:48",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Mark MCLEAN",
+      "club": "",
+      "category": "M50",
+      "time": "01:27:06",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Stephen MCQUISTIN",
+      "club": "",
+      "category": "M",
+      "time": "01:27:08",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Graeme SYME",
+      "club": "",
+      "category": "M40",
+      "time": "01:27:20",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Kristin LOWNIE",
+      "club": "",
+      "category": "F40",
+      "time": "01:27:25",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Darryll SPITTAL",
+      "club": "",
+      "category": "M",
+      "time": "01:28:15",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Ryan HUNTER",
+      "club": "",
+      "category": "M",
+      "time": "01:28:21",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "David GRIFFIN",
+      "club": "",
+      "category": "M40",
+      "time": "01:28:40",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Tim KINNAIRD",
+      "club": "",
+      "category": "M40",
+      "time": "01:28:45",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "James HALL",
+      "club": "",
+      "category": "M",
+      "time": "01:28:50",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Calum FOSTER",
+      "club": "",
+      "category": "M",
+      "time": "01:28:52",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Janet DICKSON",
+      "club": "",
+      "category": "F50",
+      "time": "01:29:02",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Max ROBERTSON",
+      "club": "",
+      "category": "M",
+      "time": "01:29:17",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Greg STEWART",
+      "club": "",
+      "category": "M",
+      "time": "01:30:20",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Ryan DUNNING",
+      "club": "",
+      "category": "M40",
+      "time": "01:30:29",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Kev LONGAIR",
+      "club": "",
+      "category": "M40",
+      "time": "01:30:37",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "Kenny EWAN",
+      "club": "",
+      "category": "M50",
+      "time": "01:30:38",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "John MCINTYRE",
+      "club": "",
+      "category": "M",
+      "time": "01:30:51",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "Adam BEATON",
+      "club": "",
+      "category": "M",
+      "time": "01:31:21",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Stuart MARTIN",
+      "club": "",
+      "category": "M60",
+      "time": "01:31:26",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Elliot FORD",
+      "club": "",
+      "category": "M",
+      "time": "01:31:51",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "Callum DANIELS",
+      "club": "",
+      "category": "M",
+      "time": "01:32:25",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "Lesley TAYLOR",
+      "club": "",
+      "category": "F40",
+      "time": "01:32:22",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "Jamie MCFARLANE",
+      "club": "",
+      "category": "M",
+      "time": "01:32:29",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "Andrew FAIRCLOUGH-EDWARDS",
+      "club": "",
+      "category": "M50",
+      "time": "01:32:39",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Rafal WOJCIK",
+      "club": "",
+      "category": "M",
+      "time": "01:32:45",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Gareth PIGGOT",
+      "club": "",
+      "category": "M40",
+      "time": "01:32:53",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "Scott SIMPSON",
+      "club": "",
+      "category": "M",
+      "time": "01:33:02",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Gordon CHISHOLM",
+      "club": "",
+      "category": "M50",
+      "time": "01:33:13",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "Graeme RAMSHAW",
+      "club": "",
+      "category": "M40",
+      "time": "01:33:12",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "Lee WILSON",
+      "club": "",
+      "category": "M",
+      "time": "01:33:15",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "Kamil MILEJ",
+      "club": "",
+      "category": "M",
+      "time": "01:33:31",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "Simon JEYNES",
+      "club": "",
+      "category": "M40",
+      "time": "01:33:47",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Alan DAVIE",
+      "club": "",
+      "category": "M40",
+      "time": "01:33:50",
+      "status": "finished"
+    },
+    {
+      "position": 55,
+      "name": "Connor FERGUSON",
+      "club": "",
+      "category": "M",
+      "time": "01:33:55",
+      "status": "finished"
+    },
+    {
+      "position": 56,
+      "name": "Scott CHRISTIE",
+      "club": "",
+      "category": "M40",
+      "time": "01:34:43",
+      "status": "finished"
+    },
+    {
+      "position": 57,
+      "name": "Sam MARRS",
+      "club": "",
+      "category": "M40",
+      "time": "01:35:00",
+      "status": "finished"
+    },
+    {
+      "position": 58,
+      "name": "Euan FENTON",
+      "club": "",
+      "category": "M",
+      "time": "01:35:10",
+      "status": "finished"
+    },
+    {
+      "position": 59,
+      "name": "Ben CURTIS",
+      "club": "",
+      "category": "M",
+      "time": "01:35:11",
+      "status": "finished"
+    },
+    {
+      "position": 60,
+      "name": "Alisdair MARSHALL",
+      "club": "",
+      "category": "M",
+      "time": "01:35:14",
+      "status": "finished"
+    },
+    {
+      "position": 61,
+      "name": "Robert MOSLEY",
+      "club": "",
+      "category": "M40",
+      "time": "01:35:24",
+      "status": "finished"
+    },
+    {
+      "position": 62,
+      "name": "Gary WHITTON",
+      "club": "",
+      "category": "M50",
+      "time": "01:35:31",
+      "status": "finished"
+    },
+    {
+      "position": 63,
+      "name": "Stuart TITE",
+      "club": "",
+      "category": "M40",
+      "time": "01:35:39",
+      "status": "finished"
+    },
+    {
+      "position": 64,
+      "name": "Scott MACDONALD",
+      "club": "",
+      "category": "M",
+      "time": "01:35:46",
+      "status": "finished"
+    },
+    {
+      "position": 65,
+      "name": "Tom HUGHES",
+      "club": "",
+      "category": "M40",
+      "time": "01:35:36",
+      "status": "finished"
+    },
+    {
+      "position": 66,
+      "name": "Stephen BAIRD",
+      "club": "",
+      "category": "M50",
+      "time": "01:35:48",
+      "status": "finished"
+    },
+    {
+      "position": 67,
+      "name": "Anthony MILLS",
+      "club": "",
+      "category": "M40",
+      "time": "01:36:04",
+      "status": "finished"
+    },
+    {
+      "position": 68,
+      "name": "Kirsten ALEXANDER",
+      "club": "",
+      "category": "F",
+      "time": "01:36:12",
+      "status": "finished"
+    },
+    {
+      "position": 69,
+      "name": "Chris CAMPBELL",
+      "club": "",
+      "category": "M50",
+      "time": "01:36:37",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Nathan CAMPBELL",
+      "club": "",
+      "category": "MU18",
+      "time": "01:36:32",
+      "status": "finished"
+    },
+    {
+      "position": 71,
+      "name": "Alan RIGBY",
+      "club": "",
+      "category": "M50",
+      "time": "01:36:42",
+      "status": "finished"
+    },
+    {
+      "position": 72,
+      "name": "Conor MCPHEE",
+      "club": "",
+      "category": "M",
+      "time": "01:36:52",
+      "status": "finished"
+    },
+    {
+      "position": 73,
+      "name": "Nadeem ALI",
+      "club": "",
+      "category": "M",
+      "time": "01:36:29",
+      "status": "finished"
+    },
+    {
+      "position": 74,
+      "name": "Mark MORRIS",
+      "club": "",
+      "category": "M",
+      "time": "01:36:31",
+      "status": "finished"
+    },
+    {
+      "position": 75,
+      "name": "Callum MILLS",
+      "club": "",
+      "category": "MU18",
+      "time": "01:36:47",
+      "status": "finished"
+    },
+    {
+      "position": 76,
+      "name": "Douglas LOCKHART",
+      "club": "",
+      "category": "M50",
+      "time": "01:36:59",
+      "status": "finished"
+    },
+    {
+      "position": 77,
+      "name": "Michael SIMPSON",
+      "club": "",
+      "category": "M40",
+      "time": "01:37:16",
+      "status": "finished"
+    },
+    {
+      "position": 78,
+      "name": "Gordon RAE",
+      "club": "",
+      "category": "M50",
+      "time": "01:37:26",
+      "status": "finished"
+    },
+    {
+      "position": 79,
+      "name": "Niall MACIVER",
+      "club": "",
+      "category": "M40",
+      "time": "01:37:37",
+      "status": "finished"
+    },
+    {
+      "position": 80,
+      "name": "Ben LAING",
+      "club": "",
+      "category": "M",
+      "time": "01:37:49",
+      "status": "finished"
+    },
+    {
+      "position": 81,
+      "name": "Kieran WYLIE",
+      "club": "",
+      "category": "M",
+      "time": "01:37:02",
+      "status": "finished"
+    },
+    {
+      "position": 82,
+      "name": "Matthew PAUL",
+      "club": "",
+      "category": "M",
+      "time": "01:38:02",
+      "status": "finished"
+    },
+    {
+      "position": 83,
+      "name": "Andy RITCHIE",
+      "club": "",
+      "category": "M",
+      "time": "01:37:42",
+      "status": "finished"
+    },
+    {
+      "position": 84,
+      "name": "Brian GALLETLY",
+      "club": "",
+      "category": "M60",
+      "time": "01:37:48",
+      "status": "finished"
+    },
+    {
+      "position": 85,
+      "name": "Jack WILSON",
+      "club": "",
+      "category": "M",
+      "time": "01:37:59",
+      "status": "finished"
+    },
+    {
+      "position": 86,
+      "name": "Jordan LOGAN",
+      "club": "",
+      "category": "M",
+      "time": "01:38:06",
+      "status": "finished"
+    },
+    {
+      "position": 87,
+      "name": "Hilary LALANDE",
+      "club": "",
+      "category": "F40",
+      "time": "01:38:13",
+      "status": "finished"
+    },
+    {
+      "position": 88,
+      "name": "Jack ROSS",
+      "club": "",
+      "category": "M",
+      "time": "01:38:20",
+      "status": "finished"
+    },
+    {
+      "position": 89,
+      "name": "Lukasz CWIKLEWSKI",
+      "club": "",
+      "category": "M40",
+      "time": "01:38:27",
+      "status": "finished"
+    },
+    {
+      "position": 90,
+      "name": "Thomas URQUHART",
+      "club": "",
+      "category": "MU18",
+      "time": "01:38:30",
+      "status": "finished"
+    },
+    {
+      "position": 91,
+      "name": "Iain MCGOWAN",
+      "club": "",
+      "category": "M50",
+      "time": "01:38:51",
+      "status": "finished"
+    },
+    {
+      "position": 92,
+      "name": "Julian LUXFORD",
+      "club": "",
+      "category": "M50",
+      "time": "01:38:54",
+      "status": "finished"
+    },
+    {
+      "position": 93,
+      "name": "David BRUCE",
+      "club": "",
+      "category": "M40",
+      "time": "01:39:03",
+      "status": "finished"
+    },
+    {
+      "position": 94,
+      "name": "David MALAKOTY",
+      "club": "",
+      "category": "M40",
+      "time": "01:38:45",
+      "status": "finished"
+    },
+    {
+      "position": 95,
+      "name": "Joshua WOOLNER",
+      "club": "",
+      "category": "M",
+      "time": "01:39:07",
+      "status": "finished"
+    },
+    {
+      "position": 96,
+      "name": "Sarah PATERSON",
+      "club": "",
+      "category": "F40",
+      "time": "01:39:08",
+      "status": "finished"
+    },
+    {
+      "position": 97,
+      "name": "Andrew LETHAM",
+      "club": "",
+      "category": "M",
+      "time": "01:39:09",
+      "status": "finished"
+    },
+    {
+      "position": 98,
+      "name": "Euan MONCRIEFF",
+      "club": "",
+      "category": "M",
+      "time": "01:39:10",
+      "status": "finished"
+    },
+    {
+      "position": 99,
+      "name": "Scott MURRAY",
+      "club": "",
+      "category": "M",
+      "time": "01:39:23",
+      "status": "finished"
+    },
+    {
+      "position": 100,
+      "name": "Sean BROWN",
+      "club": "",
+      "category": "M40",
+      "time": "01:39:22",
+      "status": "finished"
+    },
+    {
+      "position": 101,
+      "name": "Ashar SALIM",
+      "club": "",
+      "category": "M40",
+      "time": "01:39:28",
+      "status": "finished"
+    },
+    {
+      "position": 102,
+      "name": "Darren MAY",
+      "club": "",
+      "category": "M50",
+      "time": "01:39:12",
+      "status": "finished"
+    },
+    {
+      "position": 103,
+      "name": "Darrell DODD",
+      "club": "",
+      "category": "M",
+      "time": "01:38:30",
+      "status": "finished"
+    },
+    {
+      "position": 104,
+      "name": "Jon HOLGUIN",
+      "club": "",
+      "category": "M40",
+      "time": "01:39:14",
+      "status": "finished"
+    },
+    {
+      "position": 105,
+      "name": "Jamie MOFFATT",
+      "club": "",
+      "category": "M",
+      "time": "01:39:53",
+      "status": "finished"
+    },
+    {
+      "position": 106,
+      "name": "Alexa HUGHES",
+      "club": "",
+      "category": "F50",
+      "time": "01:40:04",
+      "status": "finished"
+    },
+    {
+      "position": 107,
+      "name": "Paul HARKINS",
+      "club": "",
+      "category": "M50",
+      "time": "01:40:19",
+      "status": "finished"
+    },
+    {
+      "position": 108,
+      "name": "Kirstie COLQUHOUN",
+      "club": "",
+      "category": "F",
+      "time": "01:39:59",
+      "status": "finished"
+    },
+    {
+      "position": 109,
+      "name": "Edward LINDSAY",
+      "club": "",
+      "category": "MU18",
+      "time": "01:40:11",
+      "status": "finished"
+    },
+    {
+      "position": 110,
+      "name": "Jimmy ROBERTSON",
+      "club": "",
+      "category": "M50",
+      "time": "01:40:22",
+      "status": "finished"
+    },
+    {
+      "position": 111,
+      "name": "Aiden MCDOWALL",
+      "club": "",
+      "category": "M",
+      "time": "01:40:08",
+      "status": "finished"
+    },
+    {
+      "position": 112,
+      "name": "Rhianna TWEEDIE",
+      "club": "",
+      "category": "F",
+      "time": "01:40:27",
+      "status": "finished"
+    },
+    {
+      "position": 113,
+      "name": "Eileen COOPER",
+      "club": "",
+      "category": "F50",
+      "time": "01:40:27",
+      "status": "finished"
+    },
+    {
+      "position": 114,
+      "name": "Paul LEISHMAN",
+      "club": "",
+      "category": "M50",
+      "time": "01:40:33",
+      "status": "finished"
+    },
+    {
+      "position": 115,
+      "name": "Alison SUTHERLAND",
+      "club": "",
+      "category": "F40",
+      "time": "01:40:30",
+      "status": "finished"
+    },
+    {
+      "position": 116,
+      "name": "Emily MORRISON",
+      "club": "",
+      "category": "F",
+      "time": "01:40:29",
+      "status": "finished"
+    },
+    {
+      "position": 117,
+      "name": "Rae CAPTIEUX",
+      "club": "",
+      "category": "F40",
+      "time": "01:40:29",
+      "status": "finished"
+    },
+    {
+      "position": 118,
+      "name": "Arman BUTA",
+      "club": "",
+      "category": "M",
+      "time": "01:40:40",
+      "status": "finished"
+    },
+    {
+      "position": 119,
+      "name": "Gordon CRAIG",
+      "club": "",
+      "category": "M60",
+      "time": "01:40:10",
+      "status": "finished"
+    },
+    {
+      "position": 120,
+      "name": "Kieran SYMONS",
+      "club": "",
+      "category": "M40",
+      "time": "01:40:51",
+      "status": "finished"
+    },
+    {
+      "position": 121,
+      "name": "Jordan FORRESTER",
+      "club": "",
+      "category": "M",
+      "time": "01:40:56",
+      "status": "finished"
+    },
+    {
+      "position": 122,
+      "name": "Ross CAFFERKEY",
+      "club": "",
+      "category": "M",
+      "time": "01:40:28",
+      "status": "finished"
+    },
+    {
+      "position": 123,
+      "name": "Graeme MUNN",
+      "club": "",
+      "category": "M",
+      "time": "01:41:20",
+      "status": "finished"
+    },
+    {
+      "position": 124,
+      "name": "Eoghan MAGUIRE",
+      "club": "",
+      "category": "M40",
+      "time": "01:41:29",
+      "status": "finished"
+    },
+    {
+      "position": 125,
+      "name": "Mark MCDONALD",
+      "club": "",
+      "category": "M40",
+      "time": "01:41:41",
+      "status": "finished"
+    },
+    {
+      "position": 126,
+      "name": "Joseph GRADY",
+      "club": "",
+      "category": "M40",
+      "time": "01:41:51",
+      "status": "finished"
+    },
+    {
+      "position": 127,
+      "name": "Lyndsey FRASER",
+      "club": "",
+      "category": "F40",
+      "time": "01:42:03",
+      "status": "finished"
+    },
+    {
+      "position": 128,
+      "name": "Brian CHALMERS",
+      "club": "",
+      "category": "M",
+      "time": "01:42:16",
+      "status": "finished"
+    },
+    {
+      "position": 129,
+      "name": "Kev SAUNDERS",
+      "club": "",
+      "category": "M40",
+      "time": "01:42:06",
+      "status": "finished"
+    },
+    {
+      "position": 130,
+      "name": "Mark MCINULTY",
+      "club": "",
+      "category": "M",
+      "time": "01:42:28",
+      "status": "finished"
+    },
+    {
+      "position": 131,
+      "name": "Colin MACKAY",
+      "club": "",
+      "category": "M40",
+      "time": "01:42:26",
+      "status": "finished"
+    },
+    {
+      "position": 132,
+      "name": "Sam ELLIS",
+      "club": "",
+      "category": "M",
+      "time": "01:41:56",
+      "status": "finished"
+    },
+    {
+      "position": 133,
+      "name": "Kenny INGRAM",
+      "club": "",
+      "category": "M40",
+      "time": "01:42:57",
+      "status": "finished"
+    },
+    {
+      "position": 134,
+      "name": "Grant JAMIESON",
+      "club": "",
+      "category": "M",
+      "time": "01:42:55",
+      "status": "finished"
+    },
+    {
+      "position": 135,
+      "name": "Tony CHALMERS",
+      "club": "",
+      "category": "M40",
+      "time": "01:43:16",
+      "status": "finished"
+    },
+    {
+      "position": 136,
+      "name": "Lea SCHIAVONE",
+      "club": "",
+      "category": "M",
+      "time": "01:43:03",
+      "status": "finished"
+    },
+    {
+      "position": 137,
+      "name": "Jon WILL",
+      "club": "",
+      "category": "M",
+      "time": "01:43:22",
+      "status": "finished"
+    },
+    {
+      "position": 138,
+      "name": "Thomas DEWAR",
+      "club": "",
+      "category": "M50",
+      "time": "01:43:05",
+      "status": "finished"
+    },
+    {
+      "position": 139,
+      "name": "William GRAY",
+      "club": "",
+      "category": "M40",
+      "time": "01:43:15",
+      "status": "finished"
+    },
+    {
+      "position": 140,
+      "name": "James FOTHERINGHAM",
+      "club": "",
+      "category": "M60",
+      "time": "01:43:25",
+      "status": "finished"
+    },
+    {
+      "position": 141,
+      "name": "James CLARK",
+      "club": "",
+      "category": "M50",
+      "time": "01:43:36",
+      "status": "finished"
+    },
+    {
+      "position": 142,
+      "name": "Chris DEWAR",
+      "club": "",
+      "category": "M40",
+      "time": "01:43:45",
+      "status": "finished"
+    },
+    {
+      "position": 143,
+      "name": "John COTTON",
+      "club": "",
+      "category": "M",
+      "time": "01:44:02",
+      "status": "finished"
+    },
+    {
+      "position": 144,
+      "name": "Lewis BARN",
+      "club": "",
+      "category": "M",
+      "time": "01:43:59",
+      "status": "finished"
+    },
+    {
+      "position": 145,
+      "name": "Peter COURTNEY",
+      "club": "",
+      "category": "M40",
+      "time": "01:43:52",
+      "status": "finished"
+    },
+    {
+      "position": 146,
+      "name": "Callum DUNN",
+      "club": "",
+      "category": "M",
+      "time": "01:43:58",
+      "status": "finished"
+    },
+    {
+      "position": 147,
+      "name": "Reece COMBE",
+      "club": "",
+      "category": "M",
+      "time": "01:43:59",
+      "status": "finished"
+    },
+    {
+      "position": 148,
+      "name": "Tomasz LEBIEST",
+      "club": "",
+      "category": "M40",
+      "time": "01:44:19",
+      "status": "finished"
+    },
+    {
+      "position": 149,
+      "name": "Kristian CAMPBELL",
+      "club": "",
+      "category": "M40",
+      "time": "01:44:37",
+      "status": "finished"
+    },
+    {
+      "position": 150,
+      "name": "Colin SCOTT",
+      "club": "",
+      "category": "M40",
+      "time": "01:44:39",
+      "status": "finished"
+    },
+    {
+      "position": 151,
+      "name": "Peter DONNELLY",
+      "club": "",
+      "category": "M50",
+      "time": "01:44:00",
+      "status": "finished"
+    },
+    {
+      "position": 152,
+      "name": "Cody MACKIE",
+      "club": "",
+      "category": "M",
+      "time": "01:44:45",
+      "status": "finished"
+    },
+    {
+      "position": 153,
+      "name": "Sebastiaan BROMMERSMA",
+      "club": "",
+      "category": "M40",
+      "time": "01:44:32",
+      "status": "finished"
+    },
+    {
+      "position": 154,
+      "name": "Ricky MOIR",
+      "club": "",
+      "category": "M",
+      "time": "01:44:45",
+      "status": "finished"
+    },
+    {
+      "position": 155,
+      "name": "George MACLEOD",
+      "club": "",
+      "category": "M40",
+      "time": "01:45:04",
+      "status": "finished"
+    },
+    {
+      "position": 156,
+      "name": "Conor SCHIAVONE",
+      "club": "",
+      "category": "M",
+      "time": "01:45:13",
+      "status": "finished"
+    },
+    {
+      "position": 157,
+      "name": "Jamie BETHUNE",
+      "club": "",
+      "category": "M",
+      "time": "01:44:52",
+      "status": "finished"
+    },
+    {
+      "position": 158,
+      "name": "Claire GILCHRIST",
+      "club": "",
+      "category": "F60",
+      "time": "01:45:18",
+      "status": "finished"
+    },
+    {
+      "position": 159,
+      "name": "Andrew FINLAYSON",
+      "club": "",
+      "category": "M",
+      "time": "01:45:10",
+      "status": "finished"
+    },
+    {
+      "position": 160,
+      "name": "Laura MUIR",
+      "club": "",
+      "category": "F40",
+      "time": "01:45:36",
+      "status": "finished"
+    },
+    {
+      "position": 161,
+      "name": "Andy LAFFERTY",
+      "club": "",
+      "category": "M60",
+      "time": "01:45:47",
+      "status": "finished"
+    },
+    {
+      "position": 162,
+      "name": "Ryan CLARK",
+      "club": "",
+      "category": "M",
+      "time": "01:45:19",
+      "status": "finished"
+    },
+    {
+      "position": 163,
+      "name": "David PATERSON",
+      "club": "",
+      "category": "M",
+      "time": "01:45:20",
+      "status": "finished"
+    },
+    {
+      "position": 164,
+      "name": "Jack YOUNG",
+      "club": "",
+      "category": "M",
+      "time": "01:45:25",
+      "status": "finished"
+    },
+    {
+      "position": 165,
+      "name": "Craig STEVENSON",
+      "club": "",
+      "category": "M50",
+      "time": "01:45:59",
+      "status": "finished"
+    },
+    {
+      "position": 166,
+      "name": "Leanne REID",
+      "club": "",
+      "category": "F40",
+      "time": "01:46:05",
+      "status": "finished"
+    },
+    {
+      "position": 167,
+      "name": "Euan STEWART",
+      "club": "",
+      "category": "M",
+      "time": "01:46:19",
+      "status": "finished"
+    },
+    {
+      "position": 168,
+      "name": "Barry WEST",
+      "club": "",
+      "category": "M40",
+      "time": "01:46:30",
+      "status": "finished"
+    },
+    {
+      "position": 169,
+      "name": "Sheena PEAT",
+      "club": "",
+      "category": "F",
+      "time": "01:46:27",
+      "status": "finished"
+    },
+    {
+      "position": 170,
+      "name": "Daniel JOHNSTON",
+      "club": "",
+      "category": "M",
+      "time": "01:46:40",
+      "status": "finished"
+    },
+    {
+      "position": 171,
+      "name": "Jack HONEYMAN",
+      "club": "",
+      "category": "M",
+      "time": "01:46:44",
+      "status": "finished"
+    },
+    {
+      "position": 172,
+      "name": "Louise HENDERSON",
+      "club": "",
+      "category": "F40",
+      "time": "01:47:05",
+      "status": "finished"
+    },
+    {
+      "position": 173,
+      "name": "Tam MAYES",
+      "club": "",
+      "category": "M50",
+      "time": "01:46:42",
+      "status": "finished"
+    },
+    {
+      "position": 174,
+      "name": "Lee MCCAIG",
+      "club": "",
+      "category": "M",
+      "time": "01:47:00",
+      "status": "finished"
+    },
+    {
+      "position": 175,
+      "name": "Oscar LINDSAY",
+      "club": "",
+      "category": "MU18",
+      "time": "01:47:01",
+      "status": "finished"
+    },
+    {
+      "position": 176,
+      "name": "David LINDSAY",
+      "club": "",
+      "category": "M40",
+      "time": "01:47:02",
+      "status": "finished"
+    },
+    {
+      "position": 177,
+      "name": "Ailsa DOIG",
+      "club": "",
+      "category": "F",
+      "time": "01:46:34",
+      "status": "finished"
+    },
+    {
+      "position": 178,
+      "name": "Angela MCBRIDE",
+      "club": "",
+      "category": "F40",
+      "time": "01:47:06",
+      "status": "finished"
+    },
+    {
+      "position": 179,
+      "name": "Christopher SWAN",
+      "club": "",
+      "category": "M40",
+      "time": "01:47:09",
+      "status": "finished"
+    },
+    {
+      "position": 180,
+      "name": "Connor WELSH",
+      "club": "",
+      "category": "M",
+      "time": "01:46:53",
+      "status": "finished"
+    },
+    {
+      "position": 181,
+      "name": "Chris BOLTON",
+      "club": "",
+      "category": "M",
+      "time": "01:47:10",
+      "status": "finished"
+    },
+    {
+      "position": 182,
+      "name": "Jodie DOBRYDEN",
+      "club": "",
+      "category": "F",
+      "time": "01:47:36",
+      "status": "finished"
+    },
+    {
+      "position": 183,
+      "name": "Steven SCOTT",
+      "club": "",
+      "category": "M50",
+      "time": "01:47:11",
+      "status": "finished"
+    },
+    {
+      "position": 184,
+      "name": "Isla SMITH",
+      "club": "",
+      "category": "F40",
+      "time": "01:47:14",
+      "status": "finished"
+    },
+    {
+      "position": 185,
+      "name": "Jack THOMSON",
+      "club": "",
+      "category": "M",
+      "time": "01:47:41",
+      "status": "finished"
+    },
+    {
+      "position": 186,
+      "name": "Rachel WALKER",
+      "club": "",
+      "category": "F",
+      "time": "01:47:58",
+      "status": "finished"
+    },
+    {
+      "position": 187,
+      "name": "Phil MANN",
+      "club": "",
+      "category": "M40",
+      "time": "01:48:19",
+      "status": "finished"
+    },
+    {
+      "position": 188,
+      "name": "Alan BEVERIDGE",
+      "club": "",
+      "category": "M50",
+      "time": "01:47:54",
+      "status": "finished"
+    },
+    {
+      "position": 189,
+      "name": "Gavin COLVILLE",
+      "club": "",
+      "category": "M",
+      "time": "01:48:13",
+      "status": "finished"
+    },
+    {
+      "position": 190,
+      "name": "John MORRICE",
+      "club": "",
+      "category": "M50",
+      "time": "01:48:36",
+      "status": "finished"
+    },
+    {
+      "position": 191,
+      "name": "Victoria STONE",
+      "club": "",
+      "category": "F",
+      "time": "01:48:41",
+      "status": "finished"
+    },
+    {
+      "position": 192,
+      "name": "Lucy STEVENSON",
+      "club": "",
+      "category": "F",
+      "time": "01:48:22",
+      "status": "finished"
+    },
+    {
+      "position": 193,
+      "name": "Alan BELL",
+      "club": "",
+      "category": "M40",
+      "time": "01:48:32",
+      "status": "finished"
+    },
+    {
+      "position": 194,
+      "name": "Jen RUSSELL",
+      "club": "",
+      "category": "F40",
+      "time": "01:48:43",
+      "status": "finished"
+    },
+    {
+      "position": 195,
+      "name": "Kelly COUPER",
+      "club": "",
+      "category": "F40",
+      "time": "01:48:51",
+      "status": "finished"
+    },
+    {
+      "position": 196,
+      "name": "Gavin SIMPSON",
+      "club": "",
+      "category": "M40",
+      "time": "01:48:16",
+      "status": "finished"
+    },
+    {
+      "position": 197,
+      "name": "Davie STEWART",
+      "club": "",
+      "category": "M",
+      "time": "01:48:47",
+      "status": "finished"
+    },
+    {
+      "position": 198,
+      "name": "Donald MACKAY",
+      "club": "",
+      "category": "M40",
+      "time": "01:49:08",
+      "status": "finished"
+    },
+    {
+      "position": 199,
+      "name": "Lorna HAY",
+      "club": "",
+      "category": "F40",
+      "time": "01:49:20",
+      "status": "finished"
+    },
+    {
+      "position": 200,
+      "name": "Hannah WAUGH",
+      "club": "",
+      "category": "F40",
+      "time": "01:49:23",
+      "status": "finished"
+    },
+    {
+      "position": 201,
+      "name": "Scott URQUHART",
+      "club": "",
+      "category": "M50",
+      "time": "01:49:31",
+      "status": "finished"
+    },
+    {
+      "position": 202,
+      "name": "Sj SERVICE",
+      "club": "",
+      "category": "F",
+      "time": "01:49:19",
+      "status": "finished"
+    },
+    {
+      "position": 203,
+      "name": "Grant MCGREGOR",
+      "club": "",
+      "category": "M",
+      "time": "01:49:26",
+      "status": "finished"
+    },
+    {
+      "position": 204,
+      "name": "Cameron DICKSON",
+      "club": "",
+      "category": "MU18",
+      "time": "01:49:38",
+      "status": "finished"
+    },
+    {
+      "position": 205,
+      "name": "Simon HALL",
+      "club": "",
+      "category": "M40",
+      "time": "01:49:53",
+      "status": "finished"
+    },
+    {
+      "position": 206,
+      "name": "Claire CHALMERS",
+      "club": "",
+      "category": "F40",
+      "time": "01:49:52",
+      "status": "finished"
+    },
+    {
+      "position": 207,
+      "name": "Scott MARSHALL",
+      "club": "",
+      "category": "M40",
+      "time": "01:49:51",
+      "status": "finished"
+    },
+    {
+      "position": 208,
+      "name": "Jamie GARRETT",
+      "club": "",
+      "category": "M",
+      "time": "01:49:03",
+      "status": "finished"
+    },
+    {
+      "position": 209,
+      "name": "Thomas MC AULEY",
+      "club": "",
+      "category": "M",
+      "time": "01:50:05",
+      "status": "finished"
+    },
+    {
+      "position": 210,
+      "name": "Stuart MITCHELL",
+      "club": "",
+      "category": "M40",
+      "time": "01:50:32",
+      "status": "finished"
+    },
+    {
+      "position": 211,
+      "name": "Caelum DUFFIN",
+      "club": "",
+      "category": "M",
+      "time": "01:49:53",
+      "status": "finished"
+    },
+    {
+      "position": 212,
+      "name": "Charlie TURNER",
+      "club": "",
+      "category": "MU18",
+      "time": "01:50:38",
+      "status": "finished"
+    },
+    {
+      "position": 213,
+      "name": "James DANIELS",
+      "club": "",
+      "category": "M",
+      "time": "01:50:30",
+      "status": "finished"
+    },
+    {
+      "position": 214,
+      "name": "Ross HENDERSON",
+      "club": "",
+      "category": "M50",
+      "time": "01:50:15",
+      "status": "finished"
+    },
+    {
+      "position": 215,
+      "name": "Ross CHAPMAN",
+      "club": "",
+      "category": "M",
+      "time": "01:50:28",
+      "status": "finished"
+    },
+    {
+      "position": 216,
+      "name": "Nathan ANDERSON",
+      "club": "",
+      "category": "M",
+      "time": "01:51:06",
+      "status": "finished"
+    },
+    {
+      "position": 217,
+      "name": "Gareth WILKS",
+      "club": "",
+      "category": "M40",
+      "time": "01:50:40",
+      "status": "finished"
+    },
+    {
+      "position": 218,
+      "name": "David IZATT",
+      "club": "",
+      "category": "M40",
+      "time": "01:50:36",
+      "status": "finished"
+    },
+    {
+      "position": 219,
+      "name": "Graeme STREET",
+      "club": "",
+      "category": "M50",
+      "time": "01:51:08",
+      "status": "finished"
+    },
+    {
+      "position": 220,
+      "name": "Christopher KENT",
+      "club": "",
+      "category": "M40",
+      "time": "01:51:13",
+      "status": "finished"
+    },
+    {
+      "position": 221,
+      "name": "Callum KENNEDY",
+      "club": "",
+      "category": "M",
+      "time": "01:51:09",
+      "status": "finished"
+    },
+    {
+      "position": 222,
+      "name": "Kenney COLLINS",
+      "club": "",
+      "category": "M",
+      "time": "01:51:11",
+      "status": "finished"
+    },
+    {
+      "position": 223,
+      "name": "Steven COLLINS",
+      "club": "",
+      "category": "M40",
+      "time": "01:51:18",
+      "status": "finished"
+    },
+    {
+      "position": 224,
+      "name": "Graham WRIGHT",
+      "club": "",
+      "category": "M60",
+      "time": "01:51:11",
+      "status": "finished"
+    },
+    {
+      "position": 225,
+      "name": "Ryan REID",
+      "club": "",
+      "category": "M",
+      "time": "01:51:31",
+      "status": "finished"
+    },
+    {
+      "position": 226,
+      "name": "John CLELLAND",
+      "club": "",
+      "category": "M",
+      "time": "01:51:32",
+      "status": "finished"
+    },
+    {
+      "position": 227,
+      "name": "David BALFOUR",
+      "club": "",
+      "category": "M",
+      "time": "01:51:32",
+      "status": "finished"
+    },
+    {
+      "position": 228,
+      "name": "Scott REID",
+      "club": "",
+      "category": "M40",
+      "time": "01:51:18",
+      "status": "finished"
+    },
+    {
+      "position": 229,
+      "name": "Hannah SHARP",
+      "club": "",
+      "category": "F",
+      "time": "01:51:53",
+      "status": "finished"
+    },
+    {
+      "position": 230,
+      "name": "Kirsty RITCHIE",
+      "club": "",
+      "category": "F",
+      "time": "01:51:58",
+      "status": "finished"
+    },
+    {
+      "position": 231,
+      "name": "Andrew MCARTHUR",
+      "club": "",
+      "category": "M",
+      "time": "01:52:11",
+      "status": "finished"
+    },
+    {
+      "position": 232,
+      "name": "Mark WILLIAMS",
+      "club": "",
+      "category": "M50",
+      "time": "01:52:09",
+      "status": "finished"
+    },
+    {
+      "position": 233,
+      "name": "Morag GILCHRIST",
+      "club": "",
+      "category": "F50",
+      "time": "01:52:12",
+      "status": "finished"
+    },
+    {
+      "position": 234,
+      "name": "Simon MAIR",
+      "club": "",
+      "category": "M60",
+      "time": "01:52:02",
+      "status": "finished"
+    },
+    {
+      "position": 235,
+      "name": "Esme ARMOUR",
+      "club": "",
+      "category": "F",
+      "time": "01:52:15",
+      "status": "finished"
+    },
+    {
+      "position": 236,
+      "name": "Paula MCCABE",
+      "club": "",
+      "category": "F40",
+      "time": "01:52:26",
+      "status": "finished"
+    },
+    {
+      "position": 237,
+      "name": "Peter MCLAUGHLIN",
+      "club": "",
+      "category": "M50",
+      "time": "01:52:23",
+      "status": "finished"
+    },
+    {
+      "position": 238,
+      "name": "Lauren BERRY",
+      "club": "",
+      "category": "F",
+      "time": "01:52:43",
+      "status": "finished"
+    },
+    {
+      "position": 239,
+      "name": "Edward DOYLE",
+      "club": "",
+      "category": "M70",
+      "time": "01:52:35",
+      "status": "finished"
+    },
+    {
+      "position": 240,
+      "name": "Nathan REANEY",
+      "club": "",
+      "category": "M",
+      "time": "01:52:55",
+      "status": "finished"
+    },
+    {
+      "position": 241,
+      "name": "Jack MURRAY",
+      "club": "",
+      "category": "M",
+      "time": "01:52:54",
+      "status": "finished"
+    },
+    {
+      "position": 242,
+      "name": "Garry HANKIN",
+      "club": "",
+      "category": "M50",
+      "time": "01:52:54",
+      "status": "finished"
+    },
+    {
+      "position": 243,
+      "name": "Heather COLVILLE",
+      "club": "",
+      "category": "F",
+      "time": "01:52:49",
+      "status": "finished"
+    },
+    {
+      "position": 244,
+      "name": "George BOWMAN",
+      "club": "",
+      "category": "M50",
+      "time": "01:53:03",
+      "status": "finished"
+    },
+    {
+      "position": 245,
+      "name": "Zak JOHNSTON",
+      "club": "",
+      "category": "MU18",
+      "time": "01:52:58",
+      "status": "finished"
+    },
+    {
+      "position": 246,
+      "name": "Ian BEVERIDGE",
+      "club": "",
+      "category": "M",
+      "time": "01:52:58",
+      "status": "finished"
+    },
+    {
+      "position": 247,
+      "name": "Chris CORRIGAN",
+      "club": "",
+      "category": "M",
+      "time": "01:53:04",
+      "status": "finished"
+    },
+    {
+      "position": 248,
+      "name": "Andy BROWN",
+      "club": "",
+      "category": "M60",
+      "time": "01:53:10",
+      "status": "finished"
+    },
+    {
+      "position": 249,
+      "name": "Colin SCOTT",
+      "club": "",
+      "category": "M",
+      "time": "01:53:09",
+      "status": "finished"
+    },
+    {
+      "position": 250,
+      "name": "Mark SREEVES",
+      "club": "",
+      "category": "M60",
+      "time": "01:53:01",
+      "status": "finished"
+    },
+    {
+      "position": 251,
+      "name": "John CHAPMAN",
+      "club": "",
+      "category": "M50",
+      "time": "01:53:35",
+      "status": "finished"
+    },
+    {
+      "position": 252,
+      "name": "Ryan BROWN",
+      "club": "",
+      "category": "M",
+      "time": "01:53:29",
+      "status": "finished"
+    },
+    {
+      "position": 253,
+      "name": "Stewart REID",
+      "club": "",
+      "category": "M40",
+      "time": "01:53:49",
+      "status": "finished"
+    },
+    {
+      "position": 254,
+      "name": "Fiona MOSLEY",
+      "club": "",
+      "category": "F40",
+      "time": "01:54:16",
+      "status": "finished"
+    },
+    {
+      "position": 255,
+      "name": "Jane MCGIRK",
+      "club": "",
+      "category": "F60",
+      "time": "01:54:18",
+      "status": "finished"
+    },
+    {
+      "position": 256,
+      "name": "Kyle FALCONER",
+      "club": "",
+      "category": "M",
+      "time": "01:54:08",
+      "status": "finished"
+    },
+    {
+      "position": 257,
+      "name": "David BARN",
+      "club": "",
+      "category": "M60",
+      "time": "01:54:10",
+      "status": "finished"
+    },
+    {
+      "position": 258,
+      "name": "Diane DAVIE",
+      "club": "",
+      "category": "F40",
+      "time": "01:54:16",
+      "status": "finished"
+    },
+    {
+      "position": 259,
+      "name": "Amy COYLE",
+      "club": "",
+      "category": "F",
+      "time": "01:54:27",
+      "status": "finished"
+    },
+    {
+      "position": 260,
+      "name": "Gareth WALKER",
+      "club": "",
+      "category": "M40",
+      "time": "01:54:27",
+      "status": "finished"
+    },
+    {
+      "position": 261,
+      "name": "Neil ARNOLD",
+      "club": "",
+      "category": "M50",
+      "time": "01:54:43",
+      "status": "finished"
+    },
+    {
+      "position": 262,
+      "name": "Amy WATERS",
+      "club": "",
+      "category": "F",
+      "time": "01:54:38",
+      "status": "finished"
+    },
+    {
+      "position": 263,
+      "name": "Lesley GAULT",
+      "club": "",
+      "category": "F40",
+      "time": "01:54:30",
+      "status": "finished"
+    },
+    {
+      "position": 264,
+      "name": "Graeme BARKER",
+      "club": "",
+      "category": "M40",
+      "time": "01:54:45",
+      "status": "finished"
+    },
+    {
+      "position": 265,
+      "name": "Chris ROSS",
+      "club": "",
+      "category": "M50",
+      "time": "01:54:48",
+      "status": "finished"
+    },
+    {
+      "position": 266,
+      "name": "Dayle TURNER",
+      "club": "",
+      "category": "M",
+      "time": "01:54:52",
+      "status": "finished"
+    },
+    {
+      "position": 267,
+      "name": "Robert STARK",
+      "club": "",
+      "category": "M50",
+      "time": "01:55:14",
+      "status": "finished"
+    },
+    {
+      "position": 268,
+      "name": "Creag REECE",
+      "club": "",
+      "category": "M50",
+      "time": "01:55:14",
+      "status": "finished"
+    },
+    {
+      "position": 269,
+      "name": "Vivien BEVICH",
+      "club": "",
+      "category": "F50",
+      "time": "01:55:35",
+      "status": "finished"
+    },
+    {
+      "position": 270,
+      "name": "Corrie GARDEN",
+      "club": "",
+      "category": "M",
+      "time": "01:55:15",
+      "status": "finished"
+    },
+    {
+      "position": 271,
+      "name": "Shelagh DAVIDSON",
+      "club": "",
+      "category": "F50",
+      "time": "01:56:01",
+      "status": "finished"
+    },
+    {
+      "position": 272,
+      "name": "Mark SMITH",
+      "club": "",
+      "category": "M50",
+      "time": "01:55:58",
+      "status": "finished"
+    },
+    {
+      "position": 273,
+      "name": "Ellie FORRESTER",
+      "club": "",
+      "category": "F",
+      "time": "01:56:09",
+      "status": "finished"
+    },
+    {
+      "position": 274,
+      "name": "Sophia KIELY",
+      "club": "",
+      "category": "F",
+      "time": "01:56:08",
+      "status": "finished"
+    },
+    {
+      "position": 275,
+      "name": "Gareth MACKENZIE",
+      "club": "",
+      "category": "M50",
+      "time": "01:55:32",
+      "status": "finished"
+    },
+    {
+      "position": 276,
+      "name": "Louise CAREY",
+      "club": "",
+      "category": "F",
+      "time": "01:56:03",
+      "status": "finished"
+    },
+    {
+      "position": 277,
+      "name": "Ruth FORREST",
+      "club": "",
+      "category": "F40",
+      "time": "01:56:04",
+      "status": "finished"
+    },
+    {
+      "position": 278,
+      "name": "Alison PETERS",
+      "club": "",
+      "category": "F",
+      "time": "01:55:50",
+      "status": "finished"
+    },
+    {
+      "position": 279,
+      "name": "Matthew MILLER",
+      "club": "",
+      "category": "M",
+      "time": "01:56:27",
+      "status": "finished"
+    },
+    {
+      "position": 280,
+      "name": "Joe THOMSON",
+      "club": "",
+      "category": "M40",
+      "time": "01:55:44",
+      "status": "finished"
+    },
+    {
+      "position": 281,
+      "name": "Sean CROMBIE",
+      "club": "",
+      "category": "M40",
+      "time": "01:56:45",
+      "status": "finished"
+    },
+    {
+      "position": 282,
+      "name": "Mark FARRELL",
+      "club": "",
+      "category": "M",
+      "time": "01:56:35",
+      "status": "finished"
+    },
+    {
+      "position": 283,
+      "name": "Anna DRYSDALE",
+      "club": "",
+      "category": "F",
+      "time": "01:56:59",
+      "status": "finished"
+    },
+    {
+      "position": 284,
+      "name": "Michael ROMAN",
+      "club": "",
+      "category": "M",
+      "time": "01:56:47",
+      "status": "finished"
+    },
+    {
+      "position": 285,
+      "name": "Elaine DOWNIE",
+      "club": "",
+      "category": "F50",
+      "time": "01:57:12",
+      "status": "finished"
+    },
+    {
+      "position": 286,
+      "name": "Colin DOUGLAS",
+      "club": "",
+      "category": "M",
+      "time": "01:56:27",
+      "status": "finished"
+    },
+    {
+      "position": 287,
+      "name": "Chris SMITH",
+      "club": "",
+      "category": "M40",
+      "time": "01:57:01",
+      "status": "finished"
+    },
+    {
+      "position": 288,
+      "name": "Olivia MARSHALL",
+      "club": "",
+      "category": "F",
+      "time": "01:57:22",
+      "status": "finished"
+    },
+    {
+      "position": 289,
+      "name": "Kenny ARMOUR",
+      "club": "",
+      "category": "M",
+      "time": "01:56:40",
+      "status": "finished"
+    },
+    {
+      "position": 290,
+      "name": "Steven RENTON",
+      "club": "",
+      "category": "M50",
+      "time": "01:57:15",
+      "status": "finished"
+    },
+    {
+      "position": 291,
+      "name": "Damon O'CONNOR",
+      "club": "",
+      "category": "M",
+      "time": "01:57:21",
+      "status": "finished"
+    },
+    {
+      "position": 292,
+      "name": "Matthew LAWSON",
+      "club": "",
+      "category": "M",
+      "time": "01:57:19",
+      "status": "finished"
+    },
+    {
+      "position": 293,
+      "name": "Gary HOWE",
+      "club": "",
+      "category": "M50",
+      "time": "01:57:15",
+      "status": "finished"
+    },
+    {
+      "position": 294,
+      "name": "Stephen CASSELLS",
+      "club": "",
+      "category": "M40",
+      "time": "01:57:31",
+      "status": "finished"
+    },
+    {
+      "position": 295,
+      "name": "Matyas SZIGETI",
+      "club": "",
+      "category": "M",
+      "time": "01:57:52",
+      "status": "finished"
+    },
+    {
+      "position": 296,
+      "name": "Sam DOCHERTY",
+      "club": "",
+      "category": "F",
+      "time": "01:57:48",
+      "status": "finished"
+    },
+    {
+      "position": 297,
+      "name": "Daniel SMART",
+      "club": "",
+      "category": "M",
+      "time": "01:57:53",
+      "status": "finished"
+    },
+    {
+      "position": 298,
+      "name": "Anne CHISHOLM",
+      "club": "",
+      "category": "F60",
+      "time": "01:57:47",
+      "status": "finished"
+    },
+    {
+      "position": 299,
+      "name": "Josie MURRAY",
+      "club": "",
+      "category": "F40",
+      "time": "01:57:56",
+      "status": "finished"
+    },
+    {
+      "position": 300,
+      "name": "Kirk FERGUSON",
+      "club": "",
+      "category": "M",
+      "time": "01:57:24",
+      "status": "finished"
+    },
+    {
+      "position": 301,
+      "name": "Jodie YULE",
+      "club": "",
+      "category": "F",
+      "time": "01:57:18",
+      "status": "finished"
+    },
+    {
+      "position": 302,
+      "name": "Caroline MCCONNACHIE",
+      "club": "",
+      "category": "F50",
+      "time": "01:58:03",
+      "status": "finished"
+    },
+    {
+      "position": 303,
+      "name": "Wayne LYNCH",
+      "club": "",
+      "category": "M40",
+      "time": "01:57:51",
+      "status": "finished"
+    },
+    {
+      "position": 304,
+      "name": "Donna SWAN",
+      "club": "",
+      "category": "F",
+      "time": "01:58:26",
+      "status": "finished"
+    },
+    {
+      "position": 305,
+      "name": "Katie GUNN",
+      "club": "",
+      "category": "F40",
+      "time": "01:58:20",
+      "status": "finished"
+    },
+    {
+      "position": 306,
+      "name": "Liam BEATON",
+      "club": "",
+      "category": "M",
+      "time": "01:58:11",
+      "status": "finished"
+    },
+    {
+      "position": 307,
+      "name": "Gordon CHRISTIE",
+      "club": "",
+      "category": "M60",
+      "time": "01:58:37",
+      "status": "finished"
+    },
+    {
+      "position": 308,
+      "name": "Kieran BROWNE",
+      "club": "",
+      "category": "M40",
+      "time": "01:58:07",
+      "status": "finished"
+    },
+    {
+      "position": 309,
+      "name": "Pav STACHOWIAK",
+      "club": "",
+      "category": "M40",
+      "time": "01:58:31",
+      "status": "finished"
+    },
+    {
+      "position": 310,
+      "name": "Michael BELL",
+      "club": "",
+      "category": "M",
+      "time": "01:58:28",
+      "status": "finished"
+    },
+    {
+      "position": 311,
+      "name": "Curtis TEMPLE",
+      "club": "",
+      "category": "M",
+      "time": "01:58:43",
+      "status": "finished"
+    },
+    {
+      "position": 312,
+      "name": "Lewis PRIDEAUX",
+      "club": "",
+      "category": "M",
+      "time": "01:59:08",
+      "status": "finished"
+    },
+    {
+      "position": 313,
+      "name": "Jamieson REID",
+      "club": "",
+      "category": "M50",
+      "time": "01:58:35",
+      "status": "finished"
+    },
+    {
+      "position": 314,
+      "name": "Matthew MOYES",
+      "club": "",
+      "category": "M",
+      "time": "01:58:57",
+      "status": "finished"
+    },
+    {
+      "position": 315,
+      "name": "Sheila STEWART",
+      "club": "",
+      "category": "F50",
+      "time": "01:59:13",
+      "status": "finished"
+    },
+    {
+      "position": 316,
+      "name": "John FULHAM",
+      "club": "",
+      "category": "M50",
+      "time": "01:59:10",
+      "status": "finished"
+    },
+    {
+      "position": 317,
+      "name": "Rebecca NEISH",
+      "club": "",
+      "category": "F",
+      "time": "01:58:44",
+      "status": "finished"
+    },
+    {
+      "position": 318,
+      "name": "Stuart GOODFELLOW",
+      "club": "",
+      "category": "M",
+      "time": "01:59:38",
+      "status": "finished"
+    },
+    {
+      "position": 319,
+      "name": "Phil CLARK",
+      "club": "",
+      "category": "M40",
+      "time": "01:59:05",
+      "status": "finished"
+    },
+    {
+      "position": 320,
+      "name": "Annette RAE",
+      "club": "",
+      "category": "F50",
+      "time": "01:59:27",
+      "status": "finished"
+    },
+    {
+      "position": 321,
+      "name": "Rebecca MCGOWAN",
+      "club": "",
+      "category": "F",
+      "time": "01:59:32",
+      "status": "finished"
+    },
+    {
+      "position": 322,
+      "name": "Michael COX",
+      "club": "",
+      "category": "M40",
+      "time": "01:59:52",
+      "status": "finished"
+    },
+    {
+      "position": 323,
+      "name": "Dave LOBIANO",
+      "club": "",
+      "category": "M",
+      "time": "02:00:22",
+      "status": "finished"
+    },
+    {
+      "position": 324,
+      "name": "Rob TAYLOR",
+      "club": "",
+      "category": "M50",
+      "time": "02:00:16",
+      "status": "finished"
+    },
+    {
+      "position": 325,
+      "name": "Sorren DUNCAN-CLARK",
+      "club": "",
+      "category": "MU18",
+      "time": "02:00:29",
+      "status": "finished"
+    },
+    {
+      "position": 326,
+      "name": "Benjamin SKILBECK",
+      "club": "",
+      "category": "M",
+      "time": "02:00:45",
+      "status": "finished"
+    },
+    {
+      "position": 327,
+      "name": "Scott PURDON",
+      "club": "",
+      "category": "M50",
+      "time": "02:00:23",
+      "status": "finished"
+    },
+    {
+      "position": 328,
+      "name": "Michael MCSHERRY",
+      "club": "",
+      "category": "M",
+      "time": "02:00:26",
+      "status": "finished"
+    },
+    {
+      "position": 329,
+      "name": "Denise LAW",
+      "club": "",
+      "category": "F40",
+      "time": "02:00:30",
+      "status": "finished"
+    },
+    {
+      "position": 330,
+      "name": "Graeme LONGAIR",
+      "club": "",
+      "category": "M40",
+      "time": "02:01:44",
+      "status": "finished"
+    },
+    {
+      "position": 331,
+      "name": "Jonathan WALLACE",
+      "club": "",
+      "category": "M",
+      "time": "02:01:26",
+      "status": "finished"
+    },
+    {
+      "position": 332,
+      "name": "Rachel MCMURRAY",
+      "club": "",
+      "category": "F",
+      "time": "02:00:54",
+      "status": "finished"
+    },
+    {
+      "position": 333,
+      "name": "Stephanie WHITE",
+      "club": "",
+      "category": "F",
+      "time": "02:00:54",
+      "status": "finished"
+    },
+    {
+      "position": 334,
+      "name": "Eliza MCLACHLAN",
+      "club": "",
+      "category": "F70",
+      "time": "02:01:52",
+      "status": "finished"
+    },
+    {
+      "position": 335,
+      "name": "Matthew ROBB",
+      "club": "",
+      "category": "M",
+      "time": "02:01:44",
+      "status": "finished"
+    },
+    {
+      "position": 336,
+      "name": "Ian SIMMONS",
+      "club": "",
+      "category": "M50",
+      "time": "02:02:12",
+      "status": "finished"
+    },
+    {
+      "position": 337,
+      "name": "Rebecca BROWNLIE",
+      "club": "",
+      "category": "F",
+      "time": "02:02:26",
+      "status": "finished"
+    },
+    {
+      "position": 338,
+      "name": "Alexander MOORE",
+      "club": "",
+      "category": "M",
+      "time": "02:02:25",
+      "status": "finished"
+    },
+    {
+      "position": 339,
+      "name": "Abby MCINTOSH",
+      "club": "",
+      "category": "F40",
+      "time": "02:02:16",
+      "status": "finished"
+    },
+    {
+      "position": 340,
+      "name": "Andy WALTERS",
+      "club": "",
+      "category": "M50",
+      "time": "02:02:30",
+      "status": "finished"
+    },
+    {
+      "position": 341,
+      "name": "Ryan WOODROW",
+      "club": "",
+      "category": "M40",
+      "time": "02:01:55",
+      "status": "finished"
+    },
+    {
+      "position": 342,
+      "name": "Nadia GIBSON",
+      "club": "",
+      "category": "F",
+      "time": "02:01:52",
+      "status": "finished"
+    },
+    {
+      "position": 343,
+      "name": "Claudia CISNEROS-FOSTER",
+      "club": "",
+      "category": "F40",
+      "time": "02:02:19",
+      "status": "finished"
+    },
+    {
+      "position": 344,
+      "name": "Chris ROWLAND",
+      "club": "",
+      "category": "M40",
+      "time": "02:01:57",
+      "status": "finished"
+    },
+    {
+      "position": 345,
+      "name": "Wendy NEAVE",
+      "club": "",
+      "category": "F50",
+      "time": "02:02:36",
+      "status": "finished"
+    },
+    {
+      "position": 346,
+      "name": "Kevin JENKINS",
+      "club": "",
+      "category": "M40",
+      "time": "02:02:40",
+      "status": "finished"
+    },
+    {
+      "position": 347,
+      "name": "John CLARK",
+      "club": "",
+      "category": "M50",
+      "time": "02:02:49",
+      "status": "finished"
+    },
+    {
+      "position": 348,
+      "name": "Lauren BRISTER",
+      "club": "",
+      "category": "F",
+      "time": "02:02:42",
+      "status": "finished"
+    },
+    {
+      "position": 349,
+      "name": "David BARTON",
+      "club": "",
+      "category": "M40",
+      "time": "02:02:44",
+      "status": "finished"
+    },
+    {
+      "position": 350,
+      "name": "Nicky SUTHERLAND",
+      "club": "",
+      "category": "F50",
+      "time": "02:02:49",
+      "status": "finished"
+    },
+    {
+      "position": 351,
+      "name": "Ryan CASSIDY",
+      "club": "",
+      "category": "M",
+      "time": "02:02:50",
+      "status": "finished"
+    },
+    {
+      "position": 352,
+      "name": "Claire GREEN",
+      "club": "",
+      "category": "F",
+      "time": "02:04:00",
+      "status": "finished"
+    },
+    {
+      "position": 353,
+      "name": "Mark DEWAR",
+      "club": "",
+      "category": "M50",
+      "time": "02:03:00",
+      "status": "finished"
+    },
+    {
+      "position": 354,
+      "name": "Keith BRECKENRIDGE",
+      "club": "",
+      "category": "M40",
+      "time": "02:04:03",
+      "status": "finished"
+    },
+    {
+      "position": 355,
+      "name": "Jack SHIELDS",
+      "club": "",
+      "category": "M",
+      "time": "02:04:26",
+      "status": "finished"
+    },
+    {
+      "position": 356,
+      "name": "Sandy CUNNINGHAM",
+      "club": "",
+      "category": "M50",
+      "time": "02:03:52",
+      "status": "finished"
+    },
+    {
+      "position": 357,
+      "name": "John DUFFIN",
+      "club": "",
+      "category": "M50",
+      "time": "02:03:52",
+      "status": "finished"
+    },
+    {
+      "position": 358,
+      "name": "Andrew RAEBURN",
+      "club": "",
+      "category": "M40",
+      "time": "02:04:50",
+      "status": "finished"
+    },
+    {
+      "position": 359,
+      "name": "Annie WALKER",
+      "club": "",
+      "category": "F60",
+      "time": "02:04:16",
+      "status": "finished"
+    },
+    {
+      "position": 360,
+      "name": "Matthew LAFFERTY",
+      "club": "",
+      "category": "M",
+      "time": "02:04:28",
+      "status": "finished"
+    },
+    {
+      "position": 361,
+      "name": "Molly MACDONALD",
+      "club": "",
+      "category": "F",
+      "time": "02:04:13",
+      "status": "finished"
+    },
+    {
+      "position": 362,
+      "name": "Elise ANDERSON",
+      "club": "",
+      "category": "F",
+      "time": "02:04:12",
+      "status": "finished"
+    },
+    {
+      "position": 363,
+      "name": "Sophie ROBERTSON",
+      "club": "",
+      "category": "F",
+      "time": "02:04:24",
+      "status": "finished"
+    },
+    {
+      "position": 364,
+      "name": "Ann REED",
+      "club": "",
+      "category": "F70",
+      "time": "02:04:53",
+      "status": "finished"
+    },
+    {
+      "position": 365,
+      "name": "Paul BARNES",
+      "club": "",
+      "category": "M40",
+      "time": "02:04:39",
+      "status": "finished"
+    },
+    {
+      "position": 366,
+      "name": "Kirsty TRUEMAN",
+      "club": "",
+      "category": "F",
+      "time": "02:04:34",
+      "status": "finished"
+    },
+    {
+      "position": 367,
+      "name": "Grace WILSON",
+      "club": "",
+      "category": "FU18",
+      "time": "02:04:59",
+      "status": "finished"
+    },
+    {
+      "position": 368,
+      "name": "Sharon THOMSON",
+      "club": "",
+      "category": "F50",
+      "time": "02:04:44",
+      "status": "finished"
+    },
+    {
+      "position": 369,
+      "name": "Olivia TREMBLAY-TARDIF",
+      "club": "",
+      "category": "F",
+      "time": "02:05:10",
+      "status": "finished"
+    },
+    {
+      "position": 370,
+      "name": "Robin SMITH",
+      "club": "",
+      "category": "M60",
+      "time": "02:04:59",
+      "status": "finished"
+    },
+    {
+      "position": 371,
+      "name": "Julie LIDDLE",
+      "club": "",
+      "category": "F40",
+      "time": "02:05:14",
+      "status": "finished"
+    },
+    {
+      "position": 372,
+      "name": "Jean-Christophe CRONIN",
+      "club": "",
+      "category": "M50",
+      "time": "02:04:31",
+      "status": "finished"
+    },
+    {
+      "position": 373,
+      "name": "Hayley MCKINNON",
+      "club": "",
+      "category": "F40",
+      "time": "02:05:03",
+      "status": "finished"
+    },
+    {
+      "position": 374,
+      "name": "Chloe WALTERS",
+      "club": "",
+      "category": "F",
+      "time": "02:05:32",
+      "status": "finished"
+    },
+    {
+      "position": 375,
+      "name": "Colin HUNTER",
+      "club": "",
+      "category": "M70",
+      "time": "02:05:24",
+      "status": "finished"
+    },
+    {
+      "position": 376,
+      "name": "Ian GILLIES",
+      "club": "",
+      "category": "M",
+      "time": "02:05:11",
+      "status": "finished"
+    },
+    {
+      "position": 377,
+      "name": "Rory WATSON",
+      "club": "",
+      "category": "M40",
+      "time": "02:05:30",
+      "status": "finished"
+    },
+    {
+      "position": 378,
+      "name": "Emma MILLS",
+      "club": "",
+      "category": "F",
+      "time": "02:05:01",
+      "status": "finished"
+    },
+    {
+      "position": 379,
+      "name": "Matthew DOUGALL",
+      "club": "",
+      "category": "M",
+      "time": "02:05:06",
+      "status": "finished"
+    },
+    {
+      "position": 380,
+      "name": "Kieran GAULT",
+      "club": "",
+      "category": "M",
+      "time": "02:05:26",
+      "status": "finished"
+    },
+    {
+      "position": 381,
+      "name": "Ben MACDONALD",
+      "club": "",
+      "category": "M",
+      "time": "02:05:38",
+      "status": "finished"
+    },
+    {
+      "position": 382,
+      "name": "Alisa MORRISON",
+      "club": "",
+      "category": "F40",
+      "time": "02:05:52",
+      "status": "finished"
+    },
+    {
+      "position": 383,
+      "name": "Gordon POVEY",
+      "club": "",
+      "category": "M60",
+      "time": "02:06:49",
+      "status": "finished"
+    },
+    {
+      "position": 384,
+      "name": "Michael PORTER",
+      "club": "",
+      "category": "M40",
+      "time": "02:05:59",
+      "status": "finished"
+    },
+    {
+      "position": 385,
+      "name": "Peter ADAMS",
+      "club": "",
+      "category": "M40",
+      "time": "02:06:21",
+      "status": "finished"
+    },
+    {
+      "position": 386,
+      "name": "Nicola LYNCH",
+      "club": "",
+      "category": "F40",
+      "time": "02:06:22",
+      "status": "finished"
+    },
+    {
+      "position": 387,
+      "name": "Heather DOUGLAS",
+      "club": "",
+      "category": "F",
+      "time": "02:06:30",
+      "status": "finished"
+    },
+    {
+      "position": 388,
+      "name": "Ria CUMMING",
+      "club": "",
+      "category": "F40",
+      "time": "02:06:48",
+      "status": "finished"
+    },
+    {
+      "position": 389,
+      "name": "Alexander GRAY",
+      "club": "",
+      "category": "M50",
+      "time": "02:06:50",
+      "status": "finished"
+    },
+    {
+      "position": 390,
+      "name": "Susan YOUNG",
+      "club": "",
+      "category": "F50",
+      "time": "02:07:03",
+      "status": "finished"
+    },
+    {
+      "position": 391,
+      "name": "Melanie HINDLE",
+      "club": "",
+      "category": "F40",
+      "time": "02:07:21",
+      "status": "finished"
+    },
+    {
+      "position": 392,
+      "name": "Chris PRIDE",
+      "club": "",
+      "category": "M",
+      "time": "02:07:00",
+      "status": "finished"
+    },
+    {
+      "position": 393,
+      "name": "Mark MCNAIR",
+      "club": "",
+      "category": "M",
+      "time": "02:07:41",
+      "status": "finished"
+    },
+    {
+      "position": 394,
+      "name": "Graeme SCOTT",
+      "club": "",
+      "category": "M60",
+      "time": "02:08:03",
+      "status": "finished"
+    },
+    {
+      "position": 395,
+      "name": "Juliana RADKE DA SILVA",
+      "club": "",
+      "category": "F40",
+      "time": "02:07:23",
+      "status": "finished"
+    },
+    {
+      "position": 396,
+      "name": "Ryan LINTON",
+      "club": "",
+      "category": "M",
+      "time": "02:07:45",
+      "status": "finished"
+    },
+    {
+      "position": 397,
+      "name": "Lara MITCHELL",
+      "club": "",
+      "category": "F50",
+      "time": "02:07:53",
+      "status": "finished"
+    },
+    {
+      "position": 398,
+      "name": "Louise MCLAREN",
+      "club": "",
+      "category": "F40",
+      "time": "02:08:02",
+      "status": "finished"
+    },
+    {
+      "position": 399,
+      "name": "Fenella CORLETT",
+      "club": "",
+      "category": "F",
+      "time": "02:08:01",
+      "status": "finished"
+    },
+    {
+      "position": 400,
+      "name": "Colin MCDOUGALL",
+      "club": "",
+      "category": "M40",
+      "time": "02:08:18",
+      "status": "finished"
+    },
+    {
+      "position": 401,
+      "name": "Mark FRASER",
+      "club": "",
+      "category": "M40",
+      "time": "02:08:25",
+      "status": "finished"
+    },
+    {
+      "position": 402,
+      "name": "Denise WILLIAMSON",
+      "club": "",
+      "category": "F60",
+      "time": "02:08:43",
+      "status": "finished"
+    },
+    {
+      "position": 403,
+      "name": "Gavin MCQUEEN",
+      "club": "",
+      "category": "M40",
+      "time": "02:08:33",
+      "status": "finished"
+    },
+    {
+      "position": 404,
+      "name": "James EADIE",
+      "club": "",
+      "category": "M",
+      "time": "02:08:35",
+      "status": "finished"
+    },
+    {
+      "position": 405,
+      "name": "Laura GRANT",
+      "club": "",
+      "category": "F",
+      "time": "02:08:26",
+      "status": "finished"
+    },
+    {
+      "position": 406,
+      "name": "Neil MCCALL",
+      "club": "",
+      "category": "M",
+      "time": "02:08:33",
+      "status": "finished"
+    },
+    {
+      "position": 407,
+      "name": "Antonio GIACCHETTO",
+      "club": "",
+      "category": "M40",
+      "time": "02:08:46",
+      "status": "finished"
+    },
+    {
+      "position": 408,
+      "name": "Claire BURNS",
+      "club": "",
+      "category": "F",
+      "time": "02:08:35",
+      "status": "finished"
+    },
+    {
+      "position": 409,
+      "name": "Connor HOOD",
+      "club": "",
+      "category": "M",
+      "time": "02:08:39",
+      "status": "finished"
+    },
+    {
+      "position": 410,
+      "name": "Adele RODGER",
+      "club": "",
+      "category": "F",
+      "time": "02:09:24",
+      "status": "finished"
+    },
+    {
+      "position": 411,
+      "name": "Eleanor MURRAY",
+      "club": "",
+      "category": "F40",
+      "time": "02:09:01",
+      "status": "finished"
+    },
+    {
+      "position": 412,
+      "name": "Valerie O'NEIL",
+      "club": "",
+      "category": "F40",
+      "time": "02:09:02",
+      "status": "finished"
+    },
+    {
+      "position": 413,
+      "name": "Alexandra KOTOWICZ",
+      "club": "",
+      "category": "F40",
+      "time": "02:09:44",
+      "status": "finished"
+    },
+    {
+      "position": 414,
+      "name": "Carly COOMBES",
+      "club": "",
+      "category": "FU18",
+      "time": "02:09:59",
+      "status": "finished"
+    },
+    {
+      "position": 415,
+      "name": "Gerry BOOTH",
+      "club": "",
+      "category": "M",
+      "time": "02:09:47",
+      "status": "finished"
+    },
+    {
+      "position": 416,
+      "name": "Orla ROLLAND",
+      "club": "",
+      "category": "F40",
+      "time": "02:09:52",
+      "status": "finished"
+    },
+    {
+      "position": 417,
+      "name": "Emily FLEMING",
+      "club": "",
+      "category": "F",
+      "time": "02:10:00",
+      "status": "finished"
+    },
+    {
+      "position": 418,
+      "name": "Alison BRAWLEY",
+      "club": "",
+      "category": "F50",
+      "time": "02:10:41",
+      "status": "finished"
+    },
+    {
+      "position": 419,
+      "name": "Claire HAILSTONES",
+      "club": "",
+      "category": "F40",
+      "time": "02:10:19",
+      "status": "finished"
+    },
+    {
+      "position": 420,
+      "name": "Stephen WILSON",
+      "club": "",
+      "category": "M50",
+      "time": "02:10:16",
+      "status": "finished"
+    },
+    {
+      "position": 421,
+      "name": "Lynsay GIBSON",
+      "club": "",
+      "category": "F",
+      "time": "02:10:23",
+      "status": "finished"
+    },
+    {
+      "position": 422,
+      "name": "Claire WILLIAMSON",
+      "club": "",
+      "category": "F",
+      "time": "02:10:29",
+      "status": "finished"
+    },
+    {
+      "position": 423,
+      "name": "Teresa DAVIDSON",
+      "club": "",
+      "category": "F50",
+      "time": "02:10:40",
+      "status": "finished"
+    },
+    {
+      "position": 424,
+      "name": "Claude BEAULIEU",
+      "club": "",
+      "category": "M50",
+      "time": "02:10:58",
+      "status": "finished"
+    },
+    {
+      "position": 425,
+      "name": "Alexy BEAULIEU",
+      "club": "",
+      "category": "M",
+      "time": "02:11:01",
+      "status": "finished"
+    },
+    {
+      "position": 426,
+      "name": "Aimee WILLIAMS",
+      "club": "",
+      "category": "F",
+      "time": "02:10:44",
+      "status": "finished"
+    },
+    {
+      "position": 427,
+      "name": "Kayleigh LAIDLAW",
+      "club": "",
+      "category": "F",
+      "time": "02:10:45",
+      "status": "finished"
+    },
+    {
+      "position": 428,
+      "name": "Stacey CHEUNG",
+      "club": "",
+      "category": "F40",
+      "time": "02:10:37",
+      "status": "finished"
+    },
+    {
+      "position": 429,
+      "name": "Richard CRAWFORD",
+      "club": "",
+      "category": "M40",
+      "time": "02:10:55",
+      "status": "finished"
+    },
+    {
+      "position": 430,
+      "name": "John RITCHIE",
+      "club": "",
+      "category": "M50",
+      "time": "02:10:48",
+      "status": "finished"
+    },
+    {
+      "position": 431,
+      "name": "Rebecca WATSON",
+      "club": "",
+      "category": "F",
+      "time": "02:11:28",
+      "status": "finished"
+    },
+    {
+      "position": 432,
+      "name": "Jillian STEVENSON",
+      "club": "",
+      "category": "F50",
+      "time": "02:11:30",
+      "status": "finished"
+    },
+    {
+      "position": 433,
+      "name": "Christopher BURNS",
+      "club": "",
+      "category": "M",
+      "time": "02:11:12",
+      "status": "finished"
+    },
+    {
+      "position": 434,
+      "name": "Morag GILLIES",
+      "club": "",
+      "category": "F",
+      "time": "02:11:20",
+      "status": "finished"
+    },
+    {
+      "position": 435,
+      "name": "Fiona MCCRACKEN",
+      "club": "",
+      "category": "F50",
+      "time": "02:11:49",
+      "status": "finished"
+    },
+    {
+      "position": 436,
+      "name": "Robbie CRAIG",
+      "club": "",
+      "category": "M40",
+      "time": "02:11:24",
+      "status": "finished"
+    },
+    {
+      "position": 437,
+      "name": "Nicola MUNRO",
+      "club": "",
+      "category": "F40",
+      "time": "02:11:26",
+      "status": "finished"
+    },
+    {
+      "position": 438,
+      "name": "Stacey SCOTT",
+      "club": "",
+      "category": "F",
+      "time": "02:11:26",
+      "status": "finished"
+    },
+    {
+      "position": 439,
+      "name": "Claire FRIES",
+      "club": "",
+      "category": "F",
+      "time": "02:11:43",
+      "status": "finished"
+    },
+    {
+      "position": 440,
+      "name": "James SIMPSON",
+      "club": "",
+      "category": "M60",
+      "time": "02:11:50",
+      "status": "finished"
+    },
+    {
+      "position": 441,
+      "name": "Steven GEDDES",
+      "club": "",
+      "category": "M",
+      "time": "02:12:07",
+      "status": "finished"
+    },
+    {
+      "position": 442,
+      "name": "Kasia EADIE",
+      "club": "",
+      "category": "F",
+      "time": "02:11:57",
+      "status": "finished"
+    },
+    {
+      "position": 443,
+      "name": "Vaughn NEVILLE",
+      "club": "",
+      "category": "M40",
+      "time": "02:12:01",
+      "status": "finished"
+    },
+    {
+      "position": 444,
+      "name": "Cameron GOODALL",
+      "club": "",
+      "category": "M40",
+      "time": "02:12:18",
+      "status": "finished"
+    },
+    {
+      "position": 445,
+      "name": "Rebecca SCOBIE",
+      "club": "",
+      "category": "F",
+      "time": "02:12:05",
+      "status": "finished"
+    },
+    {
+      "position": 446,
+      "name": "David BUCHAN",
+      "club": "",
+      "category": "M",
+      "time": "02:12:38",
+      "status": "finished"
+    },
+    {
+      "position": 447,
+      "name": "Sally NEWMAN-CARTER",
+      "club": "",
+      "category": "F40",
+      "time": "02:12:36",
+      "status": "finished"
+    },
+    {
+      "position": 448,
+      "name": "Becca ATKINS",
+      "club": "",
+      "category": "F",
+      "time": "02:12:45",
+      "status": "finished"
+    },
+    {
+      "position": 449,
+      "name": "Sarah KEENAN",
+      "club": "",
+      "category": "F",
+      "time": "02:13:03",
+      "status": "finished"
+    },
+    {
+      "position": 450,
+      "name": "Shane FRASER",
+      "club": "",
+      "category": "M",
+      "time": "02:13:23",
+      "status": "finished"
+    },
+    {
+      "position": 451,
+      "name": "Sandy CHALMERS",
+      "club": "",
+      "category": "M60",
+      "time": "02:12:54",
+      "status": "finished"
+    },
+    {
+      "position": 452,
+      "name": "Holly MASON",
+      "club": "",
+      "category": "F40",
+      "time": "02:13:38",
+      "status": "finished"
+    },
+    {
+      "position": 453,
+      "name": "Arthur BELL",
+      "club": "",
+      "category": "M50",
+      "time": "02:12:41",
+      "status": "finished"
+    },
+    {
+      "position": 454,
+      "name": "Dianne MYLES",
+      "club": "",
+      "category": "F40",
+      "time": "02:13:21",
+      "status": "finished"
+    },
+    {
+      "position": 455,
+      "name": "Gary WILSON",
+      "club": "",
+      "category": "M40",
+      "time": "02:13:27",
+      "status": "finished"
+    },
+    {
+      "position": 456,
+      "name": "Joseph ARCHER",
+      "club": "",
+      "category": "M60",
+      "time": "02:13:13",
+      "status": "finished"
+    },
+    {
+      "position": 457,
+      "name": "Kirsten WEIR",
+      "club": "",
+      "category": "F",
+      "time": "02:13:34",
+      "status": "finished"
+    },
+    {
+      "position": 458,
+      "name": "Louise CRAWFORD",
+      "club": "",
+      "category": "F40",
+      "time": "02:13:27",
+      "status": "finished"
+    },
+    {
+      "position": 459,
+      "name": "Keiran INNES",
+      "club": "",
+      "category": "M",
+      "time": "02:13:08",
+      "status": "finished"
+    },
+    {
+      "position": 460,
+      "name": "Julie WESENCRAFT",
+      "club": "",
+      "category": "F40",
+      "time": "02:13:44",
+      "status": "finished"
+    },
+    {
+      "position": 461,
+      "name": "Shelley LINNEY",
+      "club": "",
+      "category": "F",
+      "time": "02:13:55",
+      "status": "finished"
+    },
+    {
+      "position": 462,
+      "name": "Stephany ARROYO ARCE",
+      "club": "",
+      "category": "F40",
+      "time": "02:13:18",
+      "status": "finished"
+    },
+    {
+      "position": 463,
+      "name": "Craig FRISKEN",
+      "club": "",
+      "category": "M",
+      "time": "02:13:29",
+      "status": "finished"
+    },
+    {
+      "position": 464,
+      "name": "Campbell LOGAN",
+      "club": "",
+      "category": "M50",
+      "time": "02:13:23",
+      "status": "finished"
+    },
+    {
+      "position": 465,
+      "name": "Billy WILSON",
+      "club": "",
+      "category": "M",
+      "time": "02:13:54",
+      "status": "finished"
+    },
+    {
+      "position": 466,
+      "name": "Shaun HARNDEN",
+      "club": "",
+      "category": "M50",
+      "time": "02:14:03",
+      "status": "finished"
+    },
+    {
+      "position": 467,
+      "name": "Ivym Miguel MUGAR",
+      "club": "",
+      "category": "M",
+      "time": "02:14:19",
+      "status": "finished"
+    },
+    {
+      "position": 468,
+      "name": "Janice DICKSON",
+      "club": "",
+      "category": "F40",
+      "time": "02:13:42",
+      "status": "finished"
+    },
+    {
+      "position": 469,
+      "name": "Michelle JOHNSTONE",
+      "club": "",
+      "category": "F40",
+      "time": "02:14:10",
+      "status": "finished"
+    },
+    {
+      "position": 470,
+      "name": "John JOHNSTONE",
+      "club": "",
+      "category": "M40",
+      "time": "02:14:49",
+      "status": "finished"
+    },
+    {
+      "position": 471,
+      "name": "Olivia CASE",
+      "club": "",
+      "category": "F",
+      "time": "02:15:22",
+      "status": "finished"
+    },
+    {
+      "position": 472,
+      "name": "Claire BROWN",
+      "club": "",
+      "category": "F40",
+      "time": "02:15:15",
+      "status": "finished"
+    },
+    {
+      "position": 473,
+      "name": "Michael CUNNINGHAM",
+      "club": "",
+      "category": "M",
+      "time": "02:15:20",
+      "status": "finished"
+    },
+    {
+      "position": 474,
+      "name": "Jodi BROWN",
+      "club": "",
+      "category": "F",
+      "time": "02:15:18",
+      "status": "finished"
+    },
+    {
+      "position": 475,
+      "name": "Nikki STIRLING",
+      "club": "",
+      "category": "F",
+      "time": "02:15:39",
+      "status": "finished"
+    },
+    {
+      "position": 476,
+      "name": "Craig HAVERSTOCK",
+      "club": "",
+      "category": "M",
+      "time": "02:15:32",
+      "status": "finished"
+    },
+    {
+      "position": 477,
+      "name": "Chris EWING",
+      "club": "",
+      "category": "M60",
+      "time": "02:16:03",
+      "status": "finished"
+    },
+    {
+      "position": 478,
+      "name": "Lauren DENHOLM",
+      "club": "",
+      "category": "F40",
+      "time": "02:15:51",
+      "status": "finished"
+    },
+    {
+      "position": 479,
+      "name": "Adam BAKER",
+      "club": "",
+      "category": "M40",
+      "time": "02:15:53",
+      "status": "finished"
+    },
+    {
+      "position": 480,
+      "name": "Adam LYON",
+      "club": "",
+      "category": "M",
+      "time": "02:16:18",
+      "status": "finished"
+    },
+    {
+      "position": 481,
+      "name": "Deborah WALKER",
+      "club": "",
+      "category": "F40",
+      "time": "02:16:14",
+      "status": "finished"
+    },
+    {
+      "position": 482,
+      "name": "Shaun WILLIAMS",
+      "club": "",
+      "category": "M50",
+      "time": "02:16:21",
+      "status": "finished"
+    },
+    {
+      "position": 483,
+      "name": "Lee-Anne SMITH",
+      "club": "",
+      "category": "F50",
+      "time": "02:16:29",
+      "status": "finished"
+    },
+    {
+      "position": 484,
+      "name": "Kayleigh SALMOND",
+      "club": "",
+      "category": "F40",
+      "time": "02:16:30",
+      "status": "finished"
+    },
+    {
+      "position": 485,
+      "name": "Ciara MCCULLOCH",
+      "club": "",
+      "category": "F",
+      "time": "02:17:09",
+      "status": "finished"
+    },
+    {
+      "position": 486,
+      "name": "Ashton WRIGHT",
+      "club": "",
+      "category": "MU18",
+      "time": "02:18:01",
+      "status": "finished"
+    },
+    {
+      "position": 487,
+      "name": "Kieran MATTHEW",
+      "club": "",
+      "category": "M",
+      "time": "02:18:47",
+      "status": "finished"
+    },
+    {
+      "position": 488,
+      "name": "Emm├â┬⌐ MARSHALL",
+      "club": "",
+      "category": "F",
+      "time": "02:18:48",
+      "status": "finished"
+    },
+    {
+      "position": 489,
+      "name": "Amy GRAY-BROWN",
+      "club": "",
+      "category": "F",
+      "time": "02:20:46",
+      "status": "finished"
+    },
+    {
+      "position": 490,
+      "name": "Maria BENVIE",
+      "club": "",
+      "category": "F",
+      "time": "02:20:43",
+      "status": "finished"
+    },
+    {
+      "position": 491,
+      "name": "Sarah DAWSON",
+      "club": "",
+      "category": "F40",
+      "time": "02:21:00",
+      "status": "finished"
+    },
+    {
+      "position": 492,
+      "name": "Ross MARTIN",
+      "club": "",
+      "category": "M",
+      "time": "02:21:32",
+      "status": "finished"
+    },
+    {
+      "position": 493,
+      "name": "Ewan STEWART",
+      "club": "",
+      "category": "M",
+      "time": "02:22:00",
+      "status": "finished"
+    },
+    {
+      "position": 494,
+      "name": "Lisa CEGLAREK",
+      "club": "",
+      "category": "F40",
+      "time": "02:22:29",
+      "status": "finished"
+    },
+    {
+      "position": 495,
+      "name": "Karen HATHAWAY",
+      "club": "",
+      "category": "F40",
+      "time": "02:22:29",
+      "status": "finished"
+    },
+    {
+      "position": 496,
+      "name": "Joanne HEATHER",
+      "club": "",
+      "category": "F50",
+      "time": "02:21:54",
+      "status": "finished"
+    },
+    {
+      "position": 497,
+      "name": "Jack MILNE",
+      "club": "",
+      "category": "M",
+      "time": "02:21:52",
+      "status": "finished"
+    },
+    {
+      "position": 498,
+      "name": "Kayleigh HANKIN",
+      "club": "",
+      "category": "F",
+      "time": "02:22:12",
+      "status": "finished"
+    },
+    {
+      "position": 499,
+      "name": "Jodie BONNER",
+      "club": "",
+      "category": "F",
+      "time": "02:22:04",
+      "status": "finished"
+    },
+    {
+      "position": 500,
+      "name": "Clare WATT",
+      "club": "",
+      "category": "F40",
+      "time": "02:22:31",
+      "status": "finished"
+    },
+    {
+      "position": 501,
+      "name": "Julie CALLAGHAN",
+      "club": "",
+      "category": "F50",
+      "time": "02:22:32",
+      "status": "finished"
+    },
+    {
+      "position": 502,
+      "name": "Emma MCLEAN",
+      "club": "",
+      "category": "F40",
+      "time": "02:22:33",
+      "status": "finished"
+    },
+    {
+      "position": 503,
+      "name": "Jacqueline GALLOWAY",
+      "club": "",
+      "category": "F60",
+      "time": "02:22:42",
+      "status": "finished"
+    },
+    {
+      "position": 504,
+      "name": "Tracy CHALMERS",
+      "club": "",
+      "category": "F50",
+      "time": "02:22:41",
+      "status": "finished"
+    },
+    {
+      "position": 505,
+      "name": "Natalie EDWARDS",
+      "club": "",
+      "category": "F",
+      "time": "02:22:52",
+      "status": "finished"
+    },
+    {
+      "position": 506,
+      "name": "Fi ROMANIS",
+      "club": "",
+      "category": "F40",
+      "time": "02:22:43",
+      "status": "finished"
+    },
+    {
+      "position": 507,
+      "name": "Cara LENNIE",
+      "club": "",
+      "category": "F",
+      "time": "02:23:00",
+      "status": "finished"
+    },
+    {
+      "position": 508,
+      "name": "Chris BLACK",
+      "club": "",
+      "category": "M",
+      "time": "02:23:25",
+      "status": "finished"
+    },
+    {
+      "position": 509,
+      "name": "Jamie DOUGLAS",
+      "club": "",
+      "category": "M40",
+      "time": "02:24:04",
+      "status": "finished"
+    },
+    {
+      "position": 510,
+      "name": "Lynne NISBET",
+      "club": "",
+      "category": "F40",
+      "time": "02:24:04",
+      "status": "finished"
+    },
+    {
+      "position": 511,
+      "name": "Kieran PANNELL",
+      "club": "",
+      "category": "M",
+      "time": "02:23:50",
+      "status": "finished"
+    },
+    {
+      "position": 512,
+      "name": "Scott SAUNDERS",
+      "club": "",
+      "category": "M40",
+      "time": "02:23:55",
+      "status": "finished"
+    },
+    {
+      "position": 513,
+      "name": "Max RAFFERTY",
+      "club": "",
+      "category": "M",
+      "time": "02:24:08",
+      "status": "finished"
+    },
+    {
+      "position": 514,
+      "name": "Claire KUNZEL",
+      "club": "",
+      "category": "F",
+      "time": "02:24:50",
+      "status": "finished"
+    },
+    {
+      "position": 515,
+      "name": "Ally CALDICOTT",
+      "club": "",
+      "category": "M",
+      "time": "02:24:27",
+      "status": "finished"
+    },
+    {
+      "position": 516,
+      "name": "Hilary SMART",
+      "club": "",
+      "category": "F50",
+      "time": "02:25:17",
+      "status": "finished"
+    },
+    {
+      "position": 517,
+      "name": "James CRAWFORD",
+      "club": "",
+      "category": "M40",
+      "time": "02:25:17",
+      "status": "finished"
+    },
+    {
+      "position": 518,
+      "name": "Stewart GILLON",
+      "club": "",
+      "category": "M40",
+      "time": "02:25:29",
+      "status": "finished"
+    },
+    {
+      "position": 519,
+      "name": "Tracy MAYES",
+      "club": "",
+      "category": "F50",
+      "time": "02:25:59",
+      "status": "finished"
+    },
+    {
+      "position": 520,
+      "name": "Chrissie TRUBY",
+      "club": "",
+      "category": "F",
+      "time": "02:25:59",
+      "status": "finished"
+    },
+    {
+      "position": 521,
+      "name": "Jan MILLAR",
+      "club": "",
+      "category": "F50",
+      "time": "02:26:24",
+      "status": "finished"
+    },
+    {
+      "position": 522,
+      "name": "Dyane HARVEY",
+      "club": "",
+      "category": "F60",
+      "time": "02:26:25",
+      "status": "finished"
+    },
+    {
+      "position": 523,
+      "name": "Catherine SIM",
+      "club": "",
+      "category": "F",
+      "time": "02:26:25",
+      "status": "finished"
+    },
+    {
+      "position": 524,
+      "name": "Jodi ADAMSON",
+      "club": "",
+      "category": "F",
+      "time": "02:26:32",
+      "status": "finished"
+    },
+    {
+      "position": 525,
+      "name": "Aleksandra JANDA",
+      "club": "",
+      "category": "F",
+      "time": "02:26:41",
+      "status": "finished"
+    },
+    {
+      "position": 526,
+      "name": "Debbie DONALDSON",
+      "club": "",
+      "category": "F",
+      "time": "02:26:41",
+      "status": "finished"
+    },
+    {
+      "position": 527,
+      "name": "Felia MCEWAN",
+      "club": "",
+      "category": "F50",
+      "time": "02:26:50",
+      "status": "finished"
+    },
+    {
+      "position": 528,
+      "name": "Patricia SCOTT",
+      "club": "",
+      "category": "F40",
+      "time": "02:27:35",
+      "status": "finished"
+    },
+    {
+      "position": 529,
+      "name": "Fallon KELLICHAN",
+      "club": "",
+      "category": "F",
+      "time": "02:27:42",
+      "status": "finished"
+    },
+    {
+      "position": 530,
+      "name": "Jack HARPER",
+      "club": "",
+      "category": "M",
+      "time": "02:28:07",
+      "status": "finished"
+    },
+    {
+      "position": 531,
+      "name": "Connor SCOTT",
+      "club": "",
+      "category": "M",
+      "time": "02:27:41",
+      "status": "finished"
+    },
+    {
+      "position": 532,
+      "name": "Katie SCOTT",
+      "club": "",
+      "category": "F",
+      "time": "02:27:42",
+      "status": "finished"
+    },
+    {
+      "position": 533,
+      "name": "Jim ONEILL",
+      "club": "",
+      "category": "M50",
+      "time": "02:28:22",
+      "status": "finished"
+    },
+    {
+      "position": 534,
+      "name": "Irene PEARSON",
+      "club": "",
+      "category": "F50",
+      "time": "02:28:06",
+      "status": "finished"
+    },
+    {
+      "position": 535,
+      "name": "Jack FRAWLEY",
+      "club": "",
+      "category": "M",
+      "time": "02:28:33",
+      "status": "finished"
+    },
+    {
+      "position": 536,
+      "name": "Brian COWAN",
+      "club": "",
+      "category": "M50",
+      "time": "02:29:05",
+      "status": "finished"
+    },
+    {
+      "position": 537,
+      "name": "Ayra AHMAD",
+      "club": "",
+      "category": "F",
+      "time": "02:29:12",
+      "status": "finished"
+    },
+    {
+      "position": 538,
+      "name": "Tiffany PIETREK",
+      "club": "",
+      "category": "F",
+      "time": "02:29:26",
+      "status": "finished"
+    },
+    {
+      "position": 539,
+      "name": "Emma SIM",
+      "club": "",
+      "category": "F",
+      "time": "02:29:37",
+      "status": "finished"
+    },
+    {
+      "position": 540,
+      "name": "Jamie FARMER",
+      "club": "",
+      "category": "M",
+      "time": "02:29:38",
+      "status": "finished"
+    },
+    {
+      "position": 541,
+      "name": "Jacs MCDONALD",
+      "club": "",
+      "category": "F50",
+      "time": "02:29:26",
+      "status": "finished"
+    },
+    {
+      "position": 542,
+      "name": "Chris MURPHY",
+      "club": "",
+      "category": "M",
+      "time": "02:29:31",
+      "status": "finished"
+    },
+    {
+      "position": 543,
+      "name": "Thea POWELL",
+      "club": "",
+      "category": "F",
+      "time": "02:29:50",
+      "status": "finished"
+    },
+    {
+      "position": 544,
+      "name": "Tom POWELL",
+      "club": "",
+      "category": "M",
+      "time": "02:29:52",
+      "status": "finished"
+    },
+    {
+      "position": 545,
+      "name": "Angela COGHLAN",
+      "club": "",
+      "category": "F60",
+      "time": "02:30:36",
+      "status": "finished"
+    },
+    {
+      "position": 546,
+      "name": "Robert RASTEGORAC",
+      "club": "",
+      "category": "M40",
+      "time": "02:30:45",
+      "status": "finished"
+    },
+    {
+      "position": 547,
+      "name": "Angela BINNINGTON",
+      "club": "",
+      "category": "F50",
+      "time": "02:30:40",
+      "status": "finished"
+    },
+    {
+      "position": 548,
+      "name": "Heather REILLY",
+      "club": "",
+      "category": "F50",
+      "time": "02:31:31",
+      "status": "finished"
+    },
+    {
+      "position": 549,
+      "name": "Baillie ELDER",
+      "club": "",
+      "category": "M",
+      "time": "02:31:54",
+      "status": "finished"
+    },
+    {
+      "position": 550,
+      "name": "Ross BOWMAN",
+      "club": "",
+      "category": "M",
+      "time": "02:33:01",
+      "status": "finished"
+    },
+    {
+      "position": 551,
+      "name": "Keely SERVICE",
+      "club": "",
+      "category": "F",
+      "time": "02:32:43",
+      "status": "finished"
+    },
+    {
+      "position": 552,
+      "name": "Ross PHILLIPS",
+      "club": "",
+      "category": "M",
+      "time": "02:33:38",
+      "status": "finished"
+    },
+    {
+      "position": 553,
+      "name": "Kay FRASER",
+      "club": "",
+      "category": "F",
+      "time": "02:33:37",
+      "status": "finished"
+    },
+    {
+      "position": 554,
+      "name": "Terri PASFIELD",
+      "club": "",
+      "category": "F",
+      "time": "02:33:50",
+      "status": "finished"
+    },
+    {
+      "position": 555,
+      "name": "Jennifer MCARTHUR",
+      "club": "",
+      "category": "F",
+      "time": "02:34:16",
+      "status": "finished"
+    },
+    {
+      "position": 556,
+      "name": "Swetha BHASKAR",
+      "club": "",
+      "category": "F50",
+      "time": "02:34:44",
+      "status": "finished"
+    },
+    {
+      "position": 557,
+      "name": "Martin SHIPWAY",
+      "club": "",
+      "category": "M50",
+      "time": "02:35:32",
+      "status": "finished"
+    },
+    {
+      "position": 558,
+      "name": "Alan WISE",
+      "club": "",
+      "category": "M",
+      "time": "02:36:26",
+      "status": "finished"
+    },
+    {
+      "position": 559,
+      "name": "Rachel LAW",
+      "club": "",
+      "category": "F",
+      "time": "02:36:27",
+      "status": "finished"
+    },
+    {
+      "position": 560,
+      "name": "Shannon LAW",
+      "club": "",
+      "category": "F",
+      "time": "02:36:45",
+      "status": "finished"
+    },
+    {
+      "position": 561,
+      "name": "Laura ROY",
+      "club": "",
+      "category": "F40",
+      "time": "02:38:06",
+      "status": "finished"
+    },
+    {
+      "position": 562,
+      "name": "Helen SIMPSON",
+      "club": "",
+      "category": "F50",
+      "time": "02:37:57",
+      "status": "finished"
+    },
+    {
+      "position": 563,
+      "name": "Carol-Ann FRASER",
+      "club": "",
+      "category": "F40",
+      "time": "02:38:23",
+      "status": "finished"
+    },
+    {
+      "position": 564,
+      "name": "Lorna HUGHES",
+      "club": "",
+      "category": "F50",
+      "time": "02:38:29",
+      "status": "finished"
+    },
+    {
+      "position": 565,
+      "name": "Sandra PIRIE",
+      "club": "",
+      "category": "F50",
+      "time": "02:38:45",
+      "status": "finished"
+    },
+    {
+      "position": 566,
+      "name": "Isobel LOUDEN",
+      "club": "",
+      "category": "F60",
+      "time": "02:38:44",
+      "status": "finished"
+    },
+    {
+      "position": 567,
+      "name": "Darren KEEPING",
+      "club": "",
+      "category": "M50",
+      "time": "02:38:55",
+      "status": "finished"
+    },
+    {
+      "position": 568,
+      "name": "Monica CRAIG",
+      "club": "",
+      "category": "F40",
+      "time": "02:39:06",
+      "status": "finished"
+    },
+    {
+      "position": 569,
+      "name": "Rebecca GUNN",
+      "club": "",
+      "category": "F",
+      "time": "02:39:36",
+      "status": "finished"
+    },
+    {
+      "position": 570,
+      "name": "James RAMAGE",
+      "club": "",
+      "category": "M60",
+      "time": "02:42:49",
+      "status": "finished"
+    },
+    {
+      "position": 571,
+      "name": "Louise BLANEY",
+      "club": "",
+      "category": "F",
+      "time": "02:46:35",
+      "status": "finished"
+    },
+    {
+      "position": 572,
+      "name": "Harry DEMPSTER",
+      "club": "",
+      "category": "M",
+      "time": "02:46:39",
+      "status": "finished"
+    },
+    {
+      "position": 573,
+      "name": "Susan CORD",
+      "club": "",
+      "category": "F50",
+      "time": "02:47:13",
+      "status": "finished"
+    },
+    {
+      "position": 574,
+      "name": "Keiran NEWMAN",
+      "club": "",
+      "category": "M",
+      "time": "02:49:32",
+      "status": "finished"
+    },
+    {
+      "position": 575,
+      "name": "Emma WILSON-O'CONNOR",
+      "club": "",
+      "category": "F",
+      "time": "02:52:52",
+      "status": "finished"
+    },
+    {
+      "position": 576,
+      "name": "Chris PAYNE",
+      "club": "",
+      "category": "M",
+      "time": "02:52:53",
+      "status": "finished"
+    },
+    {
+      "position": 577,
+      "name": "Leanne SAUNDERS",
+      "club": "",
+      "category": "F",
+      "time": "02:57:08",
+      "status": "finished"
+    },
+    {
+      "position": 578,
+      "name": "Robbie CARSON",
+      "club": "",
+      "category": "M",
+      "time": "02:57:49",
+      "status": "finished"
+    },
+    {
+      "position": 579,
+      "name": "Gregor MUTCH",
+      "club": "",
+      "category": "M",
+      "time": "02:57:34",
+      "status": "finished"
+    },
+    {
+      "position": 580,
+      "name": "James STEWART",
+      "club": "",
+      "category": "M",
+      "time": "02:59:12",
+      "status": "finished"
+    },
+    {
+      "position": 581,
+      "name": "Fiona WATSON",
+      "club": "",
+      "category": "F",
+      "time": "03:09:51",
+      "status": "finished"
+    },
+    {
+      "position": 582,
+      "name": "Amy MCNAIR",
+      "club": "",
+      "category": "F",
+      "time": "03:24:34",
+      "status": "finished"
+    },
+    {
+      "position": 583,
+      "name": "Julia SHERRIFFS",
+      "club": "",
+      "category": "F",
+      "time": "03:36:39",
+      "status": "finished"
+    }
+  ]
+}

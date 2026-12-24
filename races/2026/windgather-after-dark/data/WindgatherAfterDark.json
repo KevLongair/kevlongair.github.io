@@ -1,0 +1,610 @@
+{
+  "filename": "WindgatherAfterDark",
+  "title": "Windgather After Dark",
+  "year": 2026,
+  "date": "2026-12-04",
+  "sourceUrl": "https://files.fellrunner.org.uk/results/a0428d1c-4f63-4c24-95e8-629900d0f905/files/windgather-results.xlsx",
+  "sourceKind": "xlsx",
+  "results": [
+    {
+      "position": 1,
+      "name": "Alex RAYNARD",
+      "club": "Matlock Athletic Club",
+      "category": "M",
+      "time": "00:19:37",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "Joe BROOKS",
+      "club": "Pennine Fell Runners",
+      "category": "M",
+      "time": "00:20:36",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Joe THORP",
+      "club": "Pennine Fell Runners",
+      "category": "M",
+      "time": "00:21:40",
+      "status": "finished"
+    },
+    {
+      "position": 4,
+      "name": "Frederick HAWKER",
+      "club": "Plodding Punters",
+      "category": "M",
+      "time": "00:21:54",
+      "status": "finished"
+    },
+    {
+      "position": 5,
+      "name": "Daniel BROWN",
+      "club": "",
+      "category": "M",
+      "time": "00:21:59",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Mark BURLEY",
+      "club": "Macclesfield Harriers & AC",
+      "category": "M",
+      "time": "00:22:10",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Dave PHILLIPS",
+      "club": "Kailas Fuga Mountain Club",
+      "category": "M40",
+      "time": "00:22:31",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Luke GUINNANE",
+      "club": "",
+      "category": "M",
+      "time": "00:22:49",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Matt OWENS",
+      "club": "Pennine Fell Runners",
+      "category": "M40",
+      "time": "00:23:12",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Matt LAWTON",
+      "club": "Macclesfield Harriers & AC",
+      "category": "M40",
+      "time": "00:23:15",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Rob MASSEY",
+      "club": "Bollington Harriers",
+      "category": "M",
+      "time": "00:23:23",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Matthew BLACKBURN",
+      "club": "-Individual- No club",
+      "category": "M40",
+      "time": "00:23:25",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "Sam COOPER",
+      "club": "Bollington Harriers",
+      "category": "M40",
+      "time": "00:23:26",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Andy BROWN",
+      "club": "Glossopdale Harriers",
+      "category": "M",
+      "time": "00:23:31",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Will HIRST",
+      "club": "",
+      "category": "M",
+      "time": "00:23:42",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Cameron MOBLEY",
+      "club": "Plodding Punters",
+      "category": "M",
+      "time": "00:23:46",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "William WINTER",
+      "club": "",
+      "category": "M40",
+      "time": "00:23:52",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Sam JOHNSON",
+      "club": "Stockport Harriers & AC",
+      "category": "M",
+      "time": "00:24:03",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Joanne MOSLEY",
+      "club": "Pennine Fell Runners",
+      "category": "F",
+      "time": "00:24:09",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Kev LONGAIR",
+      "club": "",
+      "category": "M40",
+      "time": "00:25:12",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Joe ALLABY",
+      "club": "Poynton Runners",
+      "category": "M",
+      "time": "00:25:57",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Gavin PEACH",
+      "club": "Goyt Valley Striders",
+      "category": "M40",
+      "time": "00:26:09",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Peter WOODHEAD",
+      "club": "Goyt Valley Striders",
+      "category": "M50",
+      "time": "00:26:10",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Marcus MARSDEN",
+      "club": "",
+      "category": "M",
+      "time": "00:26:21",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Matt GITTINS",
+      "club": "Didsbury Runners",
+      "category": "M40",
+      "time": "00:26:27",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Oliver MOORE",
+      "club": "",
+      "category": "M",
+      "time": "00:26:33",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Darren FISHWICK",
+      "club": "Chorley Athletic and Triathlon Club",
+      "category": "M50",
+      "time": "00:26:39",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Ian CROSS",
+      "club": "Stockport Triathlon Club",
+      "category": "M",
+      "time": "00:27:07",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "Digby HARRIS",
+      "club": "Pennine Fell Runners",
+      "category": "M50",
+      "time": "00:27:08",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Alistair FITZGERALD",
+      "club": "Goyt Valley Striders",
+      "category": "M50",
+      "time": "00:27:09",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Laurence TENDLER",
+      "club": "Bollington Harriers",
+      "category": "M50",
+      "time": "00:27:14",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Richard PRICE",
+      "club": "Sedgley Striders",
+      "category": "M",
+      "time": "00:27:22",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Russell DIAMOND-WEBB",
+      "club": "Twisted Running Club",
+      "category": "M40",
+      "time": "00:27:42",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Matt FARR",
+      "club": "Didsbury Runners",
+      "category": "M40",
+      "time": "00:27:46",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Amelia BROWN",
+      "club": "Glossopdale Harriers",
+      "category": "F",
+      "time": "00:28:00",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Dave HILL",
+      "club": "",
+      "category": "M",
+      "time": "00:28:32",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "Joseph SIZELAND",
+      "club": "",
+      "category": "M",
+      "time": "00:28:45",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "Kris BIRTWISTLE",
+      "club": "",
+      "category": "M",
+      "time": "00:28:46",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "Rachel EVATT",
+      "club": "Goyt Valley Striders",
+      "category": "F40",
+      "time": "00:28:55",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Leigh WYKES",
+      "club": "Staffs Moorlands AC",
+      "category": "M50",
+      "time": "00:28:58",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Scott DURRANT",
+      "club": "",
+      "category": "M40",
+      "time": "00:28:59",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "Steve LOMAS",
+      "club": "Macclesfield Harriers & AC",
+      "category": "M50",
+      "time": "00:29:02",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "Claire WILSHAW",
+      "club": "",
+      "category": "F40",
+      "time": "00:29:06",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "James RICE",
+      "club": "",
+      "category": "M",
+      "time": "00:29:08",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "John HOWARTH",
+      "club": "Lymm Runners",
+      "category": "M60",
+      "time": "00:29:12",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Nicola TAYLOR",
+      "club": "Staffs Moorlands AC",
+      "category": "F50",
+      "time": "00:29:14",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Jonathan DURWARD",
+      "club": "Cambridge Triathlon Club",
+      "category": "M50",
+      "time": "00:29:36",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "Stuart JOHNSON",
+      "club": "Goyt Valley Striders",
+      "category": "M50",
+      "time": "00:30:44",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Ben BRINDLEY",
+      "club": "Running Bear Running Club",
+      "category": "M40",
+      "time": "00:30:45",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "Zoe COLMAN",
+      "club": "Bollington Harriers",
+      "category": "F40",
+      "time": "00:30:58",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "Michael HAMILTON",
+      "club": "Poynton Runners",
+      "category": "M",
+      "time": "00:31:09",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "Sara TONES",
+      "club": "Sleaford Striders AC",
+      "category": "F50",
+      "time": "00:31:34",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "Cate CHADDOCK",
+      "club": "",
+      "category": "F",
+      "time": "00:32:29",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Richard MACLENNAN",
+      "club": "Mynydd Climbing Club",
+      "category": "M",
+      "time": "00:32:44",
+      "status": "finished"
+    },
+    {
+      "position": 55,
+      "name": "Jason STOTT",
+      "club": "Wilmslow Striders",
+      "category": "M50",
+      "time": "00:33:08",
+      "status": "finished"
+    },
+    {
+      "position": 56,
+      "name": "Bernard CORFE",
+      "club": "",
+      "category": "M60",
+      "time": "00:33:44",
+      "status": "finished"
+    },
+    {
+      "position": 57,
+      "name": "Andy WATTS",
+      "club": "Cheshire Hill Racers",
+      "category": "M70",
+      "time": "00:33:50",
+      "status": "finished"
+    },
+    {
+      "position": 58,
+      "name": "Lucy ALLABY",
+      "club": "Poynton Runners",
+      "category": "F",
+      "time": "00:34:03",
+      "status": "finished"
+    },
+    {
+      "position": 59,
+      "name": "Philip MITCHELL",
+      "club": "",
+      "category": "M60",
+      "time": "00:34:21",
+      "status": "finished"
+    },
+    {
+      "position": 60,
+      "name": "Gregory SHERIDAN",
+      "club": "",
+      "category": "M",
+      "time": "00:34:58",
+      "status": "finished"
+    },
+    {
+      "position": 61,
+      "name": "Rachel BATES",
+      "club": "",
+      "category": "F",
+      "time": "00:35:37",
+      "status": "finished"
+    },
+    {
+      "position": 62,
+      "name": "Louise MCGEORGE",
+      "club": "Goyt Valley Striders",
+      "category": "F50",
+      "time": "00:35:41",
+      "status": "finished"
+    },
+    {
+      "position": 63,
+      "name": "Patrick GOSLING",
+      "club": "St Radegund RDC",
+      "category": "M50",
+      "time": "00:35:44",
+      "status": "finished"
+    },
+    {
+      "position": 64,
+      "name": "Florence MORTON",
+      "club": "",
+      "category": "F",
+      "time": "00:35:52",
+      "status": "finished"
+    },
+    {
+      "position": 65,
+      "name": "Mark HENDERSON",
+      "club": "Holmfirth Harriers AC",
+      "category": "M60",
+      "time": "00:36:04",
+      "status": "finished"
+    },
+    {
+      "position": 66,
+      "name": "Kris SMITH",
+      "club": "-Individual- No club",
+      "category": "M40",
+      "time": "00:36:10",
+      "status": "finished"
+    },
+    {
+      "position": 67,
+      "name": "Emily CARTER",
+      "club": "Didsbury Runners",
+      "category": "F",
+      "time": "00:36:51",
+      "status": "finished"
+    },
+    {
+      "position": 68,
+      "name": "Matthew FOSTER",
+      "club": "Didsbury Runners",
+      "category": "M",
+      "time": "00:36:53",
+      "status": "finished"
+    },
+    {
+      "position": 69,
+      "name": "Ruth GAMWELL",
+      "club": "Macclesfield Harriers & AC",
+      "category": "F50",
+      "time": "00:37:09",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Laura Jane WINTER",
+      "club": "",
+      "category": "F40",
+      "time": "00:37:10",
+      "status": "finished"
+    },
+    {
+      "position": 71,
+      "name": "Andy LEATHLEY",
+      "club": "",
+      "category": "M40",
+      "time": "00:37:22",
+      "status": "finished"
+    },
+    {
+      "position": 72,
+      "name": "Vedrana BLACKBURN",
+      "club": "",
+      "category": "F40",
+      "time": "00:38:15",
+      "status": "finished"
+    },
+    {
+      "position": 73,
+      "name": "Peter MACFARLANE",
+      "club": "Dark Peak Fell Runners",
+      "category": "M70",
+      "time": "00:38:30",
+      "status": "finished"
+    },
+    {
+      "position": 74,
+      "name": "Angela FRENCH",
+      "club": "",
+      "category": "F40",
+      "time": "00:40:28",
+      "status": "finished"
+    },
+    {
+      "position": 75,
+      "name": "Constance HAYES",
+      "club": "",
+      "category": "F",
+      "time": "00:45:01",
+      "status": "finished"
+    }
+  ]
+}

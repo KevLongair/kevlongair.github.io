@@ -10,21 +10,56 @@
 		
 		
 		
-			<lastBuildDate>Sat, 13 Dec 2025 09:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/areas/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>South Pennines</title>
 				<link>https://www.kevlongair.com/areas/south-pennines/</link>
-				<pubDate>Sat, 13 Dec 2025 09:00:00 +0000</pubDate>
+				<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
 				<guid>https://www.kevlongair.com/areas/south-pennines/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Peak District</title>
 				<link>https://www.kevlongair.com/areas/peak-district/</link>
-				<pubDate>Sun, 07 Dec 2025 11:00:00 +0000</pubDate>
+				<pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
 				<guid>https://www.kevlongair.com/areas/peak-district/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Lake District</title>
+				<link>https://www.kevlongair.com/areas/lake-district/</link>
+				<pubDate>Sat, 10 Oct 2026 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/lake-district/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Fife</title>
+				<link>https://www.kevlongair.com/areas/fife/</link>
+				<pubDate>Sun, 30 Aug 2026 09:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/fife/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Yorkshire Dales</title>
+				<link>https://www.kevlongair.com/areas/yorkshire-dales/</link>
+				<pubDate>Sun, 16 Aug 2026 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/yorkshire-dales/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Islands</title>
+				<link>https://www.kevlongair.com/areas/islands/</link>
+				<pubDate>Sat, 23 May 2026 09:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/islands/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ilam</title>
+				<link>https://www.kevlongair.com/areas/ilam/</link>
+				<pubDate>Sun, 01 Feb 2026 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/areas/ilam/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -39,27 +74,6 @@
 				<link>https://www.kevlongair.com/areas/cheshire/</link>
 				<pubDate>Sun, 26 Oct 2025 09:00:00 +0000</pubDate>
 				<guid>https://www.kevlongair.com/areas/cheshire/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Yorkshire Dales</title>
-				<link>https://www.kevlongair.com/areas/yorkshire-dales/</link>
-				<pubDate>Sun, 17 Aug 2025 10:00:00 +0000</pubDate>
-				<guid>https://www.kevlongair.com/areas/yorkshire-dales/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Lake District</title>
-				<link>https://www.kevlongair.com/areas/lake-district/</link>
-				<pubDate>Sun, 20 Jul 2025 11:00:00 +0000</pubDate>
-				<guid>https://www.kevlongair.com/areas/lake-district/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Fife</title>
-				<link>https://www.kevlongair.com/areas/fife/</link>
-				<pubDate>Sun, 25 Aug 2024 09:00:00 +0000</pubDate>
-				<guid>https://www.kevlongair.com/areas/fife/</guid>
 				<description></description>
 			</item>
 			<item>

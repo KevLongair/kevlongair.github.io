@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://www.kevlongair.com/years/2024/">
 <meta property="og:type" content="website">
 
-      <link rel="stylesheet" href="/css/main.min.94832b209e7c3220a9642913acc4d814cf5c3f0789ca4b3fddab1c1131f4d5ad.css" integrity="sha256-lIMrIJ58MiCpZCkTrMTYFM9cPweJyks/3ascETH01a0=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/main.min.58458857cb05b2ac02d78706709c2b6a38cce14ed542c420ef5695f930db2c95.css" integrity="sha256-WEWIV8sFsqwC14cGcJwrajjM4U7VQsQg71aV&#43;TDbLJU=" crossorigin="anonymous">
 
 
       <script src="/js/main.27e904fb8fa5d442aea06f6d485e49db3d1ce0522c7238ad333339f21a5a97e5.js" integrity="sha256-J&#43;kE&#43;4&#43;l1EKuoG9tSF5J2z0c4FIscjitMzM58hpal&#43;U=" crossorigin="anonymous"></script>
@@ -147,7 +147,80 @@
   </ol>
 </nav>
 
-  <h1>2024</h1>
+  <h1>2024</h1><section class="YearPerformance" data-year-performance hidden
+  data-year="2024"
+  data-src="/years/performance.json"
+  aria-label="Year performance">
+  <h2 class="YearPerformanceHeading">Performance</h2>
+  <div class="YearPerformanceStats" data-yp="stats" aria-live="polite"></div>
+  <div class="YearPerformanceControls" aria-label="Year performance filters">
+    <div class="YearPerformanceControl" data-yp="type-wrap">
+      <label class="YearPerformanceControlLabel" for="yp-type">Race type</label>
+      <select id="yp-type" class="YearPerformanceSelect" data-yp="type">
+        <option value="">All types</option>
+        <option value="Fell">Fell</option>
+        <option value="Road">Road</option>
+      </select>
+    </div>
+    <div class="YearPerformanceControl" data-yp="fell-wrap">
+      <label class="YearPerformanceControlLabel" for="yp-fell">Fell category</label>
+      <select id="yp-fell" class="YearPerformanceSelect" data-yp="fell">
+        <option value="">All fell categories</option>
+        <option value="AL">AL</option>
+        <option value="AM">AM</option>
+        <option value="AS">AS</option>
+        <option value="BL">BL</option>
+        <option value="BM">BM</option>
+        <option value="BS">BS</option>
+      </select>
+    </div>
+    <div class="YearPerformanceControl">
+      <label class="YearPerformanceControlLabel" for="yp-sort">Chart order</label>
+      <select id="yp-sort" class="YearPerformanceSelect" data-yp="sort">
+        <option value="date" selected>Date</option>
+        <option value="gad">GAD speed</option>
+        <option value="vam">VAM</option>
+      </select>
+    </div>
+  </div>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">GAD speed and VAM</h3>
+      <p class="YearPerformancePanelSub">Left axis is grade-adjusted speed. Right axis is race-average VAM. Click a point to open the race.</p>
+    </header>
+    <div class="YearPerformanceChart" data-yp="chart"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Cumulative distance, ascent, and hours</h3>
+      <p class="YearPerformancePanelSub">Running totals through the year in date order.</p>
+    </header>
+    <div class="YearPerformanceChart" data-yp="cumulative"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Race-type mix</h3>
+    </header>
+    <div class="YearPerformanceMix" data-yp="type-mix"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Fell-category mix</h3>
+      <p class="YearPerformancePanelSub">Climb rate against the FRA bands of 50 m/km for A races and 25 m/km for B races.</p>
+    </header>
+    <div class="YearPerformanceMix" data-yp="fell-mix"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Climb rate and GAD speed</h3>
+      <p class="YearPerformancePanelSub">Ascent per kilometre against GAD speed.</p>
+    </header>
+    <div class="YearPerformanceChart" data-yp="scatter"></div>
+  </article>
+  <div class="YearPerformanceTooltip" data-yp="tooltip" hidden></div>
+</section>
+<script src="/js/vendor/d3/d3.min.912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1.js" integrity="sha256-kSERCY6plQOm9JZzYdK73J2/WM&#43;cZ4yOJ&#43;WwLRoH8ME=" crossorigin="anonymous" defer></script>
+<script src="/js/yearperformance.6f3c277cb797a02d296f2f7d89db6de6366a0226d117416b7ebbd731d25a9bee.js" integrity="sha256-bzwnfLeXoC0pby99idtt5jZqAibRF0FrfrvXMdJam&#43;4=" crossorigin="anonymous" defer></script>
 <div class="RaceListControls">
   <label>Sort
     <select name="race-sort">
@@ -167,13 +240,6 @@
       <option value="South Pennines">South Pennines</option>
     </select>
   </label>
-  <label>Fell / road
-    <select name="race-racetype">
-      <option value="">All</option>
-      <option value="Fell">Fell</option>
-      <option value="Road">Road</option>
-    </select>
-  </label>
 </div>
 <p class="RaceListEmpty" hidden>No races match these filters.</p>
 <div class="RaceCardList">
@@ -183,8 +249,10 @@
   data-ascent="305"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2024"
-  data-date="2024-12-01T11:01:44Z">
+  data-date="2024-12-01T11:01:44Z"
+  data-permalink="/races/2024/gravy-pud/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Gravy Pud 2024</span>
 		<span class="RaceCardSummary">All Gravy</span>
@@ -215,8 +283,10 @@
   data-ascent="335"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2024"
-  data-date="2024-11-24T11:00:20Z">
+  data-date="2024-11-24T11:00:20Z"
+  data-permalink="/races/2024/famous-grouse/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Famous Grouse 2024</span>
 		<span class="RaceCardSummary">Long Start</span>
@@ -247,8 +317,10 @@
   data-ascent="320"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2024"
-  data-date="2024-11-16T10:59:32Z">
+  data-date="2024-11-16T10:59:32Z"
+  data-permalink="/races/2024/padfield-plum-scamper/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Padfield 2024</span>
 		<span class="RaceCardSummary">Padding It Out</span>
@@ -279,8 +351,10 @@
   data-ascent="762"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BL"
   data-year="2024"
-  data-date="2024-10-13T09:59:20Z">
+  data-date="2024-10-13T09:59:20Z"
+  data-permalink="/races/2024/windgather/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Windgather 2024</span>
 		<span class="RaceCardSummary">Ankle Twisting</span>
@@ -311,8 +385,10 @@
   data-ascent="457"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2024"
-  data-date="2024-09-21T09:59:12Z">
+  data-date="2024-09-21T09:59:12Z"
+  data-permalink="/races/2024/shelf-moor/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Shelf Moor 2024</span>
 		<span class="RaceCardSummary">Shelf-ish</span>
@@ -343,8 +419,10 @@
   data-ascent="1270"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AL"
   data-year="2024"
-  data-date="2024-09-14T10:00:11Z">
+  data-date="2024-09-14T10:00:11Z"
+  data-permalink="/races/2024/groovy-kinder-love/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Groovy Kinder Love 2024</span>
 		<span class="RaceCardSummary">Kind-er Good</span>
@@ -375,8 +453,10 @@
   data-ascent="350"
   data-area="Fife"
   data-racetype="Road"
+  data-fellcategory=""
   data-year="2024"
-  data-date="2024-08-25T09:00:25Z">
+  data-date="2024-08-25T09:00:25Z"
+  data-permalink="/races/2024/kirkcaldy-half/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Kirkcaldy Half 2024</span>
 		<span class="RaceCardSummary">Langtoun Loop</span>
@@ -407,8 +487,10 @@
   data-ascent="305"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2024"
-  data-date="2024-08-14T18:31:51Z">
+  data-date="2024-08-14T18:31:51Z"
+  data-permalink="/races/2024/eccles-pike/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Eccles Pike 2024</span>
 		<span class="RaceCardSummary">Short &amp; sharp</span>
@@ -439,8 +521,10 @@
   data-ascent="373"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2024"
-  data-date="2024-07-25T18:30:27Z">
+  data-date="2024-07-25T18:30:27Z"
+  data-permalink="/races/2024/big-stone/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Big Stone 2024</span>
 		<span class="RaceCardSummary">Big Climb</span>
@@ -471,8 +555,10 @@
   data-ascent="1006"
   data-area="Lake District"
   data-racetype="Fell"
+  data-fellcategory="AM"
   data-year="2024"
-  data-date="2024-07-21T11:59:59Z">
+  data-date="2024-07-21T11:59:59Z"
+  data-permalink="/races/2024/kentmere-horseshoe/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Kentmere Horseshoe 2024</span>
 		<span class="RaceCardSummary">Horseshoe-ing Around</span>
@@ -503,8 +589,10 @@
   data-ascent="180"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2024"
-  data-date="2024-07-13T13:31:46Z">
+  data-date="2024-07-13T13:31:46Z"
+  data-permalink="/races/2024/charlesworth-and-chisworth-carnival/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Charlesworth Carnival 2024</span>
 		<span class="RaceCardSummary">Max Effort</span>
@@ -535,8 +623,10 @@
   data-ascent="325"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2024"
-  data-date="2024-07-08T18:35:51Z">
+  data-date="2024-07-08T18:35:51Z"
+  data-permalink="/races/2024/hathersage-gala/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Hathersage Gala 2024</span>
 		<span class="RaceCardSummary">Going Well</span>
@@ -567,8 +657,10 @@
   data-ascent="400"
   data-area="South Pennines"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2024"
-  data-date="2024-07-04T18:31:43Z">
+  data-date="2024-07-04T18:31:43Z"
+  data-permalink="/races/2024/aldermans-ascent/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Alderman&#39;s Ascent 2024</span>
 		<span class="RaceCardSummary">Steep Surprise</span>
@@ -599,8 +691,10 @@
   data-ascent="900"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BL"
   data-year="2024"
-  data-date="2024-06-30T10:01:06Z">
+  data-date="2024-06-30T10:01:06Z"
+  data-permalink="/races/2024/kinder-trog/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Kinder Trog 2024</span>
 		<span class="RaceCardSummary">Going Long</span>
@@ -631,8 +725,10 @@
   data-ascent="458"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2024"
-  data-date="2024-06-26T18:31:35Z">
+  data-date="2024-06-26T18:31:35Z"
+  data-permalink="/races/2024/hope-wakes/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Hope Wakes 2024</span>
 		<span class="RaceCardSummary">Melting</span>
@@ -663,8 +759,10 @@
   data-ascent="190"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2024"
-  data-date="2024-06-21T18:31:23Z">
+  data-date="2024-06-21T18:31:23Z"
+  data-permalink="/races/2024/tideswell-fell-race/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Tideswell 2024</span>
 		<span class="RaceCardSummary">Not For Me</span>
@@ -695,8 +793,10 @@
   data-ascent="385"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2024"
-  data-date="2024-06-19T18:30:00Z">
+  data-date="2024-06-19T18:30:00Z"
+  data-permalink="/races/2024/dcro-dash/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">DCRO Dash 2024</span>
 		<span class="RaceCardSummary">Not Caving In</span>
@@ -727,8 +827,10 @@
   data-ascent="564"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2024"
-  data-date="2024-05-18T10:01:22Z">
+  data-date="2024-05-18T10:01:22Z"
+  data-permalink="/races/2024/mount-famine/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Mount Famine 2024</span>
 		<span class="RaceCardSummary">5 miles can be a long way...</span>
@@ -759,8 +861,10 @@
   data-ascent="518"
   data-area="Pennines"
   data-racetype="Fell"
+  data-fellcategory="BM"
   data-year="2024"
-  data-date="2024-05-11T10:11:31Z">
+  data-date="2024-05-11T10:11:31Z"
+  data-permalink="/races/2024/the-cake-race/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">The Cake Race 2024</span>
 		<span class="RaceCardSummary">Warm Cake?</span>
@@ -791,8 +895,10 @@
   data-ascent="311"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2024"
-  data-date="2024-05-08T18:32:34Z">
+  data-date="2024-05-08T18:32:34Z"
+  data-permalink="/races/2024/shining-tor/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Shining Tor 2024</span>
 		<span class="RaceCardSummary">Tor-por</span>
@@ -823,8 +929,10 @@
   data-ascent="600"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BM"
   data-year="2024"
-  data-date="2024-04-21T10:31:40Z">
+  data-date="2024-04-21T10:31:40Z"
+  data-permalink="/races/2024/kinder-downfall/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Kinder Downfall 2024</span>
 		<span class="RaceCardSummary">William Clough is my Nemesis</span>
@@ -855,8 +963,10 @@
   data-ascent="340"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2024"
-  data-date="2024-04-17T18:31:38Z">
+  data-date="2024-04-17T18:31:38Z"
+  data-permalink="/races/2024/herod-farm/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Herod Farm 2024</span>
 		<span class="RaceCardSummary">Up and Down and Up and Down</span>
@@ -887,8 +997,10 @@
   data-ascent="433"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BM"
   data-year="2024"
-  data-date="2024-03-23T11:01:22Z">
+  data-date="2024-03-23T11:01:22Z"
+  data-permalink="/races/2024/chicken-run/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Chicken Run 2024</span>
 		<span class="RaceCardSummary">Running Headless</span>
@@ -919,8 +1031,10 @@
   data-ascent="260"
   data-area="Pennines"
   data-racetype="Fell"
+  data-fellcategory="BM"
   data-year="2024"
-  data-date="2024-03-03T11:10:16Z">
+  data-date="2024-03-03T11:10:16Z"
+  data-permalink="/races/2024/ian-roberts-memorial/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Ian Roberts Memorial 2024</span>
 		<span class="RaceCardSummary">Muddy Moors</span>

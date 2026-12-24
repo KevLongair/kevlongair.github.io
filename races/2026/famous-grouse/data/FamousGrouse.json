@@ -1,0 +1,594 @@
+{
+  "filename": "FamousGrouse",
+  "title": "Famous Grouse",
+  "year": 2026,
+  "date": "2026-11-29",
+  "sourceUrl": "https://www.fellrunner.org.uk/results/4d81765f-84a4-490d-b025-8de8d8a1edf8",
+  "sourceKind": "html",
+  "results": [
+    {
+      "position": 1,
+      "name": "Harry Prady",
+      "club": "Pennine Fell Runners",
+      "category": "M",
+      "time": "00:39:25",
+      "status": "finished"
+    },
+    {
+      "position": 2,
+      "name": "James Stubbs",
+      "club": "Pennine Fell Runners",
+      "category": "M",
+      "time": "00:39:41",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Benjamin Westmorland Alexander",
+      "club": "Northampton AC",
+      "category": "M",
+      "time": "00:42:35",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "Duncan Steen",
+      "club": "Pennine Fell Runners",
+      "category": "M40",
+      "time": "00:42:35",
+      "status": "finished"
+    },
+    {
+      "position": 3,
+      "name": "James Summers",
+      "club": "High Peak Triathlon Club",
+      "category": "M",
+      "time": "00:42:35",
+      "status": "finished"
+    },
+    {
+      "position": 6,
+      "name": "Graham Atkins",
+      "club": "Steel City Striders",
+      "category": "M",
+      "time": "00:43:51",
+      "status": "finished"
+    },
+    {
+      "position": 7,
+      "name": "Sam Threadgill",
+      "club": "Todmorden Harriers",
+      "category": "M",
+      "time": "00:44:00",
+      "status": "finished"
+    },
+    {
+      "position": 8,
+      "name": "Mark Shatwell",
+      "club": "Stockport Harriers",
+      "category": "M40",
+      "time": "00:44:01",
+      "status": "finished"
+    },
+    {
+      "position": 9,
+      "name": "Cameron Douglas",
+      "club": "",
+      "category": "M",
+      "time": "00:44:12",
+      "status": "finished"
+    },
+    {
+      "position": 10,
+      "name": "Chris Lilley",
+      "club": "",
+      "category": "M",
+      "time": "00:44:19",
+      "status": "finished"
+    },
+    {
+      "position": 11,
+      "name": "Caleb Harding",
+      "club": "",
+      "category": "M",
+      "time": "00:44:28",
+      "status": "finished"
+    },
+    {
+      "position": 12,
+      "name": "Kev Longair",
+      "club": "",
+      "category": "M40",
+      "time": "00:44:36",
+      "status": "finished"
+    },
+    {
+      "position": 13,
+      "name": "Alex Mason",
+      "club": "",
+      "category": "M50",
+      "time": "00:44:52",
+      "status": "finished"
+    },
+    {
+      "position": 14,
+      "name": "Chris Jackson",
+      "club": "Glossopdale Harriers",
+      "category": "M40",
+      "time": "00:45:09",
+      "status": "finished"
+    },
+    {
+      "position": 15,
+      "name": "Molly Frost",
+      "club": "",
+      "category": "F",
+      "time": "00:45:18",
+      "status": "finished"
+    },
+    {
+      "position": 16,
+      "name": "Paul Banwell",
+      "club": "Mills n Miles RC",
+      "category": "M50",
+      "time": "00:45:44",
+      "status": "finished"
+    },
+    {
+      "position": 17,
+      "name": "Alice Swift",
+      "club": "Pennine Fell Runners",
+      "category": "F40",
+      "time": "00:45:55",
+      "status": "finished"
+    },
+    {
+      "position": 18,
+      "name": "Jordan Burke",
+      "club": "",
+      "category": "M",
+      "time": "00:45:59",
+      "status": "finished"
+    },
+    {
+      "position": 19,
+      "name": "Mark Eastman",
+      "club": "Bollington Harriers",
+      "category": "M",
+      "time": "00:46:29",
+      "status": "finished"
+    },
+    {
+      "position": 20,
+      "name": "Austin Frost",
+      "club": "Dark Peak Fell Runners",
+      "category": "M50",
+      "time": "00:46:56",
+      "status": "finished"
+    },
+    {
+      "position": 21,
+      "name": "Josh Magee",
+      "club": "Sale Harriers",
+      "category": "M",
+      "time": "00:47:05",
+      "status": "finished"
+    },
+    {
+      "position": 22,
+      "name": "Steph Curtis",
+      "club": "Pennine Fell Runners",
+      "category": "F50",
+      "time": "00:47:17",
+      "status": "finished"
+    },
+    {
+      "position": 23,
+      "name": "Victoria Smith",
+      "club": "High Peak Triathlon Club",
+      "category": "F",
+      "time": "00:47:56",
+      "status": "finished"
+    },
+    {
+      "position": 24,
+      "name": "Rob Sykes",
+      "club": "",
+      "category": "M50",
+      "time": "00:48:11",
+      "status": "finished"
+    },
+    {
+      "position": 25,
+      "name": "Jade Harding",
+      "club": "Beeston AC",
+      "category": "F",
+      "time": "00:48:22",
+      "status": "finished"
+    },
+    {
+      "position": 26,
+      "name": "Alister Barnett",
+      "club": "High Peak Triathlon Club",
+      "category": "M",
+      "time": "00:48:37",
+      "status": "finished"
+    },
+    {
+      "position": 27,
+      "name": "Elliot Fifried",
+      "club": "",
+      "category": "M",
+      "time": "00:48:54",
+      "status": "finished"
+    },
+    {
+      "position": 28,
+      "name": "Alexander Ratcliffe",
+      "club": "Marple Runners",
+      "category": "M",
+      "time": "00:49:24",
+      "status": "finished"
+    },
+    {
+      "position": 29,
+      "name": "James Madden",
+      "club": "",
+      "category": "M",
+      "time": "00:49:39",
+      "status": "finished"
+    },
+    {
+      "position": 30,
+      "name": "Bill Lever",
+      "club": "",
+      "category": "M50",
+      "time": "00:49:41",
+      "status": "finished"
+    },
+    {
+      "position": 31,
+      "name": "Neil Colduhain",
+      "club": "Goyt Valley Striders",
+      "category": "M40",
+      "time": "00:49:59",
+      "status": "finished"
+    },
+    {
+      "position": 32,
+      "name": "Gary Devereux",
+      "club": "",
+      "category": "M50",
+      "time": "00:50:03",
+      "status": "finished"
+    },
+    {
+      "position": 33,
+      "name": "Claire Aspinall",
+      "club": "Pennine Fell Runners",
+      "category": "F50",
+      "time": "00:50:08",
+      "status": "finished"
+    },
+    {
+      "position": 34,
+      "name": "Matthew Pink",
+      "club": "Pennine Fell Runners",
+      "category": "M50",
+      "time": "00:50:16",
+      "status": "finished"
+    },
+    {
+      "position": 35,
+      "name": "Tony Lee",
+      "club": "Pennine Fell Runners",
+      "category": "M60",
+      "time": "00:50:21",
+      "status": "finished"
+    },
+    {
+      "position": 36,
+      "name": "Samuel Prior",
+      "club": "Dark Peak Fell Runners",
+      "category": "M",
+      "time": "00:51:17",
+      "status": "finished"
+    },
+    {
+      "position": 37,
+      "name": "James Riley",
+      "club": "Todmorden Harriers",
+      "category": "M50",
+      "time": "00:51:32",
+      "status": "finished"
+    },
+    {
+      "position": 38,
+      "name": "Gemma Cox",
+      "club": "Matlock Athletics Club",
+      "category": "F40",
+      "time": "00:52:07",
+      "status": "finished"
+    },
+    {
+      "position": 39,
+      "name": "Martin Lundy",
+      "club": "Marple Runners",
+      "category": "M60",
+      "time": "00:52:14",
+      "status": "finished"
+    },
+    {
+      "position": 40,
+      "name": "Liz Bass",
+      "club": "Dark Peak Fell Runners",
+      "category": "F60",
+      "time": "00:53:13",
+      "status": "finished"
+    },
+    {
+      "position": 41,
+      "name": "Rich Monkswith",
+      "club": "Delamere Spartans",
+      "category": "M40",
+      "time": "00:53:35",
+      "status": "finished"
+    },
+    {
+      "position": 42,
+      "name": "Chris Harle",
+      "club": "",
+      "category": "M60",
+      "time": "00:53:44",
+      "status": "finished"
+    },
+    {
+      "position": 43,
+      "name": "Jane Mellor",
+      "club": "",
+      "category": "M60",
+      "time": "00:54:23",
+      "status": "finished"
+    },
+    {
+      "position": 44,
+      "name": "Matthias Benzer",
+      "club": "Pennine Fell Runners",
+      "category": "M40",
+      "time": "00:55:01",
+      "status": "finished"
+    },
+    {
+      "position": 45,
+      "name": "Fiona Johnson",
+      "club": "Stockport Harriers",
+      "category": "F40",
+      "time": "00:55:08",
+      "status": "finished"
+    },
+    {
+      "position": 46,
+      "name": "Jane Crowson",
+      "club": "Dark Peak Fell Runners",
+      "category": "F60",
+      "time": "00:55:29",
+      "status": "finished"
+    },
+    {
+      "position": 47,
+      "name": "Graham Barnes",
+      "club": "",
+      "category": "M70",
+      "time": "00:55:57",
+      "status": "finished"
+    },
+    {
+      "position": 48,
+      "name": "Emma Halliday",
+      "club": "",
+      "category": "F",
+      "time": "00:56:05",
+      "status": "finished"
+    },
+    {
+      "position": 49,
+      "name": "Lee Barratt",
+      "club": "Stockport Harriers",
+      "category": "M50",
+      "time": "00:56:39",
+      "status": "finished"
+    },
+    {
+      "position": 50,
+      "name": "David Walker",
+      "club": "",
+      "category": "M60",
+      "time": "00:57:47",
+      "status": "finished"
+    },
+    {
+      "position": 51,
+      "name": "David Madden",
+      "club": "",
+      "category": "M50",
+      "time": "00:58:02",
+      "status": "finished"
+    },
+    {
+      "position": 52,
+      "name": "Carlos Bedson",
+      "club": "Cheshire Hill Racers",
+      "category": "M50",
+      "time": "00:59:02",
+      "status": "finished"
+    },
+    {
+      "position": 53,
+      "name": "James Stockdale",
+      "club": "Marple Runners",
+      "category": "M",
+      "time": "01:00:20",
+      "status": "finished"
+    },
+    {
+      "position": 54,
+      "name": "Vicki Neal",
+      "club": "Jam Butty Shifters",
+      "category": "F50",
+      "time": "01:00:27",
+      "status": "finished"
+    },
+    {
+      "position": 55,
+      "name": "Paul Filby",
+      "club": "Pennine Fell Runners",
+      "category": "M50",
+      "time": "01:00:42",
+      "status": "finished"
+    },
+    {
+      "position": 56,
+      "name": "Michael Voss",
+      "club": "",
+      "category": "M40",
+      "time": "01:00:47",
+      "status": "finished"
+    },
+    {
+      "position": 57,
+      "name": "Chris Jordan",
+      "club": "Belper Harriers",
+      "category": "M50",
+      "time": "01:01:19",
+      "status": "finished"
+    },
+    {
+      "position": 58,
+      "name": "Steve Temple",
+      "club": "KRF",
+      "category": "M60",
+      "time": "01:02:14",
+      "status": "finished"
+    },
+    {
+      "position": 59,
+      "name": "Mark Henderson",
+      "club": "Holmfirth Harriers",
+      "category": "M60",
+      "time": "01:02:18",
+      "status": "finished"
+    },
+    {
+      "position": 60,
+      "name": "Alan Bocking",
+      "club": "Cheshire Hill Racers",
+      "category": "M70",
+      "time": "01:02:26",
+      "status": "finished"
+    },
+    {
+      "position": 61,
+      "name": "Simon Bolton",
+      "club": "Cheshire Hill Racers",
+      "category": "M60",
+      "time": "01:03:08",
+      "status": "finished"
+    },
+    {
+      "position": 62,
+      "name": "Adrian Frost",
+      "club": "Trentham RC",
+      "category": "M60",
+      "time": "01:05:14",
+      "status": "finished"
+    },
+    {
+      "position": 63,
+      "name": "Peter Browning",
+      "club": "Clayton-le-Moors Harriers",
+      "category": "M60",
+      "time": "01:05:16",
+      "status": "finished"
+    },
+    {
+      "position": 64,
+      "name": "Chelsea Shoesmith",
+      "club": "",
+      "category": "F",
+      "time": "01:06:38",
+      "status": "finished"
+    },
+    {
+      "position": 65,
+      "name": "Keith Holmes",
+      "club": "Dark Peak Fell Runners",
+      "category": "M70",
+      "time": "01:06:49",
+      "status": "finished"
+    },
+    {
+      "position": 66,
+      "name": "Peter Macfarlane",
+      "club": "Dark Peak Fell Runners",
+      "category": "M70",
+      "time": "01:07:27",
+      "status": "finished"
+    },
+    {
+      "position": 67,
+      "name": "Elaine Rose-Fleuriot",
+      "club": "Pennine Fell Runners",
+      "category": "F60",
+      "time": "01:08:49",
+      "status": "finished"
+    },
+    {
+      "position": 68,
+      "name": "Henry Wilkinson",
+      "club": "",
+      "category": "M",
+      "time": "01:09:01",
+      "status": "finished"
+    },
+    {
+      "position": 69,
+      "name": "Ian Ankers",
+      "club": "Staffordshire Moorlands AC",
+      "category": "M70",
+      "time": "01:11:00",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Ariadne Lindahl",
+      "club": "",
+      "category": "F",
+      "time": "01:11:49",
+      "status": "finished"
+    },
+    {
+      "position": 70,
+      "name": "Katy Douglas",
+      "club": "",
+      "category": "F",
+      "time": "01:11:49",
+      "status": "finished"
+    },
+    {
+      "position": 72,
+      "name": "Mick Fowler",
+      "club": "Matlock Athletics Club",
+      "category": "M70",
+      "time": "01:12:43",
+      "status": "finished"
+    },
+    {
+      "position": 73,
+      "name": "Mark Ferguson",
+      "club": "",
+      "category": "M40",
+      "time": "01:14:32",
+      "status": "finished"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hesket Newmarket on Kev Longair</title>
+		<link>https://www.kevlongair.com/locations/hesket-newmarket/</link>
+		<description>Recent content in Hesket Newmarket on Kev Longair</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 12 Sep 2026 10:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.kevlongair.com/locations/hesket-newmarket/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Old Crown Round 2026</title>
+				<link>https://www.kevlongair.com/races/2026/old-crown-round/</link>
+				<pubDate>Sat, 12 Sep 2026 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2026/old-crown-round/</guid>
+				<description>Round and Around</description>
+			</item>
+	</channel>
+</rss>

@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://www.kevlongair.com/years/2025/">
 <meta property="og:type" content="website">
 
-      <link rel="stylesheet" href="/css/main.min.94832b209e7c3220a9642913acc4d814cf5c3f0789ca4b3fddab1c1131f4d5ad.css" integrity="sha256-lIMrIJ58MiCpZCkTrMTYFM9cPweJyks/3ascETH01a0=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/main.min.58458857cb05b2ac02d78706709c2b6a38cce14ed542c420ef5695f930db2c95.css" integrity="sha256-WEWIV8sFsqwC14cGcJwrajjM4U7VQsQg71aV&#43;TDbLJU=" crossorigin="anonymous">
 
 
       <script src="/js/main.27e904fb8fa5d442aea06f6d485e49db3d1ce0522c7238ad333339f21a5a97e5.js" integrity="sha256-J&#43;kE&#43;4&#43;l1EKuoG9tSF5J2z0c4FIscjitMzM58hpal&#43;U=" crossorigin="anonymous"></script>
@@ -147,7 +147,80 @@
   </ol>
 </nav>
 
-  <h1>2025</h1>
+  <h1>2025</h1><section class="YearPerformance" data-year-performance hidden
+  data-year="2025"
+  data-src="/years/performance.json"
+  aria-label="Year performance">
+  <h2 class="YearPerformanceHeading">Performance</h2>
+  <div class="YearPerformanceStats" data-yp="stats" aria-live="polite"></div>
+  <div class="YearPerformanceControls" aria-label="Year performance filters">
+    <div class="YearPerformanceControl" data-yp="type-wrap">
+      <label class="YearPerformanceControlLabel" for="yp-type">Race type</label>
+      <select id="yp-type" class="YearPerformanceSelect" data-yp="type">
+        <option value="">All types</option>
+        <option value="Fell">Fell</option>
+        <option value="Road">Road</option>
+      </select>
+    </div>
+    <div class="YearPerformanceControl" data-yp="fell-wrap">
+      <label class="YearPerformanceControlLabel" for="yp-fell">Fell category</label>
+      <select id="yp-fell" class="YearPerformanceSelect" data-yp="fell">
+        <option value="">All fell categories</option>
+        <option value="AL">AL</option>
+        <option value="AM">AM</option>
+        <option value="AS">AS</option>
+        <option value="BL">BL</option>
+        <option value="BM">BM</option>
+        <option value="BS">BS</option>
+      </select>
+    </div>
+    <div class="YearPerformanceControl">
+      <label class="YearPerformanceControlLabel" for="yp-sort">Chart order</label>
+      <select id="yp-sort" class="YearPerformanceSelect" data-yp="sort">
+        <option value="date" selected>Date</option>
+        <option value="gad">GAD speed</option>
+        <option value="vam">VAM</option>
+      </select>
+    </div>
+  </div>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">GAD speed and VAM</h3>
+      <p class="YearPerformancePanelSub">Left axis is grade-adjusted speed. Right axis is race-average VAM. Click a point to open the race.</p>
+    </header>
+    <div class="YearPerformanceChart" data-yp="chart"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Cumulative distance, ascent, and hours</h3>
+      <p class="YearPerformancePanelSub">Running totals through the year in date order.</p>
+    </header>
+    <div class="YearPerformanceChart" data-yp="cumulative"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Race-type mix</h3>
+    </header>
+    <div class="YearPerformanceMix" data-yp="type-mix"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Fell-category mix</h3>
+      <p class="YearPerformancePanelSub">Climb rate against the FRA bands of 50 m/km for A races and 25 m/km for B races.</p>
+    </header>
+    <div class="YearPerformanceMix" data-yp="fell-mix"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Climb rate and GAD speed</h3>
+      <p class="YearPerformancePanelSub">Ascent per kilometre against GAD speed.</p>
+    </header>
+    <div class="YearPerformanceChart" data-yp="scatter"></div>
+  </article>
+  <div class="YearPerformanceTooltip" data-yp="tooltip" hidden></div>
+</section>
+<script src="/js/vendor/d3/d3.min.912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1.js" integrity="sha256-kSERCY6plQOm9JZzYdK73J2/WM&#43;cZ4yOJ&#43;WwLRoH8ME=" crossorigin="anonymous" defer></script>
+<script src="/js/yearperformance.6f3c277cb797a02d296f2f7d89db6de6366a0226d117416b7ebbd731d25a9bee.js" integrity="sha256-bzwnfLeXoC0pby99idtt5jZqAibRF0FrfrvXMdJam&#43;4=" crossorigin="anonymous" defer></script>
 <div class="RaceListControls">
   <label>Sort
     <select name="race-sort">
@@ -168,13 +241,6 @@
       <option value="Yorkshire Dales">Yorkshire Dales</option>
     </select>
   </label>
-  <label>Fell / road
-    <select name="race-racetype">
-      <option value="">All</option>
-      <option value="Fell">Fell</option>
-      <option value="Road">Road</option>
-    </select>
-  </label>
 </div>
 <p class="RaceListEmpty" hidden>No races match these filters.</p>
 <div class="RaceCardList">
@@ -184,8 +250,10 @@
   data-ascent="1220"
   data-area="South Pennines"
   data-racetype="Fell"
+  data-fellcategory="BL"
   data-year="2025"
-  data-date="2025-12-13T09:00:45Z">
+  data-date="2025-12-13T09:00:45Z"
+  data-permalink="/races/2025/moors-the-merrier/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Moors the Merrier 2025</span>
 		<span class="RaceCardSummary">Moor-ish</span>
@@ -216,8 +284,10 @@
   data-ascent="325"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2025"
-  data-date="2025-12-07T11:01:30Z">
+  data-date="2025-12-07T11:01:30Z"
+  data-permalink="/races/2025/gravy-pud/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Gravy Pud 2025</span>
 		<span class="RaceCardSummary">Pudding in the Effort</span>
@@ -248,8 +318,10 @@
   data-ascent="335"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2025"
-  data-date="2025-11-30T11:02:01Z">
+  data-date="2025-11-30T11:02:01Z"
+  data-permalink="/races/2025/famous-grouse/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Famous Grouse 2025</span>
 		<span class="RaceCardSummary">Iced Grouse</span>
@@ -280,8 +352,10 @@
   data-ascent="250"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2025"
-  data-date="2025-11-23T11:00:37Z">
+  data-date="2025-11-23T11:00:37Z"
+  data-permalink="/races/2025/padfield/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Padfield 2025</span>
 		<span class="RaceCardSummary">Wet Pad</span>
@@ -312,8 +386,10 @@
   data-ascent="1473"
   data-area="South Pennines"
   data-racetype="Fell"
+  data-fellcategory="AL"
   data-year="2025"
-  data-date="2025-11-15T10:12:55Z">
+  data-date="2025-11-15T10:12:55Z"
+  data-permalink="/races/2025/tour-of-pendle/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Tour of Pendle 2025</span>
 		<span class="RaceCardSummary">Claggy</span>
@@ -344,11 +420,13 @@
   data-ascent="460"
   data-area="South Lanarkshire"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2025"
-  data-date="2025-11-01T12:00:03Z">
+  data-date="2025-11-01T12:00:03Z"
+  data-permalink="/races/2025/tinto/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Tinto 2025</span>
-		<span class="RaceCardSummary">Soup &amp; Pie *&amp;* Cake!</span>
+		<span class="RaceCardSummary">Soup &amp; Pie &amp; Cake!</span>
 <div class="RaceInfo">
     <span class="RaceInfoDatum RaceInfoDistance">
       <svg class="svg-icon" aria-hidden="true" focusable="false"><use href="#distance"/></svg>
@@ -376,8 +454,10 @@
   data-ascent="262"
   data-area="Cheshire"
   data-racetype="Road"
+  data-fellcategory=""
   data-year="2025"
-  data-date="2025-10-26T09:00:01Z">
+  data-date="2025-10-26T09:00:01Z"
+  data-permalink="/races/2025/macclesfield-half/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Macclesfield Half 2025</span>
 		<span class="RaceCardSummary">Not By Half</span>
@@ -408,8 +488,10 @@
   data-ascent="520"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2025"
-  data-date="2025-09-28T10:00:01Z">
+  data-date="2025-09-28T10:00:01Z"
+  data-permalink="/races/2025/ilam/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Ilam Three Peaks 2025</span>
 		<span class="RaceCardSummary">Thorpedo</span>
@@ -440,8 +522,10 @@
   data-ascent="1830"
   data-area="Yorkshire Dales"
   data-racetype="Fell"
+  data-fellcategory="AL"
   data-year="2025"
-  data-date="2025-08-17T10:00:22Z">
+  data-date="2025-08-17T10:00:22Z"
+  data-permalink="/races/2025/sedbergh/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Sedbergh Hills 2025</span>
 		<span class="RaceCardSummary">Water Problem</span>
@@ -472,8 +556,10 @@
   data-ascent="260"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2025"
-  data-date="2025-08-13T18:30:49Z">
+  data-date="2025-08-13T18:30:49Z"
+  data-permalink="/races/2025/eccles-pike/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Eccles Pike 2025</span>
 		<span class="RaceCardSummary">Warming Up</span>
@@ -504,8 +590,10 @@
   data-ascent="1006"
   data-area="Lake District"
   data-racetype="Fell"
+  data-fellcategory="AM"
   data-year="2025"
-  data-date="2025-07-20T10:58:17Z">
+  data-date="2025-07-20T10:58:17Z"
+  data-permalink="/races/2025/kentmere-horseshoe/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Kentmere Horseshoe 2025</span>
 		<span class="RaceCardSummary">Rained Out</span>
@@ -536,8 +624,10 @@
   data-ascent="180"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2025"
-  data-date="2025-07-12T13:30:56Z">
+  data-date="2025-07-12T13:30:56Z"
+  data-permalink="/races/2025/charlesworth-and-chisworth-carnival/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Charlesworth and Chisworth Carnival 2025</span>
 		<span class="RaceCardSummary">Hot Hot Hot</span>
@@ -568,8 +658,10 @@
   data-ascent="373"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2025"
-  data-date="2025-07-10T18:35:36Z">
+  data-date="2025-07-10T18:35:36Z"
+  data-permalink="/races/2025/big-stone/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Big Stone 2025</span>
 		<span class="RaceCardSummary">Big Whoop</span>
@@ -600,8 +692,10 @@
   data-ascent="400"
   data-area="South Pennines"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2025"
-  data-date="2025-07-04T18:15:49Z">
+  data-date="2025-07-04T18:15:49Z"
+  data-permalink="/races/2025/aldermans-ascent/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Aldermans Ascent 2025</span>
 		<span class="RaceCardSummary">Ascendency</span>
@@ -632,8 +726,10 @@
   data-ascent="2130"
   data-area="Lake District"
   data-racetype="Fell"
+  data-fellcategory="AL"
   data-year="2025"
-  data-date="2025-06-21T10:04:57Z">
+  data-date="2025-06-21T10:04:57Z"
+  data-permalink="/races/2025/great-lakes/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Great Lakes 2025</span>
 		<span class="RaceCardSummary">Great Send Off</span>
@@ -664,8 +760,10 @@
   data-ascent="280"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2025"
-  data-date="2025-06-03T18:34:52Z">
+  data-date="2025-06-03T18:34:52Z"
+  data-permalink="/races/2025/burbage-skyline/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Burbage Skyline 2025</span>
 		<span class="RaceCardSummary">Cold but Fun</span>
@@ -696,8 +794,10 @@
   data-ascent="200"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2025"
-  data-date="2025-05-18T10:01:04Z">
+  data-date="2025-05-18T10:01:04Z"
+  data-permalink="/races/2025/lantern-pike-dash/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Lantern Pike Dash 2025</span>
 		<span class="RaceCardSummary">Three Days - Part Three</span>
@@ -728,8 +828,10 @@
   data-ascent="564"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2025"
-  data-date="2025-05-17T09:59:45Z">
+  data-date="2025-05-17T09:59:45Z"
+  data-permalink="/races/2025/mount-famine/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Mount Famine 2025</span>
 		<span class="RaceCardSummary">Three Days - Part Two</span>
@@ -760,8 +862,10 @@
   data-ascent="200"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BS"
   data-year="2025"
-  data-date="2025-05-16T18:30:58Z">
+  data-date="2025-05-16T18:30:58Z"
+  data-permalink="/races/2025/may-queen/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">May Queen 2025</span>
 		<span class="RaceCardSummary">Three Days - Part 1</span>
@@ -792,8 +896,10 @@
   data-ascent="452"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AM"
   data-year="2025"
-  data-date="2025-04-27T07:59:20Z">
+  data-date="2025-04-27T07:59:20Z"
+  data-permalink="/races/2025/bleaklow-blitz/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Bleaklow Blitz 2025</span>
 		<span class="RaceCardSummary">Poor Turnout</span>
@@ -824,8 +930,10 @@
   data-ascent="340"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2025"
-  data-date="2025-04-16T18:29:53Z">
+  data-date="2025-04-16T18:29:53Z"
+  data-permalink="/races/2025/herod-farm/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Herod Farm 2025</span>
 		<span class="RaceCardSummary">Take That 2012</span>
@@ -856,8 +964,10 @@
   data-ascent="900"
   data-area="South Pennines"
   data-racetype="Fell"
+  data-fellcategory="BL"
   data-year="2025"
-  data-date="2025-04-05T08:59:01Z">
+  data-date="2025-04-05T08:59:01Z"
+  data-permalink="/races/2025/oldham-five-trigs/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Oldham Five Trigs 2025</span>
 		<span class="RaceCardSummary">Trig-y</span>
@@ -888,8 +998,10 @@
   data-ascent="451"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="BM"
   data-year="2025"
-  data-date="2025-03-22T11:00:25Z">
+  data-date="2025-03-22T11:00:25Z"
+  data-permalink="/races/2025/chicken-run/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Chicken Run 2025</span>
 		<span class="RaceCardSummary">Scratch</span>
@@ -920,8 +1032,10 @@
   data-ascent="450"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AS"
   data-year="2025"
-  data-date="2025-03-09T11:04:09Z">
+  data-date="2025-03-09T11:04:09Z"
+  data-permalink="/races/2025/wolfs-pit/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Wolfs Pit 2025</span>
 		<span class="RaceCardSummary">Wolf-ing It Down</span>
@@ -952,8 +1066,10 @@
   data-ascent="1370"
   data-area="Peak District"
   data-racetype="Fell"
+  data-fellcategory="AL"
   data-year="2025"
-  data-date="2025-02-02T10:59:59Z">
+  data-date="2025-02-02T10:59:59Z"
+  data-permalink="/races/2025/dovedale-big-daddy/">
 	<div class="RaceCard">
 		<span class="RaceCardTitle">Dovedale Big Daddy 2025</span>
 		<span class="RaceCardSummary">Limestone Long</span>

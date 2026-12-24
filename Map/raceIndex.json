@@ -782,5 +782,453 @@
     "title": "Wolfs Pit 2025",
     "track": "/races/2025/wolfs-pit/data/WolfsPit.geojson",
     "year": 2025
+  },
+  "2026/AldermansAscent": {
+    "ascent": 400,
+    "category": "AS",
+    "distance": 8.5,
+    "draft": false,
+    "mapname": "AldermansAscent",
+    "permalink": "/races/2026/aldermans-ascent/",
+    "racedate": "2026-07-25T11:02:40Z",
+    "start": [
+      -2.00763,
+      53.542213
+    ],
+    "title": "Aldermans Ascent 2026",
+    "track": "/races/2026/aldermans-ascent/data/AldermansAscent.geojson",
+    "year": 2026
+  },
+  "2026/BlackstoneEdge": {
+    "ascent": 366,
+    "category": "AS",
+    "distance": 5.6,
+    "draft": false,
+    "mapname": "BlackstoneEdge",
+    "permalink": "/races/2026/blackstone-edge/",
+    "racedate": "2026-04-18T11:30:14Z",
+    "start": [
+      -2.072825,
+      53.645061
+    ],
+    "title": "Blackstone Edge 2026",
+    "track": "/races/2026/blackstone-edge/data/BlackstoneEdge.geojson",
+    "year": 2026
+  },
+  "2026/Blencathra": {
+    "ascent": 825,
+    "category": "AM",
+    "distance": 13,
+    "draft": false,
+    "mapname": "Blencathra",
+    "permalink": "/races/2026/blencathra/",
+    "racedate": "2026-06-28T10:20:24Z",
+    "start": [
+      -2.992938,
+      54.663926
+    ],
+    "title": "Blencathra 2026",
+    "track": "/races/2026/blencathra/data/Blencathra.geojson",
+    "year": 2026
+  },
+  "2026/BurbageSkyline": {
+    "ascent": 280,
+    "category": "BS",
+    "distance": 9.9,
+    "draft": false,
+    "mapname": "BurbageSkyline",
+    "permalink": "/races/2026/burbage-skyline/",
+    "racedate": "2026-06-02T18:34:12Z",
+    "start": [
+      -1.591653,
+      53.323596
+    ],
+    "title": "Burbage Skyline 2026",
+    "track": "/races/2026/burbage-skyline/data/BurbageSkyline.geojson",
+    "year": 2026
+  },
+  "2026/ChickenRun": {
+    "ascent": 433,
+    "category": "BM",
+    "distance": 13.4,
+    "draft": false,
+    "mapname": "ChickenRun",
+    "permalink": "/races/2026/chicken-run/",
+    "racedate": "2026-03-14T11:02:03Z",
+    "start": [
+      -1.953976,
+      53.382697
+    ],
+    "title": "Chicken Run 2026",
+    "track": "/races/2026/chicken-run/data/ChickenRun.geojson",
+    "year": 2026
+  },
+  "2026/DoctorsGate": {
+    "ascent": 1000,
+    "category": "AL",
+    "distance": 20.5,
+    "draft": false,
+    "mapname": "DoctorsGate",
+    "permalink": "/races/2026/doctors-gate/",
+    "racedate": "2026-02-21T11:01:11Z",
+    "start": [
+      -1.934266,
+      53.449971
+    ],
+    "title": "Doctors Gate 2026",
+    "track": "/races/2026/doctors-gate/data/DoctorsGate.geojson",
+    "year": 2026
+  },
+  "2026/DovedaleBigDaddy": {
+    "ascent": 1370,
+    "category": "AL",
+    "distance": 20.4,
+    "draft": false,
+    "mapname": "DovedaleBigDaddy",
+    "permalink": "/races/2026/dovedale-big-daddy/",
+    "racedate": "2026-02-01T11:00:01Z",
+    "start": [
+      -1.801998,
+      53.055631
+    ],
+    "title": "Dovedale Big Daddy 2026",
+    "track": "/races/2026/dovedale-big-daddy/data/DovedaleBigDaddy.geojson",
+    "year": 2026
+  },
+  "2026/EcclesPike": {
+    "ascent": 260,
+    "category": "AS",
+    "distance": 5.2,
+    "draft": false,
+    "mapname": "EcclesPike",
+    "permalink": "/races/2026/eccles-pike/",
+    "racedate": "2026-08-12T18:31:45Z",
+    "start": [
+      -1.964889,
+      53.336365
+    ],
+    "title": "Eccles Pike 2026",
+    "track": "/races/2026/eccles-pike/data/EcclesPike.geojson",
+    "year": 2026
+  },
+  "2026/EdaleSkyline": {
+    "ascent": 1373,
+    "category": "AL",
+    "distance": 34,
+    "draft": false,
+    "mapname": "EdaleSkyline",
+    "permalink": "/races/2026/edale-skyline/",
+    "racedate": "2026-03-22T10:33:12Z",
+    "start": [
+      -1.816988,
+      53.372963
+    ],
+    "title": "Edale Skyline 2026",
+    "track": "/races/2026/edale-skyline/data/EdaleSkyline.geojson",
+    "year": 2026
+  },
+  "2026/Ennerdale": {
+    "ascent": 2290,
+    "category": "AL",
+    "distance": 36.8,
+    "draft": false,
+    "mapname": "Ennerdale",
+    "permalink": "/races/2026/ennerdale/",
+    "racedate": "2026-06-06T10:00:27Z",
+    "start": [
+      -3.40705,
+      54.528904
+    ],
+    "title": "Ennerdale 2026",
+    "track": "/races/2026/ennerdale/data/Ennerdale.geojson",
+    "year": 2026
+  },
+  "2026/FamousGrouse": {
+    "ascent": 335,
+    "category": "BS",
+    "distance": 8.4,
+    "draft": false,
+    "mapname": "FamousGrouse",
+    "permalink": "/races/2026/famous-grouse/",
+    "racedate": "2026-11-29T11:03:19Z",
+    "start": [
+      -1.965187,
+      53.37826
+    ],
+    "title": "Famous Grouse 2026",
+    "track": "/races/2026/famous-grouse/data/FamousGrouse.geojson",
+    "year": 2026
+  },
+  "2026/GravyPud": {
+    "ascent": 305,
+    "category": "BS",
+    "distance": 8,
+    "draft": false,
+    "mapname": "GravyPud",
+    "permalink": "/races/2026/gravy-pud/",
+    "racedate": "2026-12-06T11:00:14Z",
+    "start": [
+      -1.973948,
+      53.474139
+    ],
+    "title": "Gravy Pud 2026",
+    "track": "/races/2026/gravy-pud/data/GravyPud.geojson",
+    "year": 2026
+  },
+  "2026/GreatHucklow": {
+    "ascent": 335,
+    "category": "BM",
+    "distance": 10.1,
+    "draft": false,
+    "mapname": "GreatHucklow",
+    "permalink": "/races/2026/great-hucklow/",
+    "racedate": "2026-07-05T10:00:50Z",
+    "start": [
+      -1.733959,
+      53.298489
+    ],
+    "title": "Great Hucklow 2026",
+    "track": "/races/2026/great-hucklow/data/GreatHucklow.geojson",
+    "year": 2026
+  },
+  "2026/GroovyKinderLove": {
+    "ascent": 1270,
+    "category": "AL",
+    "distance": 24.5,
+    "draft": false,
+    "mapname": "GroovyKinderLove",
+    "permalink": "/races/2026/groovy-kinder-love/",
+    "racedate": "2026-09-05T10:00:04Z",
+    "start": [
+      -1.941314,
+      53.377327
+    ],
+    "title": "Groovy Kinder Love 2026",
+    "track": "/races/2026/groovy-kinder-love/data/GroovyKinderLove.geojson",
+    "year": 2026
+  },
+  "2026/HighPeak40": {
+    "ascent": 1800,
+    "category": "",
+    "distance": 64.8,
+    "draft": false,
+    "mapname": "HighPeak40",
+    "permalink": "/races/2026/high-peak-40/",
+    "racedate": "2026-09-19T07:00:28Z",
+    "start": [
+      -1.918902,
+      53.254416
+    ],
+    "title": "High Peak 40 2026",
+    "track": "/races/2026/high-peak-40/data/HighPeak40.geojson",
+    "year": 2026
+  },
+  "2026/Jura": {
+    "ascent": 2370,
+    "category": "AL",
+    "distance": 28,
+    "draft": false,
+    "mapname": "Jura",
+    "permalink": "/races/2026/jura/",
+    "racedate": "2026-05-23T09:30:01Z",
+    "start": [
+      -5.950347,
+      55.83271
+    ],
+    "title": "Jura 2026",
+    "track": "/races/2026/jura/data/Jura.geojson",
+    "year": 2026
+  },
+  "2026/KirkcaldyHalf": {
+    "ascent": 350,
+    "category": "Half Marathon",
+    "distance": 21.1,
+    "draft": false,
+    "mapname": "KirkcaldyHalf",
+    "permalink": "/races/2026/kirkcaldy-half/",
+    "racedate": "2026-08-30T09:00:03Z",
+    "start": [
+      -3.171796,
+      56.10731
+    ],
+    "title": "Kirkcaldy Half 2026",
+    "track": "/races/2026/kirkcaldy-half/data/KirkcaldyHalf.geojson",
+    "year": 2026
+  },
+  "2026/LangdaleHorseshoe": {
+    "ascent": 1450,
+    "category": "AL",
+    "distance": 21.1,
+    "draft": false,
+    "mapname": "LangdaleHorseshoe",
+    "permalink": "/races/2026/langdale-horseshoe/",
+    "racedate": "2026-10-10T10:00:46Z",
+    "start": [
+      -3.103446,
+      54.444734
+    ],
+    "title": "Langdale Horseshoe 2026",
+    "track": "/races/2026/langdale-horseshoe/data/LangdaleHorseshoe.geojson",
+    "year": 2026
+  },
+  "2026/MoorsTheMerrier": {
+    "ascent": 1220,
+    "category": "BL",
+    "distance": 34,
+    "draft": false,
+    "mapname": "MoorsTheMerrier",
+    "permalink": "/races/2026/moors-the-merrier/",
+    "racedate": "2026-12-12T09:00:50Z",
+    "start": [
+      -1.984139,
+      53.733691
+    ],
+    "title": "Moors the Merrier 2026",
+    "track": "/races/2026/moors-the-merrier/data/MoorsTheMerrier.geojson",
+    "year": 2026
+  },
+  "2026/MountFamine": {
+    "ascent": 480,
+    "category": "AS",
+    "distance": 8,
+    "draft": false,
+    "mapname": "MountFamine",
+    "permalink": "/races/2026/mount-famine/",
+    "racedate": "2026-05-16T10:04:14Z",
+    "start": [
+      -1.933177,
+      53.37679
+    ],
+    "title": "Mount Famine 2026",
+    "track": "/races/2026/mount-famine/data/MountFamine.geojson",
+    "year": 2026
+  },
+  "2026/OldCrownRound": {
+    "ascent": 2000,
+    "category": "AL",
+    "distance": 32,
+    "draft": false,
+    "mapname": "OldCrownRound",
+    "permalink": "/races/2026/old-crown-round/",
+    "racedate": "2026-09-12T10:06:51Z",
+    "start": [
+      -3.025065,
+      54.738294
+    ],
+    "title": "Old Crown Round 2026",
+    "track": "/races/2026/old-crown-round/data/OldCrownRound.geojson",
+    "year": 2026
+  },
+  "2026/Saddleworth15Res": {
+    "ascent": 1876,
+    "category": "",
+    "distance": 60,
+    "draft": false,
+    "mapname": "Saddleworth15Res",
+    "permalink": "/races/2026/saddleworth-15-res/",
+    "racedate": "2026-03-07T08:00:38Z",
+    "start": [
+      -2.023053,
+      53.528263
+    ],
+    "title": "Saddleworth 15 Res's 2026",
+    "track": "/races/2026/saddleworth-15-res/data/Saddleworth15Res.geojson",
+    "year": 2026
+  },
+  "2026/Sedbergh": {
+    "ascent": 1830,
+    "category": "AL",
+    "distance": 22.5,
+    "draft": false,
+    "mapname": "Sedbergh",
+    "permalink": "/races/2026/sedbergh/",
+    "racedate": "2026-08-16T10:00:02Z",
+    "start": [
+      -2.530454,
+      54.324893
+    ],
+    "title": "Sedbergh Hills 2026",
+    "track": "/races/2026/sedbergh/data/Sedbergh.geojson",
+    "year": 2026
+  },
+  "2026/TheCakeRace": {
+    "ascent": 518,
+    "category": "BM",
+    "distance": 16,
+    "draft": false,
+    "mapname": "TheCakeRace",
+    "permalink": "/races/2026/the-cake-race/",
+    "racedate": "2026-05-02T10:00:55Z",
+    "start": [
+      -1.989072,
+      53.569827
+    ],
+    "title": "The Cake Race 2026",
+    "track": "/races/2026/the-cake-race/data/TheCakeRace.geojson",
+    "year": 2026
+  },
+  "2026/TourOfPendle": {
+    "ascent": 1473,
+    "category": "AL",
+    "distance": 27,
+    "draft": false,
+    "mapname": "TourOfPendle",
+    "permalink": "/races/2026/tour-of-pendle/",
+    "racedate": "2026-11-21T10:16:08Z",
+    "start": [
+      -2.271382,
+      53.857393
+    ],
+    "title": "Tour of Pendle 2026",
+    "track": "/races/2026/tour-of-pendle/data/TourOfPendle.geojson",
+    "year": 2026
+  },
+  "2026/Trigger": {
+    "ascent": 1650,
+    "category": "AL",
+    "distance": 33,
+    "draft": false,
+    "mapname": "Trigger",
+    "permalink": "/races/2026/trigger/",
+    "racedate": "2026-01-11T08:40:51Z",
+    "start": [
+      -1.934279,
+      53.590995
+    ],
+    "title": "Trigger 2026",
+    "track": "/races/2026/trigger/data/Trigger.geojson",
+    "year": 2026
+  },
+  "2026/Wasdale": {
+    "ascent": 2750,
+    "category": "AL",
+    "distance": 34,
+    "draft": false,
+    "mapname": "Wasdale",
+    "permalink": "/races/2026/wasdale/",
+    "racedate": "2026-07-11T10:01:47Z",
+    "start": [
+      -3.259561,
+      54.453578
+    ],
+    "title": "Wasdale 2026",
+    "track": "/races/2026/wasdale/data/Wasdale.geojson",
+    "year": 2026
+  },
+  "2026/WindgatherAfterDark": {
+    "ascent": 175,
+    "category": "BS",
+    "distance": 5.1,
+    "draft": false,
+    "mapname": "WindgatherAfterDark",
+    "permalink": "/races/2026/windgather-after-dark/",
+    "racedate": "2026-12-04T19:00:02Z",
+    "start": [
+      -2.01833,
+      53.314291
+    ],
+    "title": "Windgather After Dark 2026",
+    "track": "/races/2026/windgather-after-dark/data/WindgatherAfterDark.geojson",
+    "year": 2026
   }
 }

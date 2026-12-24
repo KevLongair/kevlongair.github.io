@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://www.kevlongair.com/races/2025/macclesfield-half/">
 <meta property="og:type" content="website">
 
-      <link rel="stylesheet" href="/css/main.min.94832b209e7c3220a9642913acc4d814cf5c3f0789ca4b3fddab1c1131f4d5ad.css" integrity="sha256-lIMrIJ58MiCpZCkTrMTYFM9cPweJyks/3ascETH01a0=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/main.min.58458857cb05b2ac02d78706709c2b6a38cce14ed542c420ef5695f930db2c95.css" integrity="sha256-WEWIV8sFsqwC14cGcJwrajjM4U7VQsQg71aV&#43;TDbLJU=" crossorigin="anonymous">
 
 
       <script src="/js/main.27e904fb8fa5d442aea06f6d485e49db3d1ce0522c7238ad333339f21a5a97e5.js" integrity="sha256-J&#43;kE&#43;4&#43;l1EKuoG9tSF5J2z0c4FIscjitMzM58hpal&#43;U=" crossorigin="anonymous"></script>
@@ -217,7 +217,104 @@
 			</span>
 		</a>
 	</section>
-	<script src="/js/track.js" defer></script>
+	<script src="/js/track.js" defer></script><section class="RaceResults" data-race-results hidden
+	data-results="/races/2025/macclesfield-half/data/MacclesfieldHalf.json"
+	data-title="Macclesfield Half 2025"
+	data-distance="21.1"
+	data-ascent="262"
+	aria-label="Race results">
+	<h2 class="RaceSectionHeading">Results</h2>
+	<p class="RaceResultsCourseNote" data-rr="course-note"></p>
+
+	<div class="RaceResultsControls" aria-label="Results filters">
+		<div class="RaceResultsControl">
+			<span class="RaceResultsControlLabel">Class</span>
+			<div class="RaceResultsSeg" data-rr="gender" role="group" aria-label="Filter by gender class">
+				<button type="button" class="seg-btn is-active" data-gender="All" aria-pressed="true">All</button>
+				<button type="button" class="seg-btn" data-gender="Male" aria-pressed="false">Male</button>
+				<button type="button" class="seg-btn" data-gender="Female" aria-pressed="false">Female</button>
+			</div>
+		</div>
+		<div class="RaceResultsControl">
+			<label class="RaceResultsControlLabel" for="rr-cat-baa7cf828572a5709ce65452ec84202b">Age category</label>
+			<select id="rr-cat-baa7cf828572a5709ce65452ec84202b" class="RaceResultsSelect" data-rr="cat">
+				<option value="All">All categories</option>
+			</select>
+		</div>
+		<div class="RaceResultsControl">
+			<label class="RaceResultsControlLabel" for="rr-club-baa7cf828572a5709ce65452ec84202b">Club</label>
+			<input type="search" id="rr-club-baa7cf828572a5709ce65452ec84202b" class="RaceResultsInput" data-rr="club" list="rr-club-list-baa7cf828572a5709ce65452ec84202b" placeholder="All clubs…" autocomplete="off">
+			<datalist id="rr-club-list-baa7cf828572a5709ce65452ec84202b" data-rr="club-list"></datalist>
+		</div>
+		<div class="RaceResultsControl">
+			<label class="RaceResultsControlLabel" for="rr-runner-baa7cf828572a5709ce65452ec84202b">Runner</label>
+			<input type="search" id="rr-runner-baa7cf828572a5709ce65452ec84202b" class="RaceResultsInput" data-rr="runner" placeholder="Search name…" autocomplete="off">
+		</div>
+		<div class="RaceResultsControl RaceResultsControl--action">
+			<button type="button" class="RaceResultsBtn" data-rr="reset">Reset filters</button>
+		</div>
+	</div>
+
+	<div class="RaceResultsStats" data-rr="stats" aria-live="polite"></div>
+
+	<article class="RaceResultsPanel">
+		<header class="RaceResultsPanelHeader">
+			<div>
+				<h3 class="RaceResultsPanelTitle">Results table</h3>
+				<p class="RaceResultsPanelSub">Click column headers to sort. Click a row to highlight on the charts.</p>
+			</div>
+		</header>
+		<div class="RaceResultsTableWrap" data-rr="table"></div>
+		<details class="RaceResultsDnf" data-rr="dnf-details" hidden>
+			<summary data-rr="dnf-summary">Non-finishers (DNF)</summary>
+			<div class="RaceResultsTableWrap" data-rr="dnf-table"></div>
+		</details>
+	</article>
+
+	<article class="RaceResultsPanel">
+		<header class="RaceResultsPanelHeader">
+			<div>
+				<h3 class="RaceResultsPanelTitle">Finish-time distribution</h3>
+				<p class="RaceResultsPanelSub">Bars show how many runners finished in each time band, with a smoothed trend line. Drag across the chart to filter the table by time.</p>
+			</div>
+			<div class="RaceResultsPanelControls">
+				<label class="RaceResultsCheck">
+					<input type="checkbox" data-rr="hist-split">
+					<span>Split M/F</span>
+				</label>
+				<label class="RaceResultsCheck">
+					<input type="checkbox" data-rr="hist-zoom">
+					<span>Zoom to filtered</span>
+				</label>
+				<button type="button" class="RaceResultsBtn RaceResultsBtn--sm" data-rr="brush-clear" hidden>Clear time brush</button>
+			</div>
+		</header>
+		<div class="RaceResultsChart" data-rr="hist"></div>
+		<p class="RaceResultsFootnote" data-rr="hist-note"></p>
+	</article>
+
+	<article class="RaceResultsPanel">
+		<header class="RaceResultsPanelHeader">
+			<div>
+				<h3 class="RaceResultsPanelTitle">Age category &amp; gender</h3>
+				<p class="RaceResultsPanelSub">Boxes show the middle half of finish times when a category has at least five finishers. Dots are individual runners. Click a dot to highlight.</p>
+			</div>
+			<div class="RaceResultsPanelControls">
+				<label class="RaceResultsInline" for="rr-agecat-sort-baa7cf828572a5709ce65452ec84202b">
+					<span>Order:</span>
+					<select id="rr-agecat-sort-baa7cf828572a5709ce65452ec84202b" class="RaceResultsSelect" data-rr="agecat-sort">
+						<option value="canonical">Canonical (F then M)</option>
+						<option value="median">Fastest median</option>
+					</select>
+				</label>
+			</div>
+		</header>
+		<div class="RaceResultsChart" data-rr="agecat"></div>
+		<p class="RaceResultsFootnote" data-rr="agecat-note"></p>
+	</article>
+</section>
+<script src="/js/vendor/d3/d3.min.912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1.js" integrity="sha256-kSERCY6plQOm9JZzYdK73J2/WM&#43;cZ4yOJ&#43;WwLRoH8ME=" crossorigin="anonymous" defer></script>
+<script src="/js/raceresults.96187d4cfe6bc103bc3432652b357493bd3c6347ee52a5fdf1bc2e512eb50dd5.js" integrity="sha256-lhh9TP5rwQO8NDJlKzV0k708Y0fuUqX98bwuUS61DdU=" crossorigin="anonymous" defer></script>
   <nav class="RacePrevNext" aria-label="Adjacent races in the catalogue">
     <a rel="prev" href="/races/2025/tinto/">Previous: Tinto 2025</a>
     <a rel="next" href="/races/2025/ilam/">Next: Ilam Three Peaks 2025</a>

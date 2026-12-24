@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 03 Jun 2025 18:30:00 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 02 Jun 2026 18:30:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/locations/burbage-moor/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Burbage Skyline 2026</title>
+				<link>https://www.kevlongair.com/races/2026/burbage-skyline/</link>
+				<pubDate>Tue, 02 Jun 2026 18:30:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2026/burbage-skyline/</guid>
+				<description>Moor Like It</description>
+			</item>
 			<item>
 				<title>Burbage Skyline 2025</title>
 				<link>https://www.kevlongair.com/races/2025/burbage-skyline/</link>

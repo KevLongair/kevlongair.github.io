@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 30 Nov 2025 11:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 29 Nov 2026 11:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://www.kevlongair.com/locations/birch-vale/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Famous Grouse 2026</title>
+				<link>https://www.kevlongair.com/races/2026/famous-grouse/</link>
+				<pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2026/famous-grouse/</guid>
+				<description>Not So Famous</description>
+			</item>
 			<item>
 				<title>Famous Grouse 2025</title>
 				<link>https://www.kevlongair.com/races/2025/famous-grouse/</link>
