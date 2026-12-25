@@ -3,6 +3,7 @@
     "2024": {
       "races": [
         {
+          "area": "South Pennines",
           "ascentM": 260,
           "climbRate": 25.24271844660194,
           "distanceKm": 10.3,
@@ -12,6 +13,7 @@
           "gadKm": 12.38,
           "gadSpeedKmh": 9.73951048951049,
           "includeInPerformance": true,
+          "location": "Marsden",
           "mapname": "IanRobertsMemorial",
           "ownerStatus": "finished",
           "permalink": "/races/2024/ian-roberts-memorial/",
@@ -33,6 +35,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 433,
           "climbRate": 32.3134328358209,
           "distanceKm": 13.4,
@@ -42,6 +45,7 @@
           "gadKm": 16.864,
           "gadSpeedKmh": 11.446153846153846,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "ChickenRun",
           "ownerStatus": "finished",
           "permalink": "/races/2024/chicken-run/",
@@ -63,6 +67,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 340,
           "climbRate": 70.83333333333334,
           "distanceKm": 4.8,
@@ -72,6 +77,7 @@
           "gadKm": 7.52,
           "gadSpeedKmh": 12.680093676814987,
           "includeInPerformance": true,
+          "location": "Glossop",
           "mapname": "HerodFarm",
           "ownerStatus": "finished",
           "permalink": "/races/2024/herod-farm/",
@@ -93,6 +99,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 600,
           "climbRate": 38.96103896103896,
           "distanceKm": 15.4,
@@ -102,6 +109,7 @@
           "gadKm": 20.2,
           "gadSpeedKmh": 11.451968503937008,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "KinderDownfall",
           "ownerStatus": "finished",
           "permalink": "/races/2024/kinder-downfall/",
@@ -123,6 +131,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 311,
           "climbRate": 31.1,
           "distanceKm": 10,
@@ -132,6 +141,7 @@
           "gadKm": 12.488,
           "gadSpeedKmh": 14.344862795149968,
           "includeInPerformance": true,
+          "location": "Goyt Valley",
           "mapname": "ShiningTor",
           "ownerStatus": "finished",
           "permalink": "/races/2024/shining-tor/",
@@ -153,6 +163,7 @@
           "year": 2024
         },
         {
+          "area": "South Pennines",
           "ascentM": 518,
           "climbRate": 32.375,
           "distanceKm": 16,
@@ -162,6 +173,7 @@
           "gadKm": 20.144,
           "gadSpeedKmh": 11.968707707542498,
           "includeInPerformance": true,
+          "location": "Diggle",
           "mapname": "TheCakeRace",
           "ownerStatus": "finished",
           "permalink": "/races/2024/the-cake-race/",
@@ -177,12 +189,13 @@
           "timeText": "01:40:59",
           "title": "The Cake Race 2024",
           "vam": 307.77355999339824,
-          "winnerGapSeconds": 2292,
-          "winnerPercent": 160.84417308202814,
-          "winnerTimeSeconds": 3767,
+          "winnerGapSeconds": 1735,
+          "winnerPercent": 140.12488436632748,
+          "winnerTimeSeconds": 4324,
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 564,
           "climbRate": 70.5,
           "distanceKm": 8,
@@ -192,6 +205,7 @@
           "gadKm": 12.512,
           "gadSpeedKmh": 10.742475554495588,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "MountFamine",
           "ownerStatus": "finished",
           "permalink": "/races/2024/mount-famine/",
@@ -213,6 +227,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 385,
           "climbRate": 45.294117647058826,
           "distanceKm": 8.5,
@@ -222,6 +237,7 @@
           "gadKm": 11.58,
           "gadSpeedKmh": 13.1176840780365,
           "includeInPerformance": true,
+          "location": "Castleton",
           "mapname": "DCRODash",
           "ownerStatus": "finished",
           "permalink": "/races/2024/dcro-dash/",
@@ -243,6 +259,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 190,
           "climbRate": 26.027397260273972,
           "distanceKm": 7.3,
@@ -252,6 +269,7 @@
           "gadKm": 8.82,
           "gadSpeedKmh": 12.36448598130841,
           "includeInPerformance": true,
+          "location": "Tideswell",
           "mapname": "Tideswell",
           "ownerStatus": "finished",
           "permalink": "/races/2024/tideswell-fell-race/",
@@ -273,6 +291,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 458,
           "climbRate": 48.21052631578947,
           "distanceKm": 9.5,
@@ -282,6 +301,7 @@
           "gadKm": 13.164,
           "gadSpeedKmh": 12.315592515592513,
           "includeInPerformance": true,
+          "location": "Hope",
           "mapname": "Hope",
           "ownerStatus": "finished",
           "permalink": "/races/2024/hope-wakes/",
@@ -303,6 +323,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 900,
           "climbRate": 36,
           "distanceKm": 25,
@@ -312,6 +333,7 @@
           "gadKm": 32.2,
           "gadSpeedKmh": 12.000000000000002,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "KinderTrog",
           "ownerStatus": "finished",
           "permalink": "/races/2024/kinder-trog/",
@@ -333,6 +355,7 @@
           "year": 2024
         },
         {
+          "area": "South Pennines",
           "ascentM": 400,
           "climbRate": 47.05882352941177,
           "distanceKm": 8.5,
@@ -342,6 +365,7 @@
           "gadKm": 11.7,
           "gadSpeedKmh": 12.093023255813952,
           "includeInPerformance": true,
+          "location": "Greenfield",
           "mapname": "AldermansAscent",
           "ownerStatus": "finished",
           "permalink": "/races/2024/aldermans-ascent/",
@@ -363,6 +387,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 325,
           "climbRate": 45.138888888888886,
           "distanceKm": 7.2,
@@ -372,6 +397,7 @@
           "gadKm": 9.8,
           "gadSpeedKmh": 13.83529411764706,
           "includeInPerformance": true,
+          "location": "Hathersage",
           "mapname": "HathersageGala",
           "ownerStatus": "finished",
           "permalink": "/races/2024/hathersage-gala/",
@@ -393,6 +419,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 180,
           "climbRate": 36,
           "distanceKm": 5,
@@ -402,6 +429,7 @@
           "gadKm": 6.4399999999999995,
           "gadSpeedKmh": 13.38568129330254,
           "includeInPerformance": true,
+          "location": "Charlesworth",
           "mapname": "CharlesworthAndChisworthCarnival",
           "ownerStatus": "finished",
           "permalink": "/races/2024/charlesworth-and-chisworth-carnival/",
@@ -423,6 +451,7 @@
           "year": 2024
         },
         {
+          "area": "Lake District",
           "ascentM": 1006,
           "climbRate": 50.80808080808081,
           "distanceKm": 19.8,
@@ -432,6 +461,7 @@
           "gadKm": 27.848,
           "gadSpeedKmh": 12.48478206724782,
           "includeInPerformance": true,
+          "location": "Kentmere",
           "mapname": "KentmereHorseshoe",
           "ownerStatus": "finished",
           "permalink": "/races/2024/kentmere-horseshoe/",
@@ -453,6 +483,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 373,
           "climbRate": 59.20634920634921,
           "distanceKm": 6.3,
@@ -462,6 +493,7 @@
           "gadKm": 9.283999999999999,
           "gadSpeedKmh": 13.465914585012086,
           "includeInPerformance": true,
+          "location": "Chinley",
           "mapname": "BigStone",
           "ownerStatus": "finished",
           "permalink": "/races/2024/big-stone/",
@@ -483,6 +515,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 305,
           "climbRate": 56.48148148148148,
           "distanceKm": 5.4,
@@ -492,6 +525,7 @@
           "gadKm": 7.84,
           "gadSpeedKmh": 14.753789858860427,
           "includeInPerformance": true,
+          "location": "Buxworth",
           "mapname": "EcclesPike",
           "ownerStatus": "finished",
           "permalink": "/races/2024/eccles-pike/",
@@ -513,6 +547,7 @@
           "year": 2024
         },
         {
+          "area": "Fife",
           "ascentM": 350,
           "climbRate": 16.587677725118482,
           "distanceKm": 21.1,
@@ -522,6 +557,7 @@
           "gadKm": 23.900000000000002,
           "gadSpeedKmh": 12.780748663101605,
           "includeInPerformance": true,
+          "location": "Kirkcaldy",
           "mapname": "KirkcaldyHalf",
           "ownerStatus": "finished",
           "permalink": "/races/2024/kirkcaldy-half/",
@@ -543,6 +579,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 1270,
           "climbRate": 51.83673469387755,
           "distanceKm": 24.5,
@@ -552,6 +589,7 @@
           "gadKm": 34.66,
           "gadSpeedKmh": 10.049613402061855,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "GroovyKinderLove",
           "ownerStatus": "finished",
           "permalink": "/races/2024/groovy-kinder-love/",
@@ -573,6 +611,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 457,
           "climbRate": 47.60416666666667,
           "distanceKm": 9.6,
@@ -582,6 +621,7 @@
           "gadKm": 13.256,
           "gadSpeedKmh": 12.205012787723787,
           "includeInPerformance": true,
+          "location": "Glossop",
           "mapname": "ShelfMoor",
           "ownerStatus": "finished",
           "permalink": "/races/2024/shelf-moor/",
@@ -603,6 +643,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 762,
           "climbRate": 35.11520737327189,
           "distanceKm": 21.7,
@@ -612,6 +653,7 @@
           "gadKm": 27.796,
           "gadSpeedKmh": 12.228473664915068,
           "includeInPerformance": true,
+          "location": "Buxton",
           "mapname": "Windgather",
           "ownerStatus": "finished",
           "permalink": "/races/2024/windgather/",
@@ -633,6 +675,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 320,
           "climbRate": 36.36363636363636,
           "distanceKm": 8.8,
@@ -642,6 +685,7 @@
           "gadKm": 11.360000000000001,
           "gadSpeedKmh": 19.272384542884073,
           "includeInPerformance": true,
+          "location": "Glossop",
           "mapname": "PadfieldPlumScamper",
           "ownerStatus": "finished",
           "permalink": "/races/2024/padfield-plum-scamper/",
@@ -663,6 +707,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 335,
           "climbRate": 39.88095238095238,
           "distanceKm": 8.4,
@@ -672,6 +717,7 @@
           "gadKm": 11.08,
           "gadSpeedKmh": 13.498477157360407,
           "includeInPerformance": true,
+          "location": "Birchvale",
           "mapname": "FamousGrouse",
           "ownerStatus": "finished",
           "permalink": "/races/2024/famous-grouse/",
@@ -693,6 +739,7 @@
           "year": 2024
         },
         {
+          "area": "Peak District",
           "ascentM": 305,
           "climbRate": 38.125,
           "distanceKm": 8,
@@ -702,6 +749,7 @@
           "gadKm": 10.44,
           "gadSpeedKmh": 13.081796032022277,
           "includeInPerformance": true,
+          "location": "Tintwistle",
           "mapname": "GravyPud",
           "ownerStatus": "finished",
           "permalink": "/races/2024/gravy-pud/",
@@ -728,6 +776,7 @@
     "2025": {
       "races": [
         {
+          "area": "Peak District",
           "ascentM": 1370,
           "climbRate": 67.15686274509804,
           "distanceKm": 20.4,
@@ -737,6 +786,7 @@
           "gadKm": 31.36,
           "gadSpeedKmh": 9.796598403332176,
           "includeInPerformance": true,
+          "location": "Ilam",
           "mapname": "DovedaleBigDaddy",
           "ownerStatus": "finished",
           "permalink": "/races/2025/dovedale-big-daddy/",
@@ -758,6 +808,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 450,
           "climbRate": 50,
           "distanceKm": 9,
@@ -767,6 +818,7 @@
           "gadKm": 12.6,
           "gadSpeedKmh": 14.069478908188586,
           "includeInPerformance": true,
+          "location": "Shatton",
           "mapname": "WolfsPit",
           "ownerStatus": "finished",
           "permalink": "/races/2025/wolfs-pit/",
@@ -782,12 +834,13 @@
           "timeText": "00:53:44",
           "title": "Wolfs Pit 2025",
           "vam": 502.48138957816377,
-          "winnerGapSeconds": 2271,
-          "winnerPercent": 338.3001049317943,
-          "winnerTimeSeconds": 953,
+          "winnerGapSeconds": 793,
+          "winnerPercent": 132.62032085561498,
+          "winnerTimeSeconds": 2431,
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 451,
           "climbRate": 32.44604316546763,
           "distanceKm": 13.9,
@@ -797,14 +850,21 @@
           "gadKm": 17.508,
           "gadSpeedKmh": 14.0313446126447,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "ChickenRun",
           "ownerStatus": "finished",
           "permalink": "/races/2025/chicken-run/",
           "position": 28,
           "previous": {
+            "ascentM": 433,
             "deltaSeconds": -812,
+            "distanceKm": 13.4,
+            "fieldPercentile": 57.59162303664922,
+            "finishers": 191,
+            "gadSpeedKmh": 11.446153846153846,
             "gpsDerived": false,
             "permalink": "/races/2024/chicken-run/",
+            "position": 110,
             "timeSeconds": 5304,
             "timeSource": "official",
             "timeText": "01:28:24",
@@ -827,6 +887,7 @@
           "year": 2025
         },
         {
+          "area": "South Pennines",
           "ascentM": 900,
           "climbRate": 30,
           "distanceKm": 30,
@@ -836,6 +897,7 @@
           "gadKm": 37.2,
           "gadSpeedKmh": 11.209508663262744,
           "includeInPerformance": true,
+          "location": "Delph",
           "mapname": "OldhamFiveTrigs",
           "ownerStatus": "finished",
           "permalink": "/races/2025/oldham-five-trigs/",
@@ -857,6 +919,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 340,
           "climbRate": 70.83333333333334,
           "distanceKm": 4.8,
@@ -866,14 +929,21 @@
           "gadKm": 7.52,
           "gadSpeedKmh": 14.915702479338842,
           "includeInPerformance": true,
+          "location": "Glossop",
           "mapname": "HerodFarm",
           "ownerStatus": "finished",
           "permalink": "/races/2025/herod-farm/",
           "position": 33,
           "previous": {
+            "ascentM": 340,
             "deltaSeconds": -320,
+            "distanceKm": 4.8,
+            "fieldPercentile": 56.14035087719298,
+            "finishers": 114,
+            "gadSpeedKmh": 12.680093676814987,
             "gpsDerived": false,
             "permalink": "/races/2024/herod-farm/",
+            "position": 64,
             "timeSeconds": 2135,
             "timeSource": "official",
             "timeText": "00:35:35",
@@ -896,6 +966,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 452,
           "climbRate": 35.03875968992248,
           "distanceKm": 12.9,
@@ -905,6 +976,7 @@
           "gadKm": 16.516000000000002,
           "gadSpeedKmh": 12.993356643356645,
           "includeInPerformance": true,
+          "location": "Torside",
           "mapname": "BleaklowBlitz",
           "ownerStatus": "finished",
           "permalink": "/races/2025/bleaklow-blitz/",
@@ -926,6 +998,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 200,
           "climbRate": 42.5531914893617,
           "distanceKm": 4.7,
@@ -935,6 +1008,7 @@
           "gadKm": 6.300000000000001,
           "gadSpeedKmh": 14.113254511512135,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "MayQueen",
           "ownerStatus": "finished",
           "permalink": "/races/2025/may-queen/",
@@ -956,6 +1030,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 564,
           "climbRate": 70.5,
           "distanceKm": 8,
@@ -965,14 +1040,21 @@
           "gadKm": 12.512,
           "gadSpeedKmh": 12.49811320754717,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "MountFamine",
           "ownerStatus": "finished",
           "permalink": "/races/2025/mount-famine/",
           "position": 29,
           "previous": {
+            "ascentM": 564,
             "deltaSeconds": -589,
+            "distanceKm": 8,
+            "fieldPercentile": 44.303797468354425,
+            "finishers": 79,
+            "gadSpeedKmh": 10.742475554495588,
             "gpsDerived": false,
             "permalink": "/races/2024/mount-famine/",
+            "position": 35,
             "timeSeconds": 4193,
             "timeSource": "official",
             "timeText": "01:09:53",
@@ -995,6 +1077,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 200,
           "climbRate": 100,
           "distanceKm": 2,
@@ -1004,6 +1087,7 @@
           "gadKm": 3.6,
           "gadSpeedKmh": 13.584905660377359,
           "includeInPerformance": true,
+          "location": "Little Hayfield",
           "mapname": "LanternPikeDash",
           "ownerStatus": "finished",
           "permalink": "/races/2025/lantern-pike-dash/",
@@ -1025,6 +1109,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 280,
           "climbRate": 28.28282828282828,
           "distanceKm": 9.9,
@@ -1034,6 +1119,7 @@
           "gadKm": 12.14,
           "gadSpeedKmh": 14.524426719840479,
           "includeInPerformance": true,
+          "location": "Burbage Moor",
           "mapname": "BurbageSkyline",
           "ownerStatus": "finished",
           "permalink": "/races/2025/burbage-skyline/",
@@ -1055,6 +1141,7 @@
           "year": 2025
         },
         {
+          "area": "Lake District",
           "ascentM": 2130,
           "climbRate": 101.42857142857143,
           "distanceKm": 21,
@@ -1064,6 +1151,7 @@
           "gadKm": 38.04,
           "gadSpeedKmh": 8.142220108210951,
           "includeInPerformance": true,
+          "location": "Stool End Farm",
           "mapname": "GreatLakes",
           "ownerStatus": "finished",
           "permalink": "/races/2025/great-lakes/",
@@ -1085,6 +1173,7 @@
           "year": 2025
         },
         {
+          "area": "South Pennines",
           "ascentM": 400,
           "climbRate": 47.05882352941177,
           "distanceKm": 8.5,
@@ -1094,14 +1183,21 @@
           "gadKm": 11.7,
           "gadSpeedKmh": 13.670886075949367,
           "includeInPerformance": true,
+          "location": "Greenfield",
           "mapname": "AldermansAscent",
           "ownerStatus": "finished",
           "permalink": "/races/2025/aldermans-ascent/",
           "position": 14,
           "previous": {
+            "ascentM": 400,
             "deltaSeconds": -402,
+            "distanceKm": 8.5,
+            "fieldPercentile": 53.94736842105263,
+            "finishers": 76,
+            "gadSpeedKmh": 12.093023255813952,
             "gpsDerived": false,
             "permalink": "/races/2024/aldermans-ascent/",
+            "position": 41,
             "timeSeconds": 3483,
             "timeSource": "official",
             "timeText": "00:58:03",
@@ -1124,6 +1220,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 373,
           "climbRate": 59.20634920634921,
           "distanceKm": 6.3,
@@ -1133,14 +1230,21 @@
           "gadKm": 9.283999999999999,
           "gadSpeedKmh": 14.168037303942347,
           "includeInPerformance": true,
+          "location": "Chinley",
           "mapname": "BigStone",
           "ownerStatus": "finished",
           "permalink": "/races/2025/big-stone/",
           "position": 17,
           "previous": {
+            "ascentM": 373,
             "deltaSeconds": -123,
+            "distanceKm": 6.3,
+            "fieldPercentile": 40,
+            "finishers": 95,
+            "gadSpeedKmh": 13.465914585012086,
             "gpsDerived": false,
             "permalink": "/races/2024/big-stone/",
+            "position": 38,
             "timeSeconds": 2482,
             "timeSource": "official",
             "timeText": "00:41:22",
@@ -1163,6 +1267,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 180,
           "climbRate": 36,
           "distanceKm": 5,
@@ -1172,14 +1277,21 @@
           "gadKm": 6.4399999999999995,
           "gadSpeedKmh": 13.841194029850746,
           "includeInPerformance": true,
+          "location": "Charlesworth",
           "mapname": "CharlesworthAndChisworthCarnival",
           "ownerStatus": "finished",
           "permalink": "/races/2025/charlesworth-and-chisworth-carnival/",
           "position": 6,
           "previous": {
+            "ascentM": 180,
             "deltaSeconds": -57,
+            "distanceKm": 5,
+            "fieldPercentile": 33.33333333333333,
+            "finishers": 81,
+            "gadSpeedKmh": 13.38568129330254,
             "gpsDerived": false,
             "permalink": "/races/2024/charlesworth-and-chisworth-carnival/",
+            "position": 27,
             "timeSeconds": 1732,
             "timeSource": "official",
             "timeText": "00:28:52",
@@ -1202,6 +1314,7 @@
           "year": 2025
         },
         {
+          "area": "Lake District",
           "ascentM": 1006,
           "climbRate": 50.80808080808081,
           "distanceKm": 19.8,
@@ -1211,14 +1324,21 @@
           "gadKm": 27.848,
           "gadSpeedKmh": 13.269728656518861,
           "includeInPerformance": true,
+          "location": "Kentmere",
           "mapname": "KentmereHorseshoe",
           "ownerStatus": "finished",
           "permalink": "/races/2025/kentmere-horseshoe/",
           "position": 52,
           "previous": {
+            "ascentM": 1006,
             "deltaSeconds": -475,
+            "distanceKm": 19.8,
+            "fieldPercentile": 39.84674329501915,
+            "finishers": 261,
+            "gadSpeedKmh": 12.48478206724782,
             "gpsDerived": false,
             "permalink": "/races/2024/kentmere-horseshoe/",
+            "position": 104,
             "timeSeconds": 8030,
             "timeSource": "official",
             "timeText": "02:13:50",
@@ -1241,6 +1361,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 260,
           "climbRate": 50,
           "distanceKm": 5.2,
@@ -1250,14 +1371,21 @@
           "gadKm": 7.28,
           "gadSpeedKmh": 14.600557103064068,
           "includeInPerformance": true,
+          "location": "Buxworth",
           "mapname": "EcclesPike",
           "ownerStatus": "finished",
           "permalink": "/races/2025/eccles-pike/",
           "position": 33,
           "previous": {
+            "ascentM": 305,
             "deltaSeconds": -118,
+            "distanceKm": 5.4,
+            "fieldPercentile": 46.36871508379888,
+            "finishers": 179,
+            "gadSpeedKmh": 14.753789858860427,
             "gpsDerived": false,
             "permalink": "/races/2024/eccles-pike/",
+            "position": 83,
             "timeSeconds": 1913,
             "timeSource": "official",
             "timeText": "00:31:53",
@@ -1280,6 +1408,7 @@
           "year": 2025
         },
         {
+          "area": "Yorkshire Dales",
           "ascentM": 1830,
           "climbRate": 81.33333333333333,
           "distanceKm": 22.5,
@@ -1289,6 +1418,7 @@
           "gadKm": 37.14,
           "gadSpeedKmh": 9.34013272790779,
           "includeInPerformance": true,
+          "location": "Sedbergh",
           "mapname": "Sedbergh",
           "ownerStatus": "finished",
           "permalink": "/races/2025/sedbergh/",
@@ -1310,6 +1440,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 520,
           "climbRate": 81.25,
           "distanceKm": 6.4,
@@ -1319,6 +1450,7 @@
           "gadKm": 10.56,
           "gadSpeedKmh": 12.375,
           "includeInPerformance": true,
+          "location": "Ilam",
           "mapname": "Ilam",
           "ownerStatus": "finished",
           "permalink": "/races/2025/ilam/",
@@ -1340,6 +1472,7 @@
           "year": 2025
         },
         {
+          "area": "Cheshire",
           "ascentM": 262,
           "climbRate": 12.417061611374407,
           "distanceKm": 21.1,
@@ -1349,6 +1482,7 @@
           "gadKm": 23.196,
           "gadSpeedKmh": 15.002802730865971,
           "includeInPerformance": true,
+          "location": "Macclesfield",
           "mapname": "MacclesfieldHalf",
           "ownerStatus": "finished",
           "permalink": "/races/2025/macclesfield-half/",
@@ -1370,6 +1504,7 @@
           "year": 2025
         },
         {
+          "area": "South Lanarkshire",
           "ascentM": 460,
           "climbRate": 65.71428571428571,
           "distanceKm": 7,
@@ -1379,6 +1514,7 @@
           "gadKm": 10.68,
           "gadSpeedKmh": 14.308894678079643,
           "includeInPerformance": true,
+          "location": "Thankerton",
           "mapname": "Tinto",
           "ownerStatus": "finished",
           "permalink": "/races/2025/tinto/",
@@ -1400,6 +1536,7 @@
           "year": 2025
         },
         {
+          "area": "South Pennines",
           "ascentM": 1473,
           "climbRate": 54.55555555555556,
           "distanceKm": 27,
@@ -1409,6 +1546,7 @@
           "gadKm": 38.784,
           "gadSpeedKmh": 11.193970977310991,
           "includeInPerformance": true,
+          "location": "Barley",
           "mapname": "TourOfPendle",
           "ownerStatus": "finished",
           "permalink": "/races/2025/tour-of-pendle/",
@@ -1424,12 +1562,13 @@
           "timeText": "03:27:53",
           "title": "Tour of Pendle 2025",
           "vam": 425.14230738394934,
-          "winnerGapSeconds": 12455,
-          "winnerPercent": 69294.44444444445,
-          "winnerTimeSeconds": 18,
+          "winnerGapSeconds": 4218,
+          "winnerPercent": 151.09630526953362,
+          "winnerTimeSeconds": 8255,
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 250,
           "climbRate": 35.714285714285715,
           "distanceKm": 7,
@@ -1439,14 +1578,21 @@
           "gadKm": 9,
           "gadSpeedKmh": 15.290231241151487,
           "includeInPerformance": true,
+          "location": "Padfield",
           "mapname": "Padfield",
           "ownerStatus": "finished",
           "permalink": "/races/2025/padfield/",
           "position": 10,
           "previous": {
+            "ascentM": 320,
             "deltaSeconds": -3,
+            "distanceKm": 8.8,
+            "fieldPercentile": 28.888888888888886,
+            "finishers": 90,
+            "gadSpeedKmh": 19.272384542884073,
             "gpsDerived": false,
             "permalink": "/races/2024/padfield-plum-scamper/",
+            "position": 26,
             "timeSeconds": 2122,
             "timeSource": "official",
             "timeText": "00:35:22",
@@ -1469,6 +1615,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 335,
           "climbRate": 39.88095238095238,
           "distanceKm": 8.4,
@@ -1478,14 +1625,21 @@
           "gadKm": 11.08,
           "gadSpeedKmh": 15.086232980332829,
           "includeInPerformance": true,
+          "location": "Birch Vale",
           "mapname": "FamousGrouse",
           "ownerStatus": "finished",
           "permalink": "/races/2025/famous-grouse/",
           "position": 23,
           "previous": {
+            "ascentM": 335,
             "deltaSeconds": -311,
+            "distanceKm": 8.4,
+            "fieldPercentile": 32.89473684210527,
+            "finishers": 76,
+            "gadSpeedKmh": 13.498477157360407,
             "gpsDerived": false,
             "permalink": "/races/2024/famous-grouse/",
+            "position": 25,
             "timeSeconds": 2955,
             "timeSource": "official",
             "timeText": "00:49:15",
@@ -1508,6 +1662,7 @@
           "year": 2025
         },
         {
+          "area": "Peak District",
           "ascentM": 325,
           "climbRate": 38.23529411764706,
           "distanceKm": 8.5,
@@ -1517,14 +1672,21 @@
           "gadKm": 11.1,
           "gadSpeedKmh": 14.452079566003615,
           "includeInPerformance": true,
+          "location": "Tintwistle",
           "mapname": "GravyPud",
           "ownerStatus": "finished",
           "permalink": "/races/2025/gravy-pud/",
           "position": 18,
           "previous": {
+            "ascentM": 305,
             "deltaSeconds": -108,
+            "distanceKm": 8,
+            "fieldPercentile": 16.50943396226415,
+            "finishers": 212,
+            "gadSpeedKmh": 13.081796032022277,
             "gpsDerived": false,
             "permalink": "/races/2024/gravy-pud/",
+            "position": 35,
             "timeSeconds": 2873,
             "timeSource": "official",
             "timeText": "00:47:53",
@@ -1547,6 +1709,7 @@
           "year": 2025
         },
         {
+          "area": "South Pennines",
           "ascentM": 1220,
           "climbRate": 35.88235294117647,
           "distanceKm": 34,
@@ -1556,6 +1719,7 @@
           "gadKm": 43.76,
           "gadSpeedKmh": 11.462999345121153,
           "includeInPerformance": true,
+          "location": "Mytholmroyd",
           "mapname": "MoorsTheMerrier",
           "ownerStatus": "finished",
           "permalink": "/races/2025/moors-the-merrier/",
@@ -1582,6 +1746,7 @@
     "2026": {
       "races": [
         {
+          "area": "South Pennines",
           "ascentM": 1650,
           "climbRate": 50,
           "distanceKm": 33,
@@ -1591,6 +1756,7 @@
           "gadKm": 46.2,
           "gadSpeedKmh": 7.8701556806889705,
           "includeInPerformance": true,
+          "location": "Marsden",
           "mapname": "Trigger",
           "ownerStatus": "finished",
           "permalink": "/races/2026/trigger/",
@@ -1612,6 +1778,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 1370,
           "climbRate": 67.15686274509804,
           "distanceKm": 20.4,
@@ -1621,14 +1788,21 @@
           "gadKm": 31.36,
           "gadSpeedKmh": 11.170080142475511,
           "includeInPerformance": true,
+          "location": "Ilam",
           "mapname": "DovedaleBigDaddy",
           "ownerStatus": "finished",
           "permalink": "/races/2026/dovedale-big-daddy/",
           "position": 33,
           "previous": {
+            "ascentM": 1370,
             "deltaSeconds": -1417,
+            "distanceKm": 20.4,
+            "fieldPercentile": 40.119760479041915,
+            "finishers": 167,
+            "gadSpeedKmh": 9.796598403332176,
             "gpsDerived": false,
             "permalink": "/races/2025/dovedale-big-daddy/",
+            "position": 67,
             "timeSeconds": 11524,
             "timeSource": "official",
             "timeText": "03:12:04",
@@ -1651,6 +1825,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 1000,
           "climbRate": 48.78048780487805,
           "distanceKm": 20.5,
@@ -1660,6 +1835,7 @@
           "gadKm": 28.5,
           "gadSpeedKmh": 12.538188928265917,
           "includeInPerformance": true,
+          "location": "Glossop",
           "mapname": "DoctorsGate",
           "ownerStatus": "finished",
           "permalink": "/races/2026/doctors-gate/",
@@ -1681,6 +1857,7 @@
           "year": 2026
         },
         {
+          "area": "South Pennines",
           "ascentM": 1876,
           "climbRate": 31.266666666666666,
           "distanceKm": 60,
@@ -1690,6 +1867,7 @@
           "gadKm": 75.008,
           "gadSpeedKmh": 8.71566716157769,
           "includeInPerformance": true,
+          "location": "Greenfield",
           "mapname": "Saddleworth15Res",
           "ownerStatus": "finished",
           "permalink": "/races/2026/saddleworth-15-res/",
@@ -1711,6 +1889,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 433,
           "climbRate": 32.3134328358209,
           "distanceKm": 13.4,
@@ -1720,14 +1899,21 @@
           "gadKm": 16.864,
           "gadSpeedKmh": 14.037086705202313,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "ChickenRun",
           "ownerStatus": "finished",
           "permalink": "/races/2026/chicken-run/",
           "position": 38,
           "previous": {
+            "ascentM": 451,
             "deltaSeconds": -167,
+            "distanceKm": 13.9,
+            "fieldPercentile": 13.658536585365855,
+            "finishers": 205,
+            "gadSpeedKmh": 14.0313446126447,
             "gpsDerived": false,
             "permalink": "/races/2025/chicken-run/",
+            "position": 28,
             "timeSeconds": 4492,
             "timeSource": "official",
             "timeText": "01:14:52",
@@ -1750,6 +1936,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 1373,
           "climbRate": 40.38235294117647,
           "distanceKm": 34,
@@ -1759,6 +1946,7 @@
           "gadKm": 44.984,
           "gadSpeedKmh": 12.49844871498032,
           "includeInPerformance": true,
+          "location": "Edale",
           "mapname": "EdaleSkyline",
           "ownerStatus": "finished",
           "permalink": "/races/2026/edale-skyline/",
@@ -1780,6 +1968,7 @@
           "year": 2026
         },
         {
+          "area": "South Pennines",
           "ascentM": 366,
           "climbRate": 65.35714285714286,
           "distanceKm": 5.6,
@@ -1789,6 +1978,7 @@
           "gadKm": 8.527999999999999,
           "gadSpeedKmh": 12.733637494815428,
           "includeInPerformance": true,
+          "location": "Littleborough",
           "mapname": "BlackstoneEdge",
           "ownerStatus": "finished",
           "permalink": "/races/2026/blackstone-edge/",
@@ -1810,6 +2000,7 @@
           "year": 2026
         },
         {
+          "area": "South Pennines",
           "ascentM": 518,
           "climbRate": 32.375,
           "distanceKm": 16,
@@ -1819,14 +2010,21 @@
           "gadKm": 20.144,
           "gadSpeedKmh": 14.52110532639167,
           "includeInPerformance": true,
+          "location": "Diggle",
           "mapname": "TheCakeRace",
           "ownerStatus": "finished",
           "permalink": "/races/2026/the-cake-race/",
           "position": 32,
           "previous": {
+            "ascentM": 518,
             "deltaSeconds": -1065,
+            "distanceKm": 16,
+            "fieldPercentile": 43.203883495145625,
+            "finishers": 206,
+            "gadSpeedKmh": 11.968707707542498,
             "gpsDerived": false,
             "permalink": "/races/2024/the-cake-race/",
+            "position": 89,
             "timeSeconds": 6059,
             "timeSource": "official",
             "timeText": "01:40:59",
@@ -1849,6 +2047,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 480,
           "climbRate": 60,
           "distanceKm": 8,
@@ -1858,14 +2057,21 @@
           "gadKm": 11.84,
           "gadSpeedKmh": 13.888563049853373,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "MountFamine",
           "ownerStatus": "finished",
           "permalink": "/races/2026/mount-famine/",
           "position": 24,
           "previous": {
+            "ascentM": 564,
             "deltaSeconds": -535,
+            "distanceKm": 8,
+            "fieldPercentile": 40.27777777777778,
+            "finishers": 72,
+            "gadSpeedKmh": 12.49811320754717,
             "gpsDerived": false,
             "permalink": "/races/2025/mount-famine/",
+            "position": 29,
             "timeSeconds": 3604,
             "timeSource": "official",
             "timeText": "01:00:04",
@@ -1888,6 +2094,7 @@
           "year": 2026
         },
         {
+          "area": "Islands",
           "ascentM": 2370,
           "climbRate": 84.64285714285714,
           "distanceKm": 28,
@@ -1897,6 +2104,7 @@
           "gadKm": 46.96,
           "gadSpeedKmh": 8.696743659653274,
           "includeInPerformance": true,
+          "location": "Jura",
           "mapname": "Jura",
           "ownerStatus": "finished",
           "permalink": "/races/2026/jura/",
@@ -1918,6 +2126,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 280,
           "climbRate": 28.28282828282828,
           "distanceKm": 9.9,
@@ -1927,14 +2136,21 @@
           "gadKm": 12.14,
           "gadSpeedKmh": 15.080745341614907,
           "includeInPerformance": true,
+          "location": "Burbage Moor",
           "mapname": "BurbageSkyline",
           "ownerStatus": "finished",
           "permalink": "/races/2026/burbage-skyline/",
           "position": 42,
           "previous": {
+            "ascentM": 280,
             "deltaSeconds": -111,
+            "distanceKm": 9.9,
+            "fieldPercentile": 21.68141592920354,
+            "finishers": 226,
+            "gadSpeedKmh": 14.524426719840479,
             "gpsDerived": false,
             "permalink": "/races/2025/burbage-skyline/",
+            "position": 49,
             "timeSeconds": 3009,
             "timeSource": "official",
             "timeText": "00:50:09",
@@ -1957,6 +2173,7 @@
           "year": 2026
         },
         {
+          "area": "Lake District",
           "ascentM": 2290,
           "climbRate": 62.228260869565226,
           "distanceKm": 36.8,
@@ -1966,6 +2183,7 @@
           "gadKm": 55.12,
           "gadSpeedKmh": 9.168838369836429,
           "includeInPerformance": true,
+          "location": "Ennerdale",
           "mapname": "Ennerdale",
           "ownerStatus": "finished",
           "permalink": "/races/2026/ennerdale/",
@@ -1987,6 +2205,7 @@
           "year": 2026
         },
         {
+          "area": "Lake District",
           "ascentM": 825,
           "climbRate": 63.46153846153846,
           "distanceKm": 13,
@@ -1996,6 +2215,7 @@
           "gadKm": 19.6,
           "gadSpeedKmh": 13.100631266245824,
           "includeInPerformance": true,
+          "location": "Mungrisdale",
           "mapname": "Blencathra",
           "ownerStatus": "finished",
           "permalink": "/races/2026/blencathra/",
@@ -2017,6 +2237,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 335,
           "climbRate": 33.16831683168317,
           "distanceKm": 10.1,
@@ -2026,6 +2247,7 @@
           "gadKm": 12.78,
           "gadSpeedKmh": 13.362765030496659,
           "includeInPerformance": true,
+          "location": "Great Hucklow",
           "mapname": "GreatHucklow",
           "ownerStatus": "finished",
           "permalink": "/races/2026/great-hucklow/",
@@ -2047,6 +2269,7 @@
           "year": 2026
         },
         {
+          "area": "Lake District",
           "ascentM": 2750,
           "climbRate": 80.88235294117646,
           "distanceKm": 34,
@@ -2056,6 +2279,7 @@
           "gadKm": 56,
           "gadSpeedKmh": null,
           "includeInPerformance": false,
+          "location": "Wasdale",
           "mapname": "Wasdale",
           "ownerStatus": "dnf",
           "permalink": "/races/2026/wasdale/",
@@ -2077,6 +2301,7 @@
           "year": 2026
         },
         {
+          "area": "South Pennines",
           "ascentM": 400,
           "climbRate": 47.05882352941177,
           "distanceKm": 8.5,
@@ -2086,14 +2311,21 @@
           "gadKm": 11.7,
           "gadSpeedKmh": 13.900990099009901,
           "includeInPerformance": true,
+          "location": "Greenfield",
           "mapname": "AldermansAscent",
           "ownerStatus": "finished",
           "permalink": "/races/2026/aldermans-ascent/",
           "position": 130,
           "previous": {
+            "ascentM": 400,
             "deltaSeconds": -51,
+            "distanceKm": 8.5,
+            "fieldPercentile": 26.923076923076923,
+            "finishers": 52,
+            "gadSpeedKmh": 13.670886075949367,
             "gpsDerived": false,
             "permalink": "/races/2025/aldermans-ascent/",
+            "position": 14,
             "timeSeconds": 3081,
             "timeSource": "official",
             "timeText": "00:51:21",
@@ -2116,6 +2348,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 260,
           "climbRate": 50,
           "distanceKm": 5.2,
@@ -2125,14 +2358,21 @@
           "gadKm": 7.28,
           "gadSpeedKmh": 14.865570051049348,
           "includeInPerformance": true,
+          "location": "Buxworth",
           "mapname": "EcclesPike",
           "ownerStatus": "finished",
           "permalink": "/races/2026/eccles-pike/",
           "position": 45,
           "previous": {
+            "ascentM": 260,
             "deltaSeconds": -32,
+            "distanceKm": 5.2,
+            "fieldPercentile": 25.78125,
+            "finishers": 128,
+            "gadSpeedKmh": 14.600557103064068,
             "gpsDerived": false,
             "permalink": "/races/2025/eccles-pike/",
+            "position": 33,
             "timeSeconds": 1795,
             "timeSource": "official",
             "timeText": "00:29:55",
@@ -2155,6 +2395,7 @@
           "year": 2026
         },
         {
+          "area": "Yorkshire Dales",
           "ascentM": 1830,
           "climbRate": 81.33333333333333,
           "distanceKm": 22.5,
@@ -2164,14 +2405,21 @@
           "gadKm": 37.14,
           "gadSpeedKmh": 10.546974836317741,
           "includeInPerformance": true,
+          "location": "Sedbergh",
           "mapname": "Sedbergh",
           "ownerStatus": "finished",
           "permalink": "/races/2026/sedbergh/",
           "position": 52,
           "previous": {
+            "ascentM": 1830,
             "deltaSeconds": -1638,
+            "distanceKm": 22.5,
+            "fieldPercentile": 82.22222222222221,
+            "finishers": 90,
+            "gadSpeedKmh": 9.34013272790779,
             "gpsDerived": false,
             "permalink": "/races/2025/sedbergh/",
+            "position": 74,
             "timeSeconds": 14315,
             "timeSource": "official",
             "timeText": "03:58:35",
@@ -2194,6 +2442,7 @@
           "year": 2026
         },
         {
+          "area": "Fife",
           "ascentM": 350,
           "climbRate": 16.587677725118482,
           "distanceKm": 21.1,
@@ -2203,14 +2452,21 @@
           "gadKm": 23.900000000000002,
           "gadSpeedKmh": 15.824903439396728,
           "includeInPerformance": true,
+          "location": "Kirkcaldy",
           "mapname": "KirkcaldyHalf",
           "ownerStatus": "finished",
           "permalink": "/races/2026/kirkcaldy-half/",
           "position": 36,
           "previous": {
+            "ascentM": 350,
             "deltaSeconds": -1295,
+            "distanceKm": 21.1,
+            "fieldPercentile": 38.721804511278194,
+            "finishers": 532,
+            "gadSpeedKmh": 12.780748663101605,
             "gpsDerived": false,
             "permalink": "/races/2024/kirkcaldy-half/",
+            "position": 206,
             "timeSeconds": 6732,
             "timeSource": "official",
             "timeText": "01:52:12",
@@ -2233,6 +2489,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 1270,
           "climbRate": 51.83673469387755,
           "distanceKm": 24.5,
@@ -2242,14 +2499,21 @@
           "gadKm": 34.66,
           "gadSpeedKmh": 11.58013921113689,
           "includeInPerformance": true,
+          "location": "Hayfield",
           "mapname": "GroovyKinderLove",
           "ownerStatus": "finished",
           "permalink": "/races/2026/groovy-kinder-love/",
           "position": 14,
           "previous": {
+            "ascentM": 1270,
             "deltaSeconds": -1641,
+            "distanceKm": 24.5,
+            "fieldPercentile": 52.63157894736842,
+            "finishers": 38,
+            "gadSpeedKmh": 10.049613402061855,
             "gpsDerived": false,
             "permalink": "/races/2024/groovy-kinder-love/",
+            "position": 20,
             "timeSeconds": 12416,
             "timeSource": "official",
             "timeText": "03:26:56",
@@ -2272,6 +2536,7 @@
           "year": 2026
         },
         {
+          "area": "Lake District",
           "ascentM": 2000,
           "climbRate": 62.5,
           "distanceKm": 32,
@@ -2281,6 +2546,7 @@
           "gadKm": 48,
           "gadSpeedKmh": 11.477151965993624,
           "includeInPerformance": true,
+          "location": "Hesket Newmarket",
           "mapname": "OldCrownRound",
           "ownerStatus": "finished",
           "permalink": "/races/2026/old-crown-round/",
@@ -2302,6 +2568,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 1800,
           "climbRate": 27.77777777777778,
           "distanceKm": 64.8,
@@ -2311,6 +2578,7 @@
           "gadKm": 79.2,
           "gadSpeedKmh": 10.116019159127196,
           "includeInPerformance": true,
+          "location": "Buxton",
           "mapname": "HighPeak40",
           "ownerStatus": "finished",
           "permalink": "/races/2026/high-peak-40/",
@@ -2332,6 +2600,7 @@
           "year": 2026
         },
         {
+          "area": "Lake District",
           "ascentM": 1450,
           "climbRate": 68.72037914691943,
           "distanceKm": 21.1,
@@ -2341,6 +2610,7 @@
           "gadKm": 32.7,
           "gadSpeedKmh": 9.751491053677933,
           "includeInPerformance": true,
+          "location": "Langdale",
           "mapname": "LangdaleHorseshoe",
           "ownerStatus": "finished",
           "permalink": "/races/2026/langdale-horseshoe/",
@@ -2362,6 +2632,7 @@
           "year": 2026
         },
         {
+          "area": "South Pennines",
           "ascentM": 1473,
           "climbRate": 54.55555555555556,
           "distanceKm": 27,
@@ -2371,14 +2642,21 @@
           "gadKm": 38.784,
           "gadSpeedKmh": 12.277734787196623,
           "includeInPerformance": true,
+          "location": "Barley",
           "mapname": "TourOfPendle",
           "ownerStatus": "finished",
           "permalink": "/races/2026/tour-of-pendle/",
           "position": 70,
           "previous": {
+            "ascentM": 1473,
             "deltaSeconds": -1101,
+            "distanceKm": 27,
+            "fieldPercentile": 40.853658536585364,
+            "finishers": 328,
+            "gadSpeedKmh": 11.193970977310991,
             "gpsDerived": false,
             "permalink": "/races/2025/tour-of-pendle/",
+            "position": 134,
             "timeSeconds": 12473,
             "timeSource": "official",
             "timeText": "03:27:53",
@@ -2401,6 +2679,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 335,
           "climbRate": 39.88095238095238,
           "distanceKm": 8.4,
@@ -2410,14 +2689,21 @@
           "gadKm": 11.08,
           "gadSpeedKmh": 14.905829596412557,
           "includeInPerformance": true,
+          "location": "Birch Vale",
           "mapname": "FamousGrouse",
           "ownerStatus": "finished",
           "permalink": "/races/2026/famous-grouse/",
           "position": 12,
           "previous": {
+            "ascentM": 335,
             "deltaSeconds": 32,
+            "distanceKm": 8.4,
+            "fieldPercentile": 18.852459016393443,
+            "finishers": 122,
+            "gadSpeedKmh": 15.086232980332829,
             "gpsDerived": false,
             "permalink": "/races/2025/famous-grouse/",
+            "position": 23,
             "timeSeconds": 2644,
             "timeSource": "official",
             "timeText": "00:44:04",
@@ -2440,6 +2726,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 175,
           "climbRate": 34.31372549019608,
           "distanceKm": 5.1,
@@ -2449,6 +2736,7 @@
           "gadKm": 6.5,
           "gadSpeedKmh": 15.476190476190476,
           "includeInPerformance": true,
+          "location": "Kettleshulme",
           "mapname": "WindgatherAfterDark",
           "ownerStatus": "finished",
           "permalink": "/races/2026/windgather-after-dark/",
@@ -2470,6 +2758,7 @@
           "year": 2026
         },
         {
+          "area": "Peak District",
           "ascentM": 305,
           "climbRate": 38.125,
           "distanceKm": 8,
@@ -2479,14 +2768,21 @@
           "gadKm": 10.44,
           "gadSpeedKmh": 15.148730350665053,
           "includeInPerformance": true,
+          "location": "Tintwistle",
           "mapname": "GravyPud",
           "ownerStatus": "finished",
           "permalink": "/races/2026/gravy-pud/",
           "position": 16,
           "previous": {
+            "ascentM": 325,
             "deltaSeconds": -284,
+            "distanceKm": 8.5,
+            "fieldPercentile": 13.432835820895523,
+            "finishers": 134,
+            "gadSpeedKmh": 14.452079566003615,
             "gpsDerived": false,
             "permalink": "/races/2025/gravy-pud/",
+            "position": 18,
             "timeSeconds": 2765,
             "timeSource": "official",
             "timeText": "00:46:05",
@@ -2509,6 +2805,7 @@
           "year": 2026
         },
         {
+          "area": "South Pennines",
           "ascentM": 1220,
           "climbRate": 35.88235294117647,
           "distanceKm": 34,
@@ -2518,14 +2815,21 @@
           "gadKm": 43.76,
           "gadSpeedKmh": 12.881112019623876,
           "includeInPerformance": true,
+          "location": "Mytholmroyd",
           "mapname": "MoorsTheMerrier",
           "ownerStatus": "finished",
           "permalink": "/races/2026/moors-the-merrier/",
           "position": 12,
           "previous": {
+            "ascentM": 1220,
             "deltaSeconds": -1513,
+            "distanceKm": 34,
+            "fieldPercentile": 8.15450643776824,
+            "finishers": 233,
+            "gadSpeedKmh": 11.462999345121153,
             "gpsDerived": false,
             "permalink": "/races/2025/moors-the-merrier/",
+            "position": 19,
             "timeSeconds": 13743,
             "timeSource": "official",
             "timeText": "03:49:03",

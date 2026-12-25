@@ -97,5 +97,19 @@
 				<guid>https://www.kevlongair.com/races/2024/aldermans-ascent/</guid>
 				<description>Steep Surprise</description>
 			</item>
+			<item>
+				<title>The Cake Race 2024</title>
+				<link>https://www.kevlongair.com/races/2024/the-cake-race/</link>
+				<pubDate>Sat, 11 May 2024 10:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2024/the-cake-race/</guid>
+				<description>Warm Cake?</description>
+			</item>
+			<item>
+				<title>Ian Roberts Memorial 2024</title>
+				<link>https://www.kevlongair.com/races/2024/ian-roberts-memorial/</link>
+				<pubDate>Sun, 03 Mar 2024 11:00:00 +0000</pubDate>
+				<guid>https://www.kevlongair.com/races/2024/ian-roberts-memorial/</guid>
+				<description>Muddy Moors</description>
+			</item>
 	</channel>
 </rss>
