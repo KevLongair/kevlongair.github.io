@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tideswell 2024 on Kev Longair</title>
-		<link>https://www.kevlongair.com/races/2024/tideswell-fell-race/</link>
+		<link>https://www.kevlongair.com/races/2024/tideswell/</link>
 		<description>Recent content in Tideswell 2024 on Kev Longair</description>
 		<generator>Hugo</generator>
 		<language>en-gb</language>
@@ -12,6 +12,6 @@
 		
 			<lastBuildDate></lastBuildDate>
 		
-			<atom:link href="https://www.kevlongair.com/races/2024/tideswell-fell-race/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://www.kevlongair.com/races/2024/tideswell/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>

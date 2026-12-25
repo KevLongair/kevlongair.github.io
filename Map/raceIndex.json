@@ -357,14 +357,14 @@
     "distance": 7.3,
     "draft": false,
     "mapname": "Tideswell",
-    "permalink": "/races/2024/tideswell-fell-race/",
+    "permalink": "/races/2024/tideswell/",
     "racedate": "2024-06-21T18:31:23Z",
     "start": [
       -1.794429,
       53.255983
     ],
     "title": "Tideswell 2024",
-    "track": "/races/2024/tideswell-fell-race/data/Tideswell.geojson",
+    "track": "/races/2024/tideswell/data/Tideswell.geojson",
     "year": 2024
   },
   "2024/Windgather": {

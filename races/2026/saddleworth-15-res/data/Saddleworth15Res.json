@@ -431,14 +431,6 @@
       "status": "finished"
     },
     {
-      "position": 54,
-      "name": "Sandra Eaton",
-      "club": "LDWA",
-      "category": "F55",
-      "time": "08:16:06",
-      "status": "finished"
-    },
-    {
       "position": null,
       "name": "Chris Frontczak",
       "club": "Slaithwaite Striders",
@@ -451,6 +443,14 @@
       "name": "Ian Williams",
       "club": "",
       "category": "M55",
+      "time": null,
+      "status": "dnf"
+    },
+    {
+      "position": null,
+      "name": "Sandra Eaton",
+      "club": "LDWA",
+      "category": "F55",
       "time": null,
       "status": "dnf"
     },

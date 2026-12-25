@@ -1647,12 +1647,12 @@
       "status": "finished"
     },
     {
-      "position": 206,
+      "position": null,
       "name": "Lauren Lett",
       "club": "Rochdale Tri Club",
       "category": "F",
-      "time": "01:02:47",
-      "status": "finished"
+      "time": null,
+      "status": "dnf"
     }
   ]
 }

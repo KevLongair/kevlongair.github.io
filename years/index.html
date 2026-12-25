@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://www.kevlongair.com/years/">
 <meta property="og:type" content="website">
 
-      <link rel="stylesheet" href="/css/main.min.b9b3359b04e630dffdb1e0261a8a03e3289825d3091b1393cae9aae02fbbe646.css" integrity="sha256-ubM1mwTmMN/9seAmGooD4yiYJdMJGxOTyumq4C&#43;75kY=" crossorigin="anonymous">
+      <link rel="stylesheet" href="/css/main.min.80440e0119fca215884034d4844fa805baacfc25844afab04c2b215aee9fd768.css" integrity="sha256-gEQOARn8ohWIQDTUhE&#43;oBbqs/CWESvqwTCshWu6f12g=" crossorigin="anonymous">
 
 
       <script src="/js/main.27e904fb8fa5d442aea06f6d485e49db3d1ce0522c7238ad333339f21a5a97e5.js" integrity="sha256-J&#43;kE&#43;4&#43;l1EKuoG9tSF5J2z0c4FIscjitMzM58hpal&#43;U=" crossorigin="anonymous"></script>
@@ -136,111 +136,9 @@
   </header>
   <main id="content" tabindex="-1">
     
-<nav class="Breadcrumbs" aria-label="Breadcrumb">
-  <ol class="BreadcrumbList">
-    <li class="BreadcrumbItem">
-        <span aria-current="page">Years</span>
-    </li>
-  </ol>
-</nav>
 
   <h1>Years</h1>
-  <section class="YearsProgression YearPerformance" data-years-progression hidden
-  data-src="/years/performance.json"
-  aria-label="All-years progression">
-  <h2 class="YearPerformanceHeading">Progression</h2>
-  <div class="YearPerformanceStats" data-ypx="career" aria-live="polite"></div>
-  <div class="YearPerformanceControls" aria-label="Progression filters">
-    <div class="YearPerformanceControl" data-ypx="type-wrap">
-      <label class="YearPerformanceControlLabel" for="ypx-type">Race type</label>
-      <select id="ypx-type" class="YearPerformanceSelect" data-ypx="type">
-        <option value="">All types</option>
-        <option value="Fell">Fell</option>
-        <option value="Road">Road</option>
-        <option value="Ultra">Ultra</option>
-      </select>
-    </div>
-    <div class="YearPerformanceControl" data-ypx="fell-wrap">
-      <label class="YearPerformanceControlLabel" for="ypx-fell">Fell category</label>
-      <select id="ypx-fell" class="YearPerformanceSelect" data-ypx="fell">
-        <option value="">All fell categories</option>
-        <option value="AL">AL</option>
-        <option value="AM">AM</option>
-        <option value="AS">AS</option>
-        <option value="BL">BL</option>
-        <option value="BM">BM</option>
-        <option value="BS">BS</option>
-      </select>
-    </div>
-    <div class="YearPerformanceControl">
-      <label class="YearPerformanceControlLabel" for="ypx-year-from">From year</label>
-      <select id="ypx-year-from" class="YearPerformanceSelect" data-ypx="year-from">
-        <option value="2024" selected>2024</option>
-        <option value="2025">2025</option>
-        <option value="2026">2026</option>
-      </select>
-    </div>
-    <div class="YearPerformanceControl">
-      <label class="YearPerformanceControlLabel" for="ypx-year-to">To year</label>
-      <select id="ypx-year-to" class="YearPerformanceSelect" data-ypx="year-to">
-        <option value="2024">2024</option>
-        <option value="2025">2025</option>
-        <option value="2026" selected>2026</option>
-      </select>
-    </div>
-    <div class="YearPerformanceControl">
-      <label class="YearPerformanceControlLabel" for="ypx-repeats">
-        <input type="checkbox" id="ypx-repeats" data-ypx="repeats">
-        Repeats only
-      </label>
-    </div>
-    <div class="YearPerformanceControl">
-      <label class="YearPerformanceControlLabel" for="ypx-fell-only">
-        <input type="checkbox" id="ypx-fell-only" data-ypx="fell-only">
-        Fell only
-      </label>
-    </div>
-  </div>
-  <article class="YearPerformancePanel">
-    <header class="YearPerformancePanelHeader">
-      <h3 class="YearPerformancePanelTitle">Year comparison</h3>
-      <p class="YearPerformancePanelSub">Volume, grade-adjusted speed, and field percentile by year. Lower field percentile is a better placing. Mean GAD speed can fall when later years add longer courses.</p>
-    </header>
-    <div class="YearsProgressionTable" data-ypx="year-table"></div>
-    <div class="YearPerformanceChart" data-ypx="year-volume"></div>
-    <div class="YearPerformanceChart" data-ypx="year-speed"></div>
-    <div class="YearPerformanceChart" data-ypx="year-placing"></div>
-  </article>
-  <article class="YearPerformancePanel">
-    <header class="YearPerformancePanelHeader">
-      <h3 class="YearPerformancePanelTitle">Repeat series</h3>
-      <p class="YearPerformancePanelSub">Like-for-like times and placings on events raced more than once. A slower clock can still be a better placing when the field grows.</p>
-    </header>
-    <div class="YearsProgressionTable" data-ypx="repeats-table"></div>
-    <div class="YearPerformanceChart" data-ypx="repeats-slope"></div>
-  </article>
-  <article class="YearPerformancePanel">
-    <header class="YearPerformancePanelHeader">
-      <h3 class="YearPerformancePanelTitle">Course ambition</h3>
-      <p class="YearPerformancePanelSub">Type, fell category, new versus returning series, and area labels as stored.</p>
-    </header>
-    <div class="YearPerformanceMix" data-ypx="ambition-type"></div>
-    <div class="YearPerformanceMix" data-ypx="ambition-fell"></div>
-    <div class="YearsProgressionTable" data-ypx="ambition-al"></div>
-    <div class="YearPerformanceChart" data-ypx="ambition-series"></div>
-    <div class="YearPerformanceChart" data-ypx="ambition-area"></div>
-  </article>
-  <article class="YearPerformancePanel">
-    <header class="YearPerformancePanelHeader">
-      <h3 class="YearPerformancePanelTitle">All-race GAD speed and VAM</h3>
-      <p class="YearPerformancePanelSub">Every finished race from the first year to the latest, coloured by year. Click a point to open the race.</p>
-    </header>
-    <div class="YearPerformanceChart" data-ypx="timeline"></div>
-  </article>
-  <div class="YearPerformanceTooltip" data-ypx="tooltip" hidden></div>
-</section>
-<script src="/js/vendor/d3/d3.min.912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1.js" integrity="sha256-kSERCY6plQOm9JZzYdK73J2/WM&#43;cZ4yOJ&#43;WwLRoH8ME=" crossorigin="anonymous" defer></script>
-<script src="/js/yearsprogression.2f2567acc94f385072ed8d07cba6af99e356a9d91ad1824c0b79ac1f4254b60e.js" integrity="sha256-LyVnrMlPOFBy7Y0Hy6avmeNWqdka0YJMC3msH0JUtg4=" crossorigin="anonymous" defer></script>
+  
   <div class="TaxonomySummarisedList">
   
 
@@ -336,7 +234,102 @@
 </a>
 
   
+  </div><section class="YearsProgression YearPerformance" data-years-progression hidden
+  data-src="/years/performance.json"
+  aria-label="All-years progression">
+  <h2 class="YearPerformanceHeading">Progression</h2>
+  <div class="YearPerformanceStats" data-ypx="career" aria-live="polite"></div>
+  <div class="YearPerformanceControls" aria-label="Progression filters">
+    <div class="YearPerformanceControl" data-ypx="type-wrap">
+      <label class="YearPerformanceControlLabel" for="ypx-type">Race type</label>
+      <select id="ypx-type" class="YearPerformanceSelect" data-ypx="type">
+        <option value="">All types</option>
+        <option value="Fell">Fell</option>
+        <option value="Road">Road</option>
+        <option value="Ultra">Ultra</option>
+      </select>
+    </div>
+    <div class="YearPerformanceControl" data-ypx="fell-wrap">
+      <label class="YearPerformanceControlLabel" for="ypx-fell">Fell category</label>
+      <select id="ypx-fell" class="YearPerformanceSelect" data-ypx="fell">
+        <option value="">All fell categories</option>
+        <option value="AL">AL</option>
+        <option value="AM">AM</option>
+        <option value="AS">AS</option>
+        <option value="BL">BL</option>
+        <option value="BM">BM</option>
+        <option value="BS">BS</option>
+      </select>
+    </div>
+    <div class="YearPerformanceControl">
+      <label class="YearPerformanceControlLabel" for="ypx-year-from">From year</label>
+      <select id="ypx-year-from" class="YearPerformanceSelect" data-ypx="year-from">
+        <option value="2024" selected>2024</option>
+        <option value="2025">2025</option>
+        <option value="2026">2026</option>
+      </select>
+    </div>
+    <div class="YearPerformanceControl">
+      <label class="YearPerformanceControlLabel" for="ypx-year-to">To year</label>
+      <select id="ypx-year-to" class="YearPerformanceSelect" data-ypx="year-to">
+        <option value="2024">2024</option>
+        <option value="2025">2025</option>
+        <option value="2026" selected>2026</option>
+      </select>
+    </div>
+    <div class="YearPerformanceControl">
+      <label class="YearPerformanceControlLabel" for="ypx-repeats">
+        <input type="checkbox" id="ypx-repeats" data-ypx="repeats">
+        Repeats only
+      </label>
+    </div>
+    <div class="YearPerformanceControl">
+      <label class="YearPerformanceControlLabel" for="ypx-fell-only">
+        <input type="checkbox" id="ypx-fell-only" data-ypx="fell-only">
+        Fell only
+      </label>
+    </div>
   </div>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Year comparison</h3>
+      <p class="YearPerformancePanelSub">Volume, grade-adjusted speed, and field percentile by year. Lower field percentile is a better placing. Mean GAD speed can fall when later years add longer courses.</p>
+    </header>
+    <div class="YearsProgressionTable" data-ypx="year-table"></div>
+    <div class="YearPerformanceChart" data-ypx="year-volume"></div>
+    <div class="YearPerformanceChart" data-ypx="year-speed"></div>
+    <div class="YearPerformanceChart" data-ypx="year-placing"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Repeat series</h3>
+      <p class="YearPerformancePanelSub">Like-for-like times and placings on events raced more than once. A slower clock can still be a better placing when the field grows.</p>
+    </header>
+    <div class="YearsProgressionTable" data-ypx="repeats-table"></div>
+    <div class="YearPerformanceChart" data-ypx="repeats-slope"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">Course ambition</h3>
+      <p class="YearPerformancePanelSub">Type, fell category, new versus returning series, and area labels as stored.</p>
+    </header>
+    <div class="YearPerformanceMix" data-ypx="ambition-type"></div>
+    <div class="YearPerformanceMix" data-ypx="ambition-fell"></div>
+    <div class="YearsProgressionTable" data-ypx="ambition-al"></div>
+    <div class="YearPerformanceChart" data-ypx="ambition-series"></div>
+    <div class="YearPerformanceChart" data-ypx="ambition-area"></div>
+  </article>
+  <article class="YearPerformancePanel">
+    <header class="YearPerformancePanelHeader">
+      <h3 class="YearPerformancePanelTitle">All-race GAD speed and VAM</h3>
+      <p class="YearPerformancePanelSub">Every finished race from the first year to the latest, coloured by year. Click a point to open the race.</p>
+    </header>
+    <div class="YearPerformanceChart" data-ypx="timeline"></div>
+  </article>
+  <div class="YearPerformanceTooltip" data-ypx="tooltip" hidden></div>
+</section>
+<script src="/js/vendor/d3/d3.min.912111098ea99503a6f4967361d2bbdc9dbf58cf9c678c8e27e5b02d1a07f0c1.js" integrity="sha256-kSERCY6plQOm9JZzYdK73J2/WM&#43;cZ4yOJ&#43;WwLRoH8ME=" crossorigin="anonymous" defer></script>
+<script src="/js/yearsprogression.2f2567acc94f385072ed8d07cba6af99e356a9d91ad1824c0b79ac1f4254b60e.js" integrity="sha256-LyVnrMlPOFBy7Y0Hy6avmeNWqdka0YJMC3msH0JUtg4=" crossorigin="anonymous" defer></script>
 
   </main>
   <footer>
